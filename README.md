@@ -106,8 +106,9 @@ durur ve aralığı ister; böylece bir ayete ona ait olmayan bir anlam yüklenm
 üretir: kısa cümleler, sayılar yazıyla, kısaltmalar açık, Arapça yok. Çıktı `tools/<ad>-anlatim.json`'dur
 (`tam` = bütün duraklar tek kayıt, `duraklar` = her durak ayrı kayıt). Bu metin ekranda gösterilmez.
 
-**4. Yerel ses üretimi.** `tools/tts/seslendir.py` metni `~/tts-shorts` içindeki çevrimdışı modellerle
-seslendirir: yetişkin profili için erkek ses (Antalia-2 Mini), çocuk profili için kadın ses (EMA Lightning).
+**4. Yerel ses üretimi.** `tools/tts/seslendir.py` metni depo kökündeki `.tts/` içinde çevrimdışı çalışan
+yazgi-tts-1 modeliyle seslendirir: yetişkin profili için erkek ses (`male-01`), çocuk profili için kadın ses
+(`female-01`). Ortam her bilgisayarda bir kez `bash tools/tts/kur.sh` ile kurulur (`.tts/` git'e girmez).
 Çıktı mono MP3'tür (24 kHz, 32 kbps, −18 LUFS). Metni değişmeyen kayıt yeniden üretilmez. Bulut TTS, başka
 makine ya da CI ile ses **üretilmez**; modeller yoksa betik durur. Ayrıntı: [tools/tts/README.md](tools/tts/README.md).
 
@@ -284,7 +285,9 @@ Kod ya da yeni içerik göndermeden önce [CLAUDE.md](CLAUDE.md) dosyasını oku
   ana metindir; mezhep farkı ayrıca belirtilir.
 - **Kıraat (Ezberler):** Suûd eş-Şüreym, [EveryAyah.com](https://everyayah.com) ayet kayıtları; ayrıntı
   `docs/ezberler/README.md` içindedir.
-- **Sentetik ses:** Antalia-2 Mini ve EMA Lightning (Apache-2.0), yerelde çalıştırılır.
+- **Sentetik ses:** yazgi-tts-1 (`erkamk/yazgi-tts-1`, Apache-2.0), yerelde çalıştırılır. Depodaki mevcut
+  kayıtlar 29.11.2026'dan önce Antalia-2 Mini ve EMA Lightning (Apache-2.0) ile üretilmiştir; yeniden
+  üretilen kayıtlar yazgi-tts-1 sesidir.
 
 **Lisans.** İki lisans uygulanır; dosya kapsamları [LICENSE](LICENSE) içinde listelenir.
 

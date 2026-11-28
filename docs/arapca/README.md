@@ -48,7 +48,8 @@ Veri değişince: `node tools/arapca-uret.mjs`, ardından `node tools/arapca-anl
 
 ## Sesli anlatım
 
-- Yalnızca yetişkin profili (erkek sesi, Antalia-2 Mini); çocuk teması yalnızca görünümdür
+- Yalnızca yetişkin profili (erkek sesi; yazgi-tts-1 `yazgi-male-01`, mevcut kayıtlar 29.11.2026
+  öncesinden Antalia-2 Mini ile); çocuk teması yalnızca görünümdür
   (`<html data-anlatim-profil="yetiskin">`).
 - Ses bu bilgisayarda `python3 tools/tts/seslendir.py arapca` ile üretilir ve **ayrı depoya** yazılır:
   `github.com/hcguler/arapca-ses` → `https://hcguler.github.io/arapca-ses/` (`data-anlatim-kok`).

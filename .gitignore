@@ -21,6 +21,9 @@ __pycache__/
 *.pyc
 .venv/
 
+# Yerel ses ortamı (tools/tts/kur.sh kurar: venv, model, cümle önbelleği)
+.tts/
+
 # Geçici / üretim ara dosyaları
 *.log
 *.tmp

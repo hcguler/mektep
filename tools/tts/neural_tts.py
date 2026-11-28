@@ -1,29 +1,40 @@
-"""Türkçe yerel seslendirme motoru (EMA Lightning: kadın, Antalia-2 Mini: erkek), yalnızca bu bilgisayarda.
+"""Türkçe yerel seslendirme motoru: yazgi-tts-1 (erkamk/yazgi-tts-1, Apache-2.0), yalnızca bu bilgisayarda.
 
-Herbadex Studio'daki (herbalhealtydemo/apps/studio/src/server/neural_tts.py) betiğin aynısıdır.
-tools/tts/seslendir.py tarafından TTS venv'inin Python'u ile, çevrimdışı (HF_HUB_OFFLINE=1)
-başlatılır: modeller HF_HOME içinde önceden bulunmalıdır; çalışırken hiçbir şey indirilmez,
-metin bilgisayardan çıkmaz. stdin'den tek bir JSON nesnesi okur,
+Sesler: yazgi-female-01 (kadın, çocuk profili), yazgi-male-01 (erkek, yetişkin profili).
+tools/tts/seslendir.py tarafından .tts/yazgi-venv Python'u ile, çevrimdışı (HF_HUB_OFFLINE=1)
+başlatılır: model HF_HOME (.tts/hf-yazgi) içinde önceden bulunmalıdır (kurulum: tools/tts/kur.sh);
+çalışırken hiçbir şey indirilmez, metin bilgisayardan çıkmaz. stdin'den tek bir JSON nesnesi okur,
 
-    {"engine": "ema-lightning" | "antalia-mini", "jobs": [{"text": "...", "output_file": "..."}]}
+    {"engine": "yazgi-female-01" | "yazgi-male-01", "jobs": [{"text": "...", "output_file": "..."}]}
 
-ve her iş için bir 48 kHz WAV yazar. Sabit tohum, aynı metnin hep aynı okunmasını sağlar.
+ve her iş için bir 24 kHz, 16 bit, mono WAV yazar. Sabit tohum, aynı metnin hep aynı okunmasını sağlar.
 """
 
 import json
 import sys
 import warnings
 
+MOTORLAR = ("yazgi-female-01", "yazgi-male-01")
+
+
+class Yazgi:
+    """yazgi-tts-1, tek bir sesle (female-01 ya da male-01)."""
+
+    def __init__(self, voice: str):
+        from yazgi_tts import RATE, YazgiTTS
+
+        self.voice, self.rate, self.tts = voice, RATE, YazgiTTS()
+
+    def say(self, text: str, path: str, seed: int = 0) -> None:
+        import soundfile
+
+        soundfile.write(path, self.tts.say(text, voice=self.voice, seed=seed), self.rate,
+                        subtype="PCM_16", format="WAV")
+
 
 def load(engine: str):
-    if engine == "ema-lightning":
-        from ema_lightning import EMA
-
-        return EMA(device="cpu")
-    if engine == "antalia-mini":
-        from antalia_mini import Antalia
-
-        return Antalia(device="cpu")
+    if engine in MOTORLAR:
+        return Yazgi(engine.removeprefix("yazgi-"))
     raise ValueError(f"unknown engine: {engine}")
 
 
@@ -38,6 +49,6 @@ def main() -> None:
 if __name__ == "__main__":
     try:
         main()
-    except Exception as error:  # one line for the Studio error message
+    except Exception as error:  # seslendir.py hata iletisi için tek satır
         print(f"{type(error).__name__}: {error}", file=sys.stderr)
         sys.exit(1)

@@ -10,8 +10,8 @@ bilgisayarda yerel modellerle `tools/tts/seslendir.py` ile üretilir (bkz. 6. b�
 
 > **Sesli anlatım yalnızca bu bilgisayarda üretilir.** Bulut TTS servisi, yapay zekâ ses API'si,
 > başka bir makine, CI ya da bulut/uzak oturum ile ses üretilmez; anlatım metni hiçbir dış servise
-> gönderilmez. `~/tts-shorts` içindeki yerel modeller bulunamıyorsa ses üretilmez, başka bir yol
-> denenmez; durum kullanıcıya bildirilir.
+> gönderilmez. Depo kökündeki `.tts/` içindeki yerel model (yazgi-tts-1) bulunamıyorsa ses üretilmez,
+> başka bir yol denenmez; durum kullanıcıya bildirilir.
 
 ## 1. Yapı
 
@@ -87,12 +87,14 @@ yapılmaz); yalnızca metin ve ondan üretilen ses dosyaları vardır.
 ### 6.1 Yerel üretim kuralı (kesin)
 
 - Ses **yalnızca bu bilgisayarda**, `tools/tts/seslendir.py` ile üretilir. Motor `tools/tts/neural_tts.py`
-  (Herbadex Studio'daki betiğin aynısı); modeller `~/tts-shorts` içindedir ve çevrimdışı
-  (`HF_HUB_OFFLINE=1`) okunur. Kurulum: `tools/tts/README.md`.
+  (yazgi-tts-1, bu depoya ait); ortam depo kökündeki `.tts/` klasöründedir (git'e girmez:
+  `.tts/yazgi-venv`, model `.tts/hf-yazgi`, cümle önbelleği `.tts/onbellek`) ve model çevrimdışı
+  (`HF_HUB_OFFLINE=1`) okunur. Kurulum (her bilgisayarda bir kez, internet yalnızca burada):
+  `bash tools/tts/kur.sh`; ayrıntı `tools/tts/README.md`.
 - Yapılmayanlar: bulut TTS servisi (ElevenLabs, Google, Azure, OpenAI vb.), yapay zekâ ses API'si,
   tarayıcıda TTS (`speechSynthesis`), başka bir makinede, CI'da (GitHub Actions) ya da bulut/uzak
   oturumda ses üretimi, anlatım metnini bir dış servise göndermek, ses indirmek.
-- Yerel modeller bulunamıyorsa (ör. başka bir makinede ya da bulut oturumunda çalışılıyorsa) ses
+- `.tts/` içindeki yerel model bulunamıyorsa (ör. başka bir makinede ya da bulut oturumunda çalışılıyorsa) ses
   üretilmez, başka bir yol denenmez; yalnızca metin hazırlanır ve kullanıcıya bildirilir.
 - Yeni motor ancak kullanıcı isterse eklenir; yerel çalışmalı ve lisansı ticari kullanıma açık olmalıdır.
 
@@ -100,8 +102,13 @@ yapılmaz); yalnızca metin ve ondan üretilen ses dosyaları vardır.
 
 | Profil (`apps:tema`) | Ses | Motor |
 | --- | --- | --- |
-| `yetiskin` | erkek | Antalia-2 Mini |
-| `cocuk` | kadın | EMA Lightning |
+| `yetiskin` | erkek | yazgi-tts-1, `male-01` (`yazgi-male-01`) |
+| `cocuk` | kadın | yazgi-tts-1, `female-01` (`yazgi-female-01`) |
+
+Model: `erkamk/yazgi-tts-1` (Apache-2.0), sentetik ses. Depodaki mevcut kayıtlar 29.11.2026'dan önce
+eski motorlarla (Antalia-2 Mini, EMA Lightning) üretildi ve kullanıcı kararıyla şimdilik olduğu gibi
+kalır. Kaydın imzasında motor adı vardır: bir uygulama için `seslendir.py` yeniden çalıştırılınca o
+uygulamanın kayıtları yeni sesle baştan üretilir (`tools/tts/README.md`, "Motor değişikliği").
 
 İçerik iki profilde aynıdır. Çocuk profili için tonu farklı bir metin gerekirse o durak için
 `cocuk/<dosya>` kaydı yazılır (Namaz'daki gibi); `seslendir.py` o profilde onu okur.

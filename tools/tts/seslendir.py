@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """docs/ uygulamalarının sesli anlatımını BU BİLGİSAYARDA, yerel modellerle üretir.
 
-Kural (CLAUDE.md, 6. bölüm): ses yalnızca bu bilgisayarda, ~/tts-shorts içindeki yerel
-modellerle üretilir. Bulut TTS, yapay zekâ API'si, başka bir makine, CI ya da bulut oturumu
+Kural (CLAUDE.md, 6. bölüm): ses yalnızca bu bilgisayarda, depo kökündeki .tts/ içindeki yerel
+model (yazgi-tts-1) ile üretilir. Bulut TTS, yapay zekâ API'si, başka bir makine, CI ya da bulut oturumu
 kullanılmaz. Modeller bulunamazsa betik durur; başka bir yola geçilmez.
 
 Girdi:  tools/<ad>-anlatim.json   (node tools/<ad>-anlatim.mjs ile üretilir)
           tam       bütün duraklar sırayla, tek kayıt  -> tam.mp3
           duraklar  her durak ayrı kayıt               -> <dosya>.mp3
 Çıktı:  docs/<ad>/anlatim/<profil>/*.mp3  ve  docs/<ad>/anlatim/<profil>/kayitlar.json
-Profil: yetiskin -> erkek sesi (Antalia-2 Mini)
-        cocuk    -> kadın sesi (EMA Lightning)
+Profil: yetiskin -> erkek sesi (yazgi-tts-1, yazgi-male-01)
+        cocuk    -> kadın sesi (yazgi-tts-1, yazgi-female-01)
         Kayıtta tema metni varsa (ör. "cocuk/<dosya>") o profilde o metin okunur.
 İsteğe bağlı (anlatım dosyasında):
   ayarlar.profiller  yalnızca bu profiller (ör. ["yetiskin"]: Ayet Ayet Arapça)
@@ -26,13 +26,17 @@ Kullanım (yalnızca standart kütüphane; motor TTS venv'inde çalışır):
     python3 tools/tts/seslendir.py siyer --profil cocuk --kayit giris 01-dogum
     python3 tools/tts/seslendir.py esma --yalniz duraklar --yeniden
 
-Metni değişmeyen kayıt yeniden üretilmez (kayitlar.json -> imza). Sentezlenen her cümle
+Metni değişmeyen kayıt yeniden üretilmez (kayitlar.json -> imza). İmzada motor adı da vardır:
+motor değişince (ör. 29.11.2026'da Antalia-2 Mini / EMA Lightning -> yazgi) o profilin bütün kayıtları
+eskimiş sayılır ve bir sonraki çalıştırmada yeniden üretilir. Sentezlenen her cümle
 TTS_ONBELLEK klasöründe saklanır; tam anlatım duraklarla aynı cümle seslerinden kurulur.
 
+Kurulum (bir kez): bash tools/tts/kur.sh  -> .tts/yazgi-venv, .tts/hf-yazgi (git'e girmez)
+
 Ayarlar (ortam değişkeni):
-    TTS_PYTHON    TTS venv'inin Python'u      (varsayılan ~/tts-shorts/venv/bin/python)
-    TTS_HF_HOME   modellerin Hugging Face önbelleği (varsayılan ~/tts-shorts/hf-cache)
-    TTS_ONBELLEK  cümle sesleri önbelleği     (varsayılan ~/tts-shorts/onbellek/hcguler-apps)
+    TTS_PYTHON    TTS venv'inin Python'u      (varsayılan .tts/yazgi-venv/bin/python)
+    TTS_HF_HOME   modelin Hugging Face önbelleği (varsayılan .tts/hf-yazgi)
+    TTS_ONBELLEK  cümle sesleri önbelleği     (varsayılan .tts/onbellek)
 """
 
 import argparse
@@ -49,19 +53,17 @@ from pathlib import Path
 
 KOK = Path(__file__).resolve().parents[2]
 MOTOR = Path(__file__).resolve().parent / 'neural_tts.py'
-EV = Path.home()
-TTS_PYTHON = Path(os.environ.get('TTS_PYTHON', EV / 'tts-shorts/venv/bin/python'))
-HF_HOME = Path(os.environ.get('TTS_HF_HOME', EV / 'tts-shorts/hf-cache'))
-ONBELLEK = Path(os.environ.get('TTS_ONBELLEK', EV / 'tts-shorts/onbellek/hcguler-apps'))
+TTS = KOK / '.tts'   # yerel ses ortamı (tools/tts/kur.sh kurar, git'e girmez)
+VENV = TTS / 'yazgi-venv'
+TTS_PYTHON = Path(os.environ.get('TTS_PYTHON', VENV / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python')))
+HF_HOME = Path(os.environ.get('TTS_HF_HOME', TTS / 'hf-yazgi'))
+ONBELLEK = Path(os.environ.get('TTS_ONBELLEK', TTS / 'onbellek'))
 
 PROFILLER = {
-    'yetiskin': {'ses': 'erkek', 'etiket': 'erkek', 'motor': 'antalia-mini', 'ad': 'Antalia-2 Mini'},
-    'cocuk': {'ses': 'kadin', 'etiket': 'kadın', 'motor': 'ema-lightning', 'ad': 'EMA Lightning'},
+    'yetiskin': {'ses': 'erkek', 'etiket': 'erkek', 'motor': 'yazgi-male-01', 'ad': 'yazgi-tts-1 male-01'},
+    'cocuk': {'ses': 'kadin', 'etiket': 'kadın', 'motor': 'yazgi-female-01', 'ad': 'yazgi-tts-1 female-01'},
 }
-MODEL_KLASORU = {
-    'antalia-mini': 'models--cloud0day3--antalia-mini',
-    'ema-lightning': 'models--canberkkkkkk--ema-lightning',
-}
+MODEL_KLASORU = 'models--erkamk--yazgi-tts-1'   # iki ses de aynı modelde
 
 # Ses düzeni (saniye) ve kodlama. Değişirse SURUM artar; bütün kayıtlar yeniden kurulur.
 SURUM = 1
@@ -82,16 +84,15 @@ def yerel_denetim():
     eksik = []
     if not TTS_PYTHON.is_file():
         eksik.append(f'TTS Python yok: {TTS_PYTHON}')
-    for profil in PROFILLER.values():
-        klasor = HF_HOME / 'hub' / MODEL_KLASORU[profil['motor']]
-        if not klasor.is_dir():
-            eksik.append(f"{profil['ad']} modeli yok: {klasor}")
+    klasor = HF_HOME / 'hub' / MODEL_KLASORU
+    if not any(klasor.glob('snapshots/*/*')):
+        eksik.append(f'yazgi-tts-1 modeli yok: {klasor}')
     if not shutil.which('ffmpeg'):
         eksik.append('ffmpeg yok')
     if eksik:
         dur('yerel seslendirme kurulu değil; ses yalnızca bu bilgisayarda üretilir, '
             'bulut TTS ya da başka bir makine kullanılmaz.\n  ' + '\n  '.join(eksik)
-            + '\n  Kurulum: tools/tts/README.md')
+            + '\n  Kurulum: bash tools/tts/kur.sh (ayrıntı: tools/tts/README.md)')
 
 
 def soz(parca):
