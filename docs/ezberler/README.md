@@ -68,7 +68,7 @@ kısa tefsir ya da açıklama, "Akılda kalsın", kaynak.
 ## Bilinen eksikler
 
 - Aşr-ı Şerifler okunuşlarında yalnızca ünsüzler Arapça metinle denetlenir; ünlü ve uzatmalar denetlenmez.
-- Tanzil'deki Diyanet mealinde birkaç yazım kusuru vardır (ör. Mü'minûn 114-115: `Allah' "Pek az…`); kaynak metin değiştirilmeden bırakılmıştır.
+- Tanzil'deki Diyanet mealinin yazım kusurları kullanıcı onayıyla üreticideki `MEAL_DUZELT` listesinde düzeltilir (Mü'minûn 114-115: `Allah'` → `Allah:`); başka kusur bulunursa aynı yolla eklenir.
 
 ## Sesli anlatım
 

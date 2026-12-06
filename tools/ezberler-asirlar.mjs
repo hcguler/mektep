@@ -187,6 +187,8 @@ const DUZELT = {
 };
 // Mukattaa harfleri harf adlarıyla okunur; ünsüz iskeleti bunları denetleyemez.
 const MUKATTAA = { '2:1': 'Elif lâm mîm', '3:1': 'Elif lâm mîm', '36:1': 'Yâ sîn' };
+// Tanzil'deki Diyanet mealinin yazım kusurları (kullanıcı onayıyla düzeltildi). Anahtar: mealin ilk ayeti.
+const MEAL_DUZELT = { '23:114': [['Allah\' "Pek az', 'Allah: "Pek az']] };
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const dataFile = path.join(here, '..', 'docs', 'ezberler', 'data.js');
@@ -224,7 +226,12 @@ const ogeler = LISTE.map((x) => {
         const satir = { ar, tr, meal: '', ses: pad(s) + pad(v) };
         if (T[`${s}:${v - 1}`] !== T[k] || v === a) {               // grubun ilk ayeti: meal burada
             let e = v; while (T[`${s}:${e + 1}`] === T[k]) e++;
-            satir.meal = nokta(tirnak(T[k]));
+            let meal = T[k];
+            for (const [x1, x2] of MEAL_DUZELT[k] || []) {
+                if (!meal.includes(x1)) hata.push(`${k}: meal düzeltmesi "${x1}" bulunamadı`);
+                meal = meal.replace(x1, x2);
+            }
+            satir.meal = nokta(tirnak(meal));
             if (e > v) satir.grup = `${v}-${e}`;
         }
         satirlar.push(satir);

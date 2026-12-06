@@ -3338,7 +3338,7 @@ window.EZBER_DATA = {
       {
        "ar": "قَالَ إِنْ لَبِثْتُمْ إِلَّا قَلِيلًا ۖ لَوْ أَنَّكُمْ كُنْتُمْ تَعْلَمُونَ",
        "tr": "Kâle in lebistum illâ kalîlâ, lev ennekum kuntum ta'lemûn.",
-       "meal": "Allah' \"Pek az kaldınız, keşke bilseydiniz! Sizi boşuna yarattığımızı ve Bize döndürülmeyeceğinizi mi sandınız?\" der.",
+       "meal": "Allah: \"Pek az kaldınız, keşke bilseydiniz! Sizi boşuna yarattığımızı ve Bize döndürülmeyeceğinizi mi sandınız?\" der.",
        "ses": "023114",
        "grup": "114-115"
       },
