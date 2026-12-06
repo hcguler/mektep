@@ -52,7 +52,7 @@
         yetiskin: {
             kick: 'Bismillâh',
             title: 'Ezber<em>ler</em>',
-            lead: 'Kısa sureler, namaz duaları ve zikirler; Arapçası, okunuşu, anlamı ve kısa tefsiriyle.',
+            lead: 'Kısa sureler, aşr-ı şerifler, namaz duaları ve zikirler; Arapçası, okunuşu, anlamı ve kısa tefsiriyle.',
             progress: (n, t) => n === 0 ? `${t} ezberden henüz hiçbiri tamamlanmadı.` : n === t ? 'Bütün ezberler tamamlandı. Allah kabul etsin.' : `${t} ezberden ${n} tanesi tamamlandı.`,
             resume: 'Devam et', start: 'Fâtiha ile başla', all: 'Bütün sureler',
             mark: 'Ezberledim', marked: 'Ezberlendi',
@@ -95,12 +95,15 @@
         prev: svg('<path d="M19 20 9 12l10-8v16z"/><path d="M5 19V5"/>'),
         next: svg('<path d="M5 4l10 8-10 8V4z"/><path d="M19 5v14"/>'),
         repeat: svg('<path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/>'),
-        go: svg('<path d="M5 12h14M13 6l6 6-6 6"/>', 2)
+        go: svg('<path d="M5 12h14M13 6l6 6-6 6"/>', 2),
+        scroll: svg('<path d="M8 21h10a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H8"/><path d="M8 3a2 2 0 0 0-2 2v14a2 2 0 0 1-2 2h4"/><path d="M11 8h5M11 12h5M11 16h3"/>')
     };
     const EQ = '<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>';
-    const SEC_ICON = { sureler: ['book', '📖'], dualar: ['moon', '🤲'], zikirler: ['beads', '📿'] };
+    const SEC_ICON = { sureler: ['book', '📖'], asirlar: ['scroll', '📜'], dualar: ['moon', '🤲'], zikirler: ['beads', '📿'] };
     const secIcon = (id) => { const s = SEC_ICON[id] || ['book', '📖']; return kid() ? `<span class="emo" aria-hidden="true">${s[1]}</span>` : IC[s[0]]; };
-    const SHORT = { sureler: 'Sureler', dualar: 'Dualar', zikirler: 'Zikirler' };
+    const SHORT = { sureler: 'Sureler', asirlar: 'Aşırlar', dualar: 'Dualar', zikirler: 'Zikirler' };
+    // Aşırlarda ayet numarası kıraat kodundan (SSSAAA) okunur; surelerde sıra numarasıdır.
+    const ayetNo = (o, s, i) => (o.tur === 'ayet' ? Number(s.ses.slice(3)) : i + 1);
     const doneCount = (list) => list.filter((o) => state.done[o.id]).length;
     const pct = (n, t) => (t ? Math.round((100 * n) / t) : 0);
 
@@ -157,9 +160,9 @@
         return list;
     }
     function tracksFor(item) {
-        if (item.tur === 'sure') {
-            const t = item.satirlar.map((s, i) => ({ code: s.ses, row: i, label: `Ayet ${i + 1} / ${item.satirlar.length}` }));
-            if (item.no !== 1) t.unshift({ code: '001001', row: 'b', label: 'Besmele' });
+        if (item.tur === 'sure' || item.tur === 'ayet') {
+            const t = item.satirlar.map((s, i) => ({ code: s.ses, row: i, label: `Ayet ${ayetNo(item, s, i)} · ${i + 1} / ${item.satirlar.length}` }));
+            if (item.tur === 'sure' && item.no !== 1) t.unshift({ code: '001001', row: 'b', label: 'Besmele' });
             return t;
         }
         if (item.ses) return [{ code: item.ses, row: null, label: item.ad }];
@@ -254,6 +257,8 @@
     }
 
     const REPEAT = { off: 'Tekrar kapalı', ayet: 'Ayeti tekrarla', sure: 'Sureyi tekrarla' };
+    const asir = () => P.item && P.item.tur === 'ayet';   // aşırda "sure" modu bütün ayetleri tekrarlar
+    const repeatText = (m) => (m === 'sure' && asir() ? 'Hepsini tekrarla' : REPEAT[m]);
     const repeatMode = () => (P.tracks.length === 1 && state.repeat === 'ayet' ? 'sure' : state.repeat);
     function buildPlayer() {
         const show = !!(P.item && P.tracks.length);
@@ -283,7 +288,7 @@
         app.querySelector('.rows')?.classList.toggle('is-playing', P.playing);
         const pp = playerEl.querySelector('.pp');
         pp.setAttribute('aria-label', P.playing ? 'Duraklat' : P.error ? 'Yeniden dene' : 'Dinle');
-        playerEl.querySelector('.ptitle span:last-child').textContent = t ? t.label : (single ? P.item.ad : 'Sureyi baştan dinle');
+        playerEl.querySelector('.ptitle span:last-child').textContent = t ? t.label : (single ? P.item.ad : asir() ? 'Baştan dinle' : 'Sureyi baştan dinle');
         playerEl.querySelector('.psub').textContent = P.error || `${P.item.ad} · ${DATA.kari.ad}`;
         if (P.idx < 0) playerEl.querySelector('.pline b').style.width = '0';
         const prev = playerEl.querySelector('[data-p="prev"]'), next = playerEl.querySelector('[data-p="next"]');
@@ -291,8 +296,8 @@
         if (next) next.disabled = P.idx >= P.tracks.length - 1;
         const rep = playerEl.querySelector('.rep'), mode = repeatMode();
         rep.dataset.mode = mode;
-        rep.setAttribute('aria-label', 'Tekrar modu: ' + REPEAT[mode]);
-        rep.querySelector('span').textContent = single ? 'Tekrarla' : (mode === 'ayet' ? 'Ayet' : 'Sure');
+        rep.setAttribute('aria-label', 'Tekrar modu: ' + repeatText(mode));
+        rep.querySelector('span').textContent = single ? 'Tekrarla' : (mode === 'ayet' ? 'Ayet' : asir() ? 'Hepsi' : 'Sure');
     }
     playerEl.addEventListener('click', (e) => {
         const b = e.target.closest('[data-p]');
@@ -306,7 +311,7 @@
             const order = single ? ['off', 'sure'] : ['off', 'ayet', 'sure'];
             state.repeat = order[(order.indexOf(repeatMode()) + 1) % order.length];
             save(); syncPlayer();
-            toast(single ? (state.repeat === 'off' ? 'Tekrar kapalı' : 'Bitince yeniden başlar') : REPEAT[state.repeat]);
+            toast(single ? (state.repeat === 'off' ? 'Tekrar kapalı' : 'Bitince yeniden başlar') : repeatText(state.repeat));
         }
     });
 
@@ -357,7 +362,7 @@
         const d = doneCount(sec.ogeler), t = sec.ogeler.length;
         const items = sec.ogeler.map((o, i) => {
             const done = !!state.done[o.id];
-            const meta = o.tur === 'sure' ? `${o.ayetSayisi} ayet` : (o.sayac ? 'Sayaçlı' : '');
+            const meta = o.tur === 'sure' ? `${o.ayetSayisi} ayet` : o.tur === 'ayet' ? `${o.sure} ${o.ayetler}` : (o.sayac ? 'Sayaçlı' : '');
             return `<li><a class="item${done ? ' is-done' : ''}${state.last === o.id ? ' is-last' : ''}" href="#/o/${o.id}">
                 <span class="item__no" aria-hidden="true"><span>${o.tur === 'sure' ? o.no : i + 1}</span>${kid() ? IC.star : IC.check}</span>
                 <span class="item__ad">${esc(o.ad)}${done ? '<span class="sr"> (ezberlendi)</span>' : ''}</span>
@@ -396,7 +401,7 @@
         const done = !!state.done[o.id];
         const sure = o.tur === 'sure';
 
-        const kick = sure ? `${o.no}. sure` : o.tur === 'dua' ? 'Namaz duası' : 'Zikir';
+        const kick = sure ? `${o.no}. sure` : o.tur === 'ayet' ? `${o.sure} suresi · ${o.ayetler}. ${o.satirlar.length > 1 ? 'ayetler' : 'ayet'}` : o.tur === 'dua' ? 'Namaz duası' : 'Zikir';
         const sub = sure
             ? `Kur'an'ın ${o.no}. suresi. ${o.yer}'de inmiştir, ${o.ayetSayisi} ayettir. Adı “${o.anlam}” anlamına gelir.`
             : o.nezaman;
@@ -411,11 +416,11 @@
                 <p class="row__meal">${esc(b.meal)}</p>
             </li>` : '';
         const rows = o.satirlar.map((s, i) => `
-            <li class="row${playable ? ' is-playable' : ''}" data-row="${i}"${rowAttrs(i, `${i + 1}. ayeti dinle`)}>
-                ${sure ? `<span class="row__no">${EQ}Ayet ${i + 1}</span>` : ''}
+            <li class="row${playable ? ' is-playable' : ''}" data-row="${i}"${rowAttrs(i, `${ayetNo(o, s, i)}. ayeti dinle`)}>
+                ${sure || o.tur === 'ayet' ? `<span class="row__no">${EQ}Ayet ${ayetNo(o, s, i)}</span>` : ''}
                 <p class="row__ar" lang="ar">${esc(s.ar)}</p>
                 <p class="row__tr">${esc(s.tr)}</p>
-                <p class="row__meal">${esc(s.meal)}</p>
+                ${s.meal ? `<p class="row__meal">${s.grup ? `<b class="row__grup">${esc(s.grup)}. ayetler:</b> ` : ''}${esc(s.meal)}</p>` : ''}
             </li>`).join('');
         const chip = (k, label) => `<button type="button" class="chip" data-show="${k}" aria-pressed="${state.show[k]}"><i aria-hidden="true"></i>${label}</button>`;
 
@@ -586,6 +591,7 @@
                 <li><b>Kıraat:</b> ${esc(DATA.kari.ad)}. Ayet ayet kayıtlar EveryAyah.com arşivinden alınır.</li>
                 <li><b>Anlamlar:</b> sade bir dille yazılmıştır; Diyanet İşleri Başkanlığı meali esas alınmıştır.</li>
                 <li><b>Kısa tefsirler:</b> Kur'an Yolu Tefsiri (Diyanet İşleri Başkanlığı), Elmalılı M. Hamdi Yazır'ın Hak Dini Kur'an Dili ve İbn Kesîr tefsiri esas alınarak özetlenmiştir.</li>
+                <li><b>Aşr-ı Şerifler:</b> liste Diyanet İşleri Başkanlığı'nın ezber ve aşır programlarına göre hazırlanmıştır. Anlamlar Diyanet İşleri Başkanlığı mealinden (Tanzil) değiştirilmeden alınmıştır; mealde birlikte çevrilen ayetlerin anlamı grubun ilk ayetinde verilir. Okunuşlar qurandatabase.org Türkçe okunuşundan alınmıştır; her ayetin ünsüz harfleri Arapça metinle karşılaştırılmış, bulunan hatalar düzeltilmiştir.</li>
                 <li><b>Dua ve zikirler:</b> Diyanet İlmihali ve her duanın altında belirtilen hadis kaynakları.</li>
             </ul>
             <h4>Mezhep</h4>

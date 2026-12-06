@@ -1,6 +1,6 @@
 # Ezberler
 
-Kısa sureler (Fâtiha, Duhâ → Nâs), namaz duaları ve zikirler için statik ezber uygulaması.
+Kısa sureler (Fâtiha, Duhâ → Nâs), Aşr-ı Şerifler (namazda zamm-ı sure olarak okunan 45 ayet grubu), namaz duaları ve zikirler için statik ezber uygulaması.
 Yayın adresi: https://hcguler.github.io/mektep/ezberler/
 
 ## Dosyalar
@@ -17,6 +17,7 @@ Depo kökündeki `tools/` klasöründe:
 | --- | --- |
 | `tools/ezberler-anlatim.json` | Her ezber için sesli anlatım metni (ad + anlam + kısa tefsir; tam + parçalı). Ekranda gösterilmez; biçimi `tools/namaz-anlatim.json` ile aynıdır. |
 | `tools/ezberler-anlatim.mjs` | `data.js` değişince anlatım metnini yeniden üretir: `node tools/ezberler-anlatim.mjs` |
+| `tools/ezberler-asirlar.mjs` | Aşr-ı Şerifler bölümünü `data.js` içine yazar: Arapça (Tanzil Simple) ve meal (Diyanet, Tanzil) değiştirilmeden; okunuş qurandatabase.org Türkçe okunuşundan, her ayet Arapça ünsüz iskeletiyle denetlenir ve bulunan hatalar üreticideki `DUZELT` listesiyle düzeltilir. Açıklama, "Akılda kalsın" ve kaynak üreticide elle yazılıdır. `node tools/ezberler-asirlar.mjs`, ardından `node tools/ezberler-anlatim.mjs` |
 | `tools/ezberler-ses-indir.py` | Suûd eş-Şüreym ayet kayıtlarını `audio/` altına indirir ve `audio/manifest.json` yazar. |
 
 ## Ses
@@ -62,6 +63,12 @@ kısa tefsir ya da açıklama, "Akılda kalsın", kaynak.
 - Kıraat: Suûd eş-Şüreym, EveryAyah.com ayet kayıtları.
 - Kısa tefsirler: Kur'an Yolu Tefsiri (Diyanet İşleri Başkanlığı), Elmalılı M. Hamdi Yazır, İbn Kesîr esas alınarak özetlenmiştir.
 - Dua ve zikirler: Diyanet İlmihali ve `data.js` içinde her ögenin `kaynak` alanında belirtilen hadis kaynakları.
+- Aşr-ı Şerifler: liste "Mektep – Namaz Sureleri Öneri Listesi" (DİB Hafızlık Tekrar Programı 2024 aşırları, Yaz Kur'an Kursları ezber programı ve yaygın ezberler). Meal: Diyanet İşleri Başkanlığı (Tanzil, tr.diyanet), değiştirilmeden; okunuş: qurandatabase.org Türkçe okunuşu (düzeltmeleri `tools/ezberler-asirlar.mjs`).
+
+## Bilinen eksikler
+
+- Aşr-ı Şerifler okunuşlarında yalnızca ünsüzler Arapça metinle denetlenir; ünlü ve uzatmalar denetlenmez.
+- Tanzil'deki Diyanet mealinde birkaç yazım kusuru vardır (ör. Mü'minûn 114-115: `Allah' "Pek az…`); kaynak metin değiştirilmeden bırakılmıştır.
 
 ## Sesli anlatım
 

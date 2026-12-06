@@ -22,7 +22,7 @@
   ],
   "shortcuts": [
     { "name": "Namaz Yolculuğu", "short_name": "Namaz", "description": "Adım adım namaz rehberi", "url": "namaz.html", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
-    { "name": "Ezberler", "short_name": "Ezberler", "description": "Sureler, namaz duaları ve zikirler", "url": "ezberler/", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Ezberler", "short_name": "Ezberler", "description": "Sureler, aşırlar, namaz duaları ve zikirler", "url": "ezberler/", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
     { "name": "İslam'da Kavram Haritası", "short_name": "Kavramlar", "description": "Helal, haram, mubah, müstehab ve dahası", "url": "kavram/", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
     { "name": "Kur'an'dan Davranış Modeli", "short_name": "Davranışlar", "description": "Günün 24 saati için Kur'an'dan davranışlar", "url": "davranis/", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
     { "name": "Esmâ-ül Hüsnâ", "short_name": "Esmâ", "description": "Allah'ın güzel isimleri", "url": "esma/", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },

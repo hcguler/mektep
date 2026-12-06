@@ -28,6 +28,51 @@
    "ihlas",
    "felak",
    "nas",
+   "bakara-1-5",
+   "bakara-255-257",
+   "bakara-285-286",
+   "hasr-21-24",
+   "fetih-27-29",
+   "tevbe-128-129",
+   "aliimran-26-27",
+   "aliimran-18-19",
+   "aliimran-190-194",
+   "fussilet-30-32",
+   "fussilet-33-36",
+   "furkan-63-77",
+   "bakara-152-157",
+   "kehf-1-10",
+   "bakara-136",
+   "aliimran-64",
+   "bakara-183-186",
+   "aliimran-102-108",
+   "aliimran-1-9",
+   "enam-160-165",
+   "yunus-61-65",
+   "ibrahim-35-41",
+   "isra-78-84",
+   "kehf-107-110",
+   "hac-77-78",
+   "muminun-1-11",
+   "nur-35-38",
+   "rum-20-27",
+   "lokman-12-19",
+   "ahzab-41-48",
+   "yasin-1-12",
+   "yasin-77-83",
+   "mumin-7-9",
+   "ahkaf-13-16",
+   "hucurat-10-13",
+   "rahman-1-13",
+   "hadid-20-21",
+   "saf-10-14",
+   "tahrim-6-8",
+   "zumer-73-75",
+   "zumer-53-55",
+   "isra-110-111",
+   "muminun-114-118",
+   "talak-2-3",
+   "taha-25-35",
    "ezan-duasi",
    "subhaneke",
    "euzu-besmele",
@@ -57,7 +102,7 @@
     0.8
    ],
    [
-    "Kısa sureler, namaz duaları ve zikirler.",
+    "Kısa sureler, aşr-ı şerifler, namaz duaları ve zikirler.",
     1.2
    ],
    "Fâtiha Suresi. Kur'an-ı Kerim'in birinci suresidir.",
@@ -897,6 +942,1440 @@
    ],
    [
     "Vesvese fısıldar, Allah'ı anınca siner.",
+    1.6
+   ],
+   "Elif Lâm Mîm. Bakara suresinin bir ile beşinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Bakara suresinin ilk beş ayetidir.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Elif, Lam, Mim.",
+   "Bu, doğruluğu şüphe götürmeyen ve Allah'a karşı gelmekten sakınanlara yol gösteren Kitap'dır.",
+   "Onlar, gaybe inanırlar, namazı kılarlar, kendilerine verdiğimiz rızıktan yerli yerince sarfederler.",
+   "Onlar, sana indirilen Kitap'a da, senden önce indirilenlere de inanırlar, ahirete de yalnız onlar kesinlikle inanırlar.",
+   [
+    "İşte Rab'lerinin yolunda olanlar ve saadete erişenler bunlardır.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Bakara suresi harf-i mukattaa ile açılır.",
+   "Ayetler Kur'an'ı, doğruluğu şüphe götürmeyen ve Allah'a karşı gelmekten sakınanlara yol gösteren kitap olarak tanıtır.",
+   [
+    "Ardından bu kimselerin vasıflarını sayar: gayba inanırlar, namazı kılarlar, verilen rızıktan infak ederler, önceki kitaplara ve ahirete kesin olarak inanırlar.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Kur'an yol gösterir, ondan yararlanan, inanan ve namazını kılan kimsedir.",
+    1.6
+   ],
+   "Âyetü'l-Kürsî ve devamı. Bakara suresinin iki yüz elli beş ile iki yüz elli yedinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Âyetü'l-Kürsî, yani iki yüz elli beşinci ayet, Zikirler bölümünde tek başına da vardır.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Allah, O'ndan başka tanrı olmayan, kendisini uyuklama ve uyku tutmayan, diri, her an yaratıklarını gözetip durandır. Göklerde olan ve yerde olan ancak O'nundur. O'nun izni olmadan katında şefaat edecek kimdir? Onların işlediklerini ve işleyeceklerini bilir, dilediğinden başka ilminden hiçbir şeyi kavrayamazlar. Hükümranlığı gökleri ve yeri kaplamıştır, onların gözetilmesi O'na ağır gelmez. O yücedir, büyüktür.",
+   "Dinde zorlama yoktur, Artık hak ile batıl iyice ayrılmıştır. Tağutu saptırıcıları inkar edip Allah'a inanan kimse, kopmak bilmeyen sağlam bir kulpa sarılmıştır. Allah işitendir, bilendir.",
+   [
+    "Allah inananların dostudur, onları karanlıklardan aydınlığa çıkarır. İnkar edenlerin ise dostları tağuttur. Onları aydınlıktan karanlıklara sürüklerler. İşte onlar cehennemliklerdir, onlar orada temelli kalacaklardır.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Âyetü'l-Kürsî, Allah'ın diri olduğunu, her şeyi ayakta tuttuğunu, ilminin ve hükümranlığının gökleri ve yeri kuşattığını anlatır.",
+   "Peygamberimiz, Übey bin Kâ'b'ın bu ayeti Kur'an'ın en büyük ayeti olarak söylemesini onaylamıştır.",
+   [
+    "Devamındaki ayetler dinde zorlama olmadığını ve Allah'ın, inananları karanlıklardan aydınlığa çıkaran dostları olduğunu bildirir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "O'nun ilmi ve hükmü her şeyi kuşatır, O'na inanan, kopmayan kulpa tutunmuştur.",
+    1.6
+   ],
+   "Âmenerrasûlü. Bakara suresinin iki yüz seksen beş ile iki yüz seksen altıncı ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Yatsı namazından sonra okunması yaygın bir gelenektir.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Peygamber ve inananlar, ona Rabb'inden indirilene inandı. Hepsi Allah'a, meleklerine, kitaplarına, peygamberlerine inandı. Peygamberleri arasından hiçbirini ayırdetmeyiz, işittik, itaat ettik, Rabbimiz! Affını dileriz, dönüş Sanadır dediler.",
+   [
+    "Allah kişiye ancak gücünün yeteceği kadar yükler, kazandığı iyilik lehine, ettiği kötülük de aleyhinedir. Rabbimiz! Eğer unutacak veya yanılacak olursak bizi sorumlu tutma. Rabbimiz bizden öncekilere yüklediğin gibi, bize de ağır yük yükleme. Rabbimiz! Bize gücümüzün yetmeyeceği şeyi taşıtma, bizi affet, bizi bağışla, bize acı. Sen Mevlamızsın, kafirlere karşı bize yardım et.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Bakara suresinin son iki ayetidir.",
+   "Peygamberin ve müminlerin Allah'a, meleklerine, kitaplarına ve peygamberlerine iman ettiğini, işitip itaat ettiklerini bildirir.",
+   "Allah'ın kimseye gücünün üstünde yük yüklemediğini haber verir ve af, bağışlanma ve yardım dileyen bir duayla biter.",
+   [
+    "Peygamberimiz, bu iki ayeti geceleyin okuyana bunların yeteceğini bildirmiştir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "İman ettik, işittik, itaat ettik, gücümüzün yetmediğini Rabbimizden affetmesini dileriz.",
+    1.6
+   ],
+   "Lev Enzelnâ / Hüvallâhüllezî. Haşr suresinin yirmi bir ile yirmi dördüncü ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Sabah ve akşam namazlarından sonra okunması yaygın bir gelenektir.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Eğer Biz Kuran'ı bir dağa indirmiş olsaydık, sen, onun, Allah korkusuyla başeğerek parça parça olduğunu görürdün. Bu misalleri, insanlar düşünsünler diye veriyoruz.",
+   "O, görüleni de görülmeyeni de bilen, kendisinden başka tanrı olmayan Allah'tır. O, acıyıcı olandır, acıyandır.",
+   "O, kendisinden başka tanrı olmayan, hükümran, çok kutsal, esenlik veren, güvenlik veren, görüp gözeten, güçlü, buyruğunu herşeye geçiren, ulu olan, Allah'tır. Allah onların koştukları eşlerden ortaklardan münezzehtir.",
+   [
+    "O, vareden, güzel yaratan, yarattıklarına şekil veren, en güzel adlar kendisinin olan Allah'tır. Göklerde ve yerde olanlar O'nu tesbih ederler. O güçlüdür, Hakim'dir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Haşr suresinin son dört ayetidir.",
+   "Kur'an bir dağa indirilseydi, dağın Allah korkusuyla parça parça olacağını bir misalle anlatır.",
+   "Ardından Allah'ı güzel isimleriyle tanıtır: görüleni ve görülmeyeni bilen, hükümran, kutsal, esenlik ve güven veren, yaratan ve şekil veren.",
+   [
+    "Göklerde ve yerde olanların O'nu tesbih ettiğini bildirir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Kur'an'ın ağırlığını dağ taşıyamazdı, en güzel isimler Allah'ındır.",
+    1.6
+   ],
+   "Lekad Sadakallâhu. Fetih suresinin yirmi yedi ile yirmi dokuzuncu ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Öğle namazından sonra okunması yaygın bir gelenektir.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "And olsun ki Allah, Peygamberinin rüyasının gerçek olduğunu tasdik eder. Ey inananlar! Siz, Allah dilerse, güven içinde, başlarınızı tıraş etmiş veya saçlarınızı kısaltmış olarak, korkmadan Mescidi Haram'a gireceksiniz. Allah, sizin bilmediğinizi bilir. Size, bundan başka, yakın zamanda bir zafer verecektir.",
+   "Bütün dinlerden üstün kılmak üzere, Peygamberini, doğruluk rehberi Kuran ve hak din ile gönderen O'dur. Şahit olarak Allah yeter.",
+   [
+    "Muhammed Allah'ın elçisidir. Onun beraberinde bulunanlar, inkarcılara karşı sert, birbirlerine merhametlidirler. Onları rükua varırken, secde ederken, Allah'tan lütuf ve hoşnudluk dilerken görürsün. Onlar, yüzlerindeki secde izi ile tanınırlar. İşte bu, onların Tevrat'ta anlatılan vasıflarıdır. İncil'de de şöyle vasıflandırılmışlardı: Filizini çıkarmış, onu kuvvetlendirmiş, kalınlaşmış, gövdesi üzerine dikilmiş, ekincilerin hoşuna giden ekin gibidirler. Allah böylece bunları çoğaltıp kuvvetlendirmekle inkarcıları öfkelendirir. Allah, inanıp yararlı işler işleyenlere, bağışlama ve büyük ecir vadetmiştir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Fetih suresinin son üç ayetidir.",
+   "Allah'ın, Peygamberinin Mescid-i Haram'a güven içinde girileceğine dair rüyasını doğruladığını bildirir.",
+   "Peygamberini doğru yol rehberi ve hak din ile gönderenin Allah olduğunu söyler.",
+   [
+    "Son ayet, Peygamberimizle beraber olanların birbirine merhametini, rükû ve secdelerini ve yüzlerindeki secde izini anlatır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Muhammed Allah'ın elçisidir, onunla beraber olanlar birbirine merhametlidir.",
+    1.6
+   ],
+   "Lekad Câeküm. Tevbe suresinin yüz yirmi sekiz ile yüz yirmi dokuzuncu ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "İki uzun ayettir.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Ey inananlar! And olsun ki, içinizden size, sıkıntıya uğramanız kendisine ağır gelen, size düşkün, inananlara şefkatli ve merhametli bir peygamber gelmiştir.",
+   [
+    "Eğer yüz çevirirlerse de ki: Allah bana yeter, O'ndan başka tanrı yoktur, yalnız O'na güveniyorum, O büyük arşın Rabbidir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Tevbe suresinin son iki ayetidir.",
+   "İnananlara, sıkıntıya uğramaları kendisine ağır gelen, onlara düşkün, şefkatli ve merhametli bir peygamber geldiğini bildirir.",
+   [
+    "Son ayet, yüz çevirenlere karşı Allah'ın yeteceğini ve yalnız O'na güvenmeyi öğretir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Peygamberimiz ümmetine düşkündür, mümin, Allah bana yeter der.",
+    1.6
+   ],
+   "Kulillâhümme Mâlike'l-Mülk. Âl-i İmrân suresinin yirmi altı ile yirmi yedinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "İki uzun ayettir.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "De ki: Mülkün sahibi olan Allah'ım! Mülkü dilediğine verirsin, dilediğinden çekip alırsın, dilediğini aziz kılar, dilediğini alçaltırsın, iyilik elindedir. Doğrusu Sen, her şeye Kadir'sin.",
+   [
+    "Geceyi gündüze, gündüzü geceye geçirirsin, ölüden diri, diriden ölü çıkarırsın, dilediğini hesapsız rızıklandırırsın.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Mülkün sahibinin Allah olduğunu, mülkü dilediğine verip dilediğinden aldığını, dilediğini aziz kılıp dilediğini alçalttığını bildirir.",
+   "Hayrın O'nun elinde olduğunu söyler.",
+   [
+    "Geceyi gündüze, gündüzü geceye katan, ölüden diri, diriden ölü çıkaran ve dilediğini hesapsız rızıklandıranın da O olduğunu anlatır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Mülk de izzet de Allah'ındır, hayır O'nun elindedir.",
+    1.6
+   ],
+   "Şehidallâhu. Âl-i İmrân suresinin on sekiz ile on dokuzuncu ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Allah, melekler ve adaleti yerine getiren ilim sahibleri, O'ndan başka tanrı olmadığına şahidlik etmişlerdir. O'ndan başka tanrı yoktur, O güçlüdür, Hakim'dir.",
+   [
+    "Allah katında din, şüphesiz İslam'dır. Ancak, Kitap verilenler, kendilerine ilim geldikten sonra, aralarındaki ihtiras yüzünden ayrılığa düştüler. Allah'ın ayetlerini kim inkar ederse bilsin ki, Allah hesabı çabuk görür.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Allah'ın, meleklerin ve adaleti gözeten ilim sahiplerinin, O'ndan başka ilâh olmadığına şahitlik ettiğini bildirir.",
+   "Allah katında dinin İslâm olduğunu söyler.",
+   [
+    "Kitap verilenlerin, kendilerine ilim geldikten sonra aralarındaki ihtiras yüzünden ayrılığa düştüklerini haber verir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Tevhide Allah, melekler ve ilim sahipleri şahittir.",
+    1.6
+   ],
+   "İnne fî Halkıs-Semâvâti. Âl-i İmrân suresinin yüz doksan ile yüz doksan dördüncü ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Gece namazında da okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelmesinde akıl sahiblerine şüphesiz deliller vardır.",
+   "Onlar ayakta iken, otururken, yan yatarken Allah'ı anarlar, göklerin ve yerin yaratılışını düşünürler: Rabbimiz! Sen bunu boşuna yaratmadın, Sen münezzehsin. Bizi ateşin azabından koru.",
+   "Rabbimiz! Sen ateşe kimi sokarsan, onu şüphesiz rezil etmiş olursun, zulmedenlerin hiç yardımcıları yoktur.",
+   "Rabbimiz! Doğrusu biz Rabbinize inanın diye inanmaya çağıran bir çağırıcıyı işittik de iman ettik. Rabbimiz! Günahlarımızı bize bağışla, kötülüklerimizi ört, canımızi iyilerle beraber al.",
+   [
+    "Rabbimiz! Peygamberlerinle vadettiklerini bize ver, kıyamet günü bizi rezil etme. Sen şüphesiz sözünden caymazsın.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Göklerin ve yerin yaratılışında, gece ile gündüzün art arda gelişinde akıl sahipleri için deliller olduğunu bildirir.",
+   "Akıl sahipleri ayakta, otururken ve yan yatarken Allah'ı anar, yaratılışı düşünür ve Rablerinin bunu boşuna yaratmadığını söyleyerek dua ederler.",
+   [
+    "Peygamberimiz gece uyandığında Âl-i İmrân suresinin son on ayetini okurdu, bu ayetler onların başıdır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Kâinatı düşünen, Rabbinin onu boşuna yaratmadığını anlar.",
+    1.6
+   ],
+   "İnnellezîne Kâlû Rabbünallâh. Fussılet suresinin otuz ile otuz ikinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   [
+    "Rabbimiz Allah'tır deyip sonra da doğrulukta devam edenler, onları, melekler, ölümleri anında: Korkmayınız, üzülmeyiniz, size söz verilen cennetle sevinin, biz dünya hayatında da, ahirette de size dostuz. Burada, canlarınızın çektiği, umduğunuz şeyler, bağışlayan ve acıyan Allah katından bir ziyafet olarak size sunulur diyerek inerler.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Rabbimiz Allah'tır deyip sonra doğrulukta devam edenlere meleklerin indiğini bildirir.",
+   "Melekler onlara korkmamalarını ve üzülmemelerini söyler, vaat edilen cenneti müjdeler.",
+   [
+    "Dünyada da ahirette de onların dostu olduklarını haber verirler.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Rabbimiz Allah deyip dosdoğru yürüyene melekler dost olur.",
+    1.6
+   ],
+   "Ve Men Ahsenü Kavlen. Fussılet suresinin otuz üç ile otuz altıncı ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Bu aralığın hemen ardından, otuz yedinci ve otuz sekizinci ayetlerde secde ayeti gelir, aralık otuz altıncı ayette bittiği için secde gerekmez.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Doğrusu ben, kendini Allah'a verenlerdenim diyen, yararlı iş işleyen ve Allah'a çağıran kimseden daha güzel sözlü kim vardır.",
+   "İyilik ve fenalık bir değildir. Ey inanan kişi: Sen, fenalığı en güzel şekilde sav, o zaman, seninle arasında düşmanlık bulunan kişinin yakın bir dost gibi olduğunu görürsün.",
+   "Bu, ancak sabredenlere vergidir, bu ancak o büyük hazzı tadanlara vergidir.",
+   [
+    "Şeytan seni dürtecek olursa Allah'a sığın, doğrusu O, işitendir, bilendir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Allah'a çağıran, yararlı iş işleyen ve kendini Allah'a verdiğini söyleyenden daha güzel sözlü kimse olmadığını bildirir.",
+   "İyilikle kötülüğün bir olmadığını, kötülüğü en güzel şekilde savmanın, düşmanı yakın bir dosta çevirebileceğini öğretir.",
+   [
+    "Şeytan dürttüğünde Allah'a sığınmayı emreder.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Kötülüğü en güzel şekilde sav, düşman dost olur.",
+    1.6
+   ],
+   "İbâdurrahmân. Furkān suresinin altmış üç ile yetmiş yedinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Uzun olduğundan iki rekâta bölünerek de okunabilir.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Rahman'ın kulları yeryüzünde mütevazı yürürler. Bilgisizler kendilerine takıldıkları zaman onlara güzel ve yumuşak söz söylerler.",
+   "Onlar, gecelerini Rableri için kıyama durarak ve secdeye vararak geçirirler.",
+   "Onlar, Rabbimiz! Bizden cehennem azabını uzaklaştır, doğrusu onun azabı sürekli ve acıdır. Orası şüphesiz kötü bir yer ve kötü bir duraktır derler.",
+   "Onlar, sarfettikleri zaman ne israf ederler ne de cimrilik, ikisi arasında orta bir yol tutarlar.",
+   "Onlar, Allah'ın yanında başka tanrı tutup ona yalvarmazlar. Allah'ın haram kıldığı cana haksız yere kıymazlar. Zina etmezler. Bunları yapan günaha girmiş olur.",
+   "Kıyamet günü azabı kat kat olur, orada, alçaltılarak temelli kalır.",
+   "Ancak tevbe eden, inanıp yararlı iş işleyenlerin, işte Allah onların kötülüklerini iyiliklere çevirir. Allah bağışlar ve merhamet eder.",
+   "Kim tevbe edip yararlı iş işlerse, şüphesiz o, Allah'a gereği gibi yönelmiş olur.",
+   "Onlar yalan yere şehadet etmezler, faydasız birşeye rastladıkları zaman yüz çevirip vakarla geçerler.",
+   "Kendilerine Rablerinin ayetleri hatırlatıldığı zaman, onlara karşı kör ve sağır davranmazlar.",
+   "Onlar: Rabbimiz! Bize eşlerimizden ve çocuklarımızdan gözümüzün aydınlığı olacak insanlar ihsan et ve bizi, Allah'a karşı gelmekten sakınanlara önder yap derler.",
+   "İşte onlar, sabrettiklerinden ötürü cennetin en yüksek dereceleriyle mükafatlandırılırlar. Orada esenlik ve dirlik dilekleriyle karşılanırlar.",
+   "Orada temellidirler. Orası ne güzel bir yer ve ne güzel duraktır.",
+   [
+    "De ki: İbadetiniz duanız olmasa Rabbim size ne diye değer versin? Ey inkarcılar! Yalanladığınız için, azap yakanızı bırakmayacaktır.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Rahmân'ın kullarının vasıflarını sayar: yeryüzünde tevazu ile yürür, bilgisizlere yumuşak söz söyler, geceyi kıyam ve secdeyle geçirir, harcamada orta yolu tutarlar.",
+   "Allah'a ortak koşmaktan, haksız yere cana kıymaktan ve zinadan uzak dururlar, tevbe edenin kötülüklerini Allah iyiliklere çevirir.",
+   [
+    "Eşlerinden ve çocuklarından göz aydınlığı isteyen dua da bu ayetlerdedir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Rahmân'ın kulu tevazu ile yürür, dengeli harcar, ailesi için dua eder.",
+    1.6
+   ],
+   "Fezkürûnî / İnnâ Lillâh. Bakara suresinin yüz elli iki ile yüz elli yedinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Artık Beni anın, Ben de sizi anayım, Bana şükredin, nankörlük etmeyin.",
+   "Ey İnananlar! Sabır ve namazla yardım dileyin. Allah, muhakkak ki sabredenlerle beraberdir.",
+   "Allah yolunda öldürülenlere Ölüler demeyin, zira onlar diridirler, fakat siz farkında değilsiniz.",
+   "Muhakkak sizi biraz korku, biraz açlık ve mallardan, canlardan, ürünlerden biraz eksiltmekle deneriz, sabredenleri müjdele.",
+   "Onlara bir musibet geldiğinde: Biz Allah'ınız ve elbette O'na döneceğiz derler.",
+   [
+    "Rablerinin mağfiret ve rahmeti onlaradır. O'nun yolunda olanlar da onlardır.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Beni anın, ben de sizi anayım buyruğuyla başlar, şükretmeyi ve sabır ile namazla yardım istemeyi öğretir.",
+   "Allah yolunda öldürülenlerin diri olduğunu bildirir.",
+   [
+    "Korku, açlık ve kayıplarla denenen ve musibet anında Allah'a ait olduklarını ve O'na döneceklerini söyleyen sabırlıları müjdeler.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Allah'ı anan anılır, musibette İnnâ lillâh diyen sabırlıdır.",
+    1.6
+   ],
+   "Kehf'in İlk On Ayeti. Kehf suresinin bir ile onuncu ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Hamd Allah'a mahsustur ki, kendi katından şiddetli bir baskını haber vermek ve yararlı iş yapan müminlere, içinde temelli kalacakları güzel bir mükafatı müjdelemek ve: Allah çocuk edindi diyenleri uyarmak için kuluna eğri bir taraf bırakmadığı dosdoğru Kitap'ı indirmiştir.",
+   "Allah'ın çocuk edindiğine dair ne kendilerinin ve ne de babalarının bir bilgisi vardır. Ağızlarından çıkan söz ne büyük iftiradır. Onlar yalnız ve yalnız yalan söylerler.",
+   "Bu söze inanmayanların ardından üzülerek nerdeyse kendini mahvedeceksin.",
+   "İnsanların hangisinin daha iyi iş işlediğini ortaya koyalım diye, yeryüzünde olan şeyleri, yeryüzünün süsü yaptık.",
+   "Şüphesiz Biz, yeryüzünde olanları kupkuru bir toprak haline getirebiliriz.",
+   "Yoksa sen Mağara ve Kitap ehlini şaşılacak ayetlerimizden mi zannettin.",
+   [
+    "Birkaç genç mağaraya sığınmış: Rabbimiz! Katından bize rahmet ver ve işimizde doğruyu göster, bizi başarılı kıl demişlerdi.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Allah'ın kuluna eğrilik bulunmayan, dosdoğru kitabı indirdiğini, onunla inanıp yararlı iş yapanları müjdelediğini ve Allah çocuk edindi diyenleri uyardığını bildirir.",
+   "Yeryüzündeki süsün bir imtihan olduğunu anlatır ve mağaraya sığınan gençlerin rahmet ve doğruluk isteyen duasıyla biter.",
+   [
+    "Peygamberimiz, Kehf suresinin başından on ayeti ezberleyenin Deccâl'den korunacağını bildirmiştir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Dünya süsü bir imtihandır, mağaradaki gençler gibi Rabbinden rahmet ve doğruluk iste.",
+    1.6
+   ],
+   "Kûlû Âmennâ Billâhi. Bakara suresinin yüz otuz altıncı ayetidir.",
+   "Sabah namazının sünnetinin birinci rekâtında okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   [
+    "Allah'a, bize gönderilene, İbrahim'e, İsmail'e, İshak'a, Yakub'a ve torunlarına gönderilene, Musa ve İsa'ya verilene, Rableri tarafından peygamberlere verilene, onları birbirinden ayırt etmeyerek inandık, biz O'na teslim olanlarız deyin.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Müminlere, Allah'a ve İbrahim, İsmail, İshak, Yakub, Musa ve İsa ile bütün peygamberlere indirilene, aralarında ayrım yapmadan inandıklarını söylemelerini emreder.",
+   [
+    "Peygamberimiz sabah namazının sünnetinin birinci rekâtında bu ayeti okurdu.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Peygamberler arasında ayrım yapmadan hepsine inanırız, biz Allah’a teslim olanlarız.",
+    1.6
+   ],
+   "Kul Yâ Ehle'l-Kitâbi Teâlev. Âl-i İmrân suresinin altmış dördüncü ayetidir.",
+   "Sabah namazının sünnetinin ikinci rekâtında okunur.",
+   "Müslim'deki başka bir rivayette ikinci rekâtta Âl-i İmrân suresinin elli ikinci ayeti okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   [
+    "De ki: Ey Kitap ehli! Ancak Allah'a kulluk etmek, O'na bir şeyi eş koşmamak, Allah'ı bırakıp birbirimizi rab olarak benimsememek üzere, bizimle sizin aranızda müşterek bir söze gelin. Eğer yüz çevirirlerse: Bizim müslüman olduğumuza şahid olun deyin.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Kitap ehlini, yalnız Allah'a kulluk etmek, O'na ortak koşmamak ve birbirini rab edinmemek üzere ortak bir söze çağırır.",
+   "Yüz çevirirlerse müminlere, Müslüman olduklarına şahit olunmasını söylemelerini öğretir.",
+   [
+    "Peygamberimiz sabah namazının sünnetinin ikinci rekâtında bu ayeti okurdu.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Ortak söz şudur: yalnız Allah’a kulluk.",
+    1.6
+   ],
+   "Kütibe Aleykümüs-Sıyâm. Bakara suresinin yüz seksen üç ile yüz seksen altıncı ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Ramazan ayında okunması yaygındır.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Ey İnananlar! Oruç, sizden öncekilere farz kılındığı gibi, Allah'a karşı gelmekten sakınasınız diye, size sayılı günlerde farz kılındı. İçinizden hasta olan veya yolculukta bulunan, tutamadığı günlerin sayısınca diğer günlerde tutar. Oruca dayanamıyanlar, bir düşkünü doyuracak kadar fidye verir. Kim gönülden iyilik yaparsa o iyilik kendisinedir. Oruç tutmanız eğer bilirseniz sizin için hayırlıdır.",
+   "Ramazan ayı, ki onda Kuran, insanlara yol gösterici ve doğruyu yanlıştan ayırıcı belgeler olarak indirildi. Sizden bu ayı idrak eden, onda oruç tutsun, hasta veya yolculukta olan, tutamadığı günlerin sayısınca diğer günlerde tutsun. Allah size kolaylık ister, zorluk istemez. Bu kolaylıkları, sayıyı tamamlamanız ve size yol gösterdiğine karşılık O'nu ululamanız için meşru kılmıştır, ola ki şükredersiniz.",
+   [
+    "Kullarım sana Beni sorarlarsa, bilsinler ki Ben, şüphesiz onlara yakınım. Benden isteyenin, dua ettiğinde duasını kabul ederim. Artık onlar da davetimi kabul edip Bana inansınlar ki doğru yolda yürüyenlerden olsunlar.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Orucun, önceki ümmetlere olduğu gibi müminlere de takva için farz kılındığını bildirir, hasta ve yolcunun tutamadığı günleri sonra tutacağını söyler.",
+   "Kur'an'ın Ramazan ayında indirildiğini haber verir.",
+   [
+    "yüz seksen altıncı ayette Allah, kullarına yakın olduğunu ve dua edenin duasına icabet ettiğini bildirir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Oruç takva içindir, Allah kuluna yakındır, duasına icabet eder.",
+    1.6
+   ],
+   "Va'tasımû Bi Hablillâh. Âl-i İmrân suresinin yüz iki ile yüz sekizinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Ey inananlar! Allah'tan, sakınılması gerektiği gibi sakının, sizler ancak müslüman olarak can verin.",
+   "Toptan Allah'ın ipine sarılın, ayrılmayın. Allah'ın size olan nimetini anın: Düşmandınız, kalblerinizin arasını uzlaştırdı da onun nimeti sayesinde kardeş oldunuz. Bir ateş çukurunun kenarında idiniz, sizi oradan kurtardı. Allah, doğru yola erişesiniz diye size böylece ayetlerini açıklar.",
+   "Sizden, iyiye çağıran, doğruluğu emreden ve fenalıktan meneden bir cemaat olsun. İşte başarıya erişenler yalnız onlardır.",
+   "Kendilerine belgeler geldikten sonra ayrılan ve ayrılığa düşenler gibi olmayın. Bir takım yüzlerin ağaracağı ve bir takım yüzlerin kararacağı günde büyük azab onlaradır. Yüzleri kararanlara: İnanmanızdan sonra inkar eder misiniz? İnkar etmenizden dolayı tadın azabı denecektir.",
+   "Yüzleri ağaranlar ise Allah'ın rahmetindedirler. Onlar orada temellidirler.",
+   [
+    "İşte bunlar, sana doğru olarak okuduğumuz Allah'ın ayetleridir. Allah hiç kimseye zulmetmek istemez.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Allah'tan gereği gibi sakınmayı ve ancak Müslüman olarak can vermeyi emreder.",
+   "Hep birlikte Allah'ın ipine sarılmayı, ayrılığa düşmemeyi ve düşmanken kalpleri birleştiren nimeti anmayı öğütler.",
+   [
+    "Müminlerin içinden iyiliğe çağıran ve kötülükten alıkoyan bir topluluk bulunmasını ister.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Hep birlikte Allah'ın ipine sarılın, ayrılmayın.",
+    1.6
+   ],
+   "Âl-i İmrân'ın Başı / Rabbenâ Lâ Tüzığ. Âl-i İmrân suresinin bir ile dokuzuncu ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Elif, Lam, Mim.",
+   "Allah, Ondan başka tanrı olmayan, diri, her an yaratıklarını gözetip durandır.",
+   "Kendisinden önceki Kitapları tasdik eden Hak Kitap'ı sana indirdi. Önceden insanlara yol gösterici olarak Tevrat ve İncil'i de indirmişti. O, doğruyu yanlıştan ayıran Kitap'ı indirdi. Doğrusu Allah'ın ayetlerini inkar edenler için şiddetli azab vardır. Allah güçlüdür, mazlumların öcünü alır.",
+   "Şüphesiz gökte ve yerde hiçbir şey Allah'tan gizli kalmaz.",
+   "Ana rahminde sizi dilediği gibi şekillendiren O'dur. O'ndan başka tanrı yoktur, güçlüdür, Hakim'dir.",
+   "Sana Kitap'ı indiren O'dur. Onda Kitap'ın temeli olan kesin anlamlı ayetler vardır, diğerleri de çeşitli anlamlıdırlar. Kalblerinde eğrilik olan kimseler, fitne çıkarmak, kendilerine göre yorumlamak için onların çeşitli anlamlı olanlarına uyarlar. Oysa onların yorumunu ancak Allah bilir. İlimde derinleşmiş olanlar: Ona inandık, hepsi Rabbimiz'in katındandır derler. Bunu ancak akıl sahipleri düşünür.",
+   "Rabbimiz! Bizi doğru yola erdirdikten sonra kalblerimizi eğriltme, katından bize rahmet bağışla, şüphesiz Sen sonsuz bağışta bulunansın.",
+   [
+    "Rabbimiz! Doğrusu geleceği şüphe götürmeyen günde, insanları toplayacak olan Sensin. Şüphesiz ki Allah verdiği sözden caymaz.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Allah'ın, kendisinden önceki kitapları doğrulayan Kur'an'ı indirdiğini, Tevrat ve İncil'i de daha önce indirdiğini bildirir.",
+   "Kitapta temel olan kesin anlamlı ayetlerle başka anlamlara da gelebilen ayetler bulunduğunu anlatır.",
+   [
+    "Doğru yola erdirdikten sonra kalplerin kaydırılmaması için yapılan dua da bu ayetlerdedir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Rabbimiz, bizi doğru yola erdirdikten sonra kalplerimizi kaydırma.",
+    1.6
+   ],
+   "Kul İnnenî Hedânî / İnne Salâtî. En‘âm suresinin yüz altmış ile yüz altmış beşinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Kim ortaya bir iyilik koyarsa ona on katı verilir, ortaya bir kötülük koyan ise ancak misliyle cezalandırılır, onlara haksızlık yapılmaz.",
+   "Şüphesiz Rabbim beni doğru yola, gerçek dine, doğruya yönelen ve puta tapanlardan olmayan İbrahim'in dinine iletmiştir de.",
+   "De ki: Namazım, ibadetlerim, hayatım ve ölümüm, alemlerin Rabbi Allah içindir.",
+   "O'nun hiçbir ortağı yoktur, böyle emrolundum ve ben Müslümanların ilkiyim.",
+   "De ki: Allah her şeyin Rabbi iken O'ndan başka bir rab mi arayayım? Herkesin kazandığı kendisinedir, kimse başkasının yükünü taşımaz, sonunda dönüşünüz Rabbinizedir, ayrılığa düştüğünüz şeyleri size bildirecektir.",
+   [
+    "Verdikleriyle denemek için sizi yeryüzünün halifeleri kılan ve kiminizi kiminize derecelerle üstün yapan O'dur. Doğrusu Rabbinin cezalandırması süratlidir. Şüphesiz O bağışlar, merhamet eder.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "İyiliğe on kat karşılık verildiğini, kötülüğün ise yalnız misliyle cezalandırıldığını bildirir.",
+   "Peygamberimize, namazının, ibadetlerinin, hayatının ve ölümünün âlemlerin Rabbi Allah için olduğunu söylemesi emredilir.",
+   [
+    "Kimsenin başkasının yükünü taşımayacağını ve insanın yeryüzünde halife kılınarak denendiğini haber verir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Namazım, ibadetim, hayatım ve ölümüm Allah içindir.",
+    1.6
+   ],
+   "Elâ İnne Evliyâallâh. Yûnus suresinin altmış bir ile altmış beşinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Ne iş yaparsan yap ve sizler ona dair Kuran'dan ne okursanız okuyun, ne yaparsanız yapın, yaptıklarınıza daldığınız anda, mutlaka Biz sizi görürüz. Yerde ve gökte hiçbir zerre Rabbinden gizli değildir. Bundan daha küçüğü veya daha büyüğü şüphesiz apaçık bir Kitap'dadır.",
+   "İyi bilin ki, Allah'ın dostlarına korku yoktur, onlar üzülmeyeceklerdir.",
+   "Onlar Allah'a inanmış ve O'na karşı gelmekten sakınmışlardır.",
+   "Dünya hayatında da, ahirette de müjde onlaradır. Allah'ın sözlerinde hiçbir değişme yoktur. Bu büyük başarıdır.",
+   [
+    "İnkarcıların sözleri seni üzmesin, çünkü bütün kudret Allah'ındır. O, işitir ve bilir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Yapılan her işin ve okunan her ayetin Allah tarafından görüldüğünü, yerde ve gökte zerre kadar bir şeyin O'ndan gizli kalmadığını bildirir.",
+   "Allah'ın dostlarına korku olmadığını, onların iman edip Allah'a karşı gelmekten sakınanlar olduğunu söyler.",
+   [
+    "Dünyada da ahirette de müjdenin onlara ait olduğunu haber verir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Allah'ın dostları iman edip sakınanlardır, onlara korku yoktur.",
+    1.6
+   ],
+   "Rabbic'alnî Mukîmes-Salâti. İbrâhîm suresinin otuz beş ile kırk birinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Son ayet, Namaz Duaları bölümündeki Rabbenağfirlî duasıdır.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "İbrahim şöyle demişti: Rabbim! Bu şehri güvenli kıl, beni ve oğullarımı putlara tapmaktan uzak tut.",
+   "Rabbim! O putlar çok insanları saptırdı, bana uyan bendendir, bana karşı gelen kimseyi Sana bırakırım, Sen bağışlarsın, merhamet edersin.",
+   "Rabbimiz! Ben çocuklarımdan kimini, namaz kılabilmeleri için Senin kutsal evinin yanında, ziraata elverişsiz bir vadiye yerleştirdim. Rabbimiz! İnsanların gönüllerini onlara meylettir, şükretmeleri için onları ürünlerle rızıklandır.",
+   "Rabbimiz! Doğrusu Sen gizlediğimizi de, açığa vurduğumuzu da bilirsin. Yerde ve gökte hiçbir şey Allah'tan gizli kalmaz.",
+   "Kocamışken, bana İsmail ve İshak'ı veren Allah'a hamdolsun. Doğrusu Rabbim duaları işitendir.",
+   "Rabbim! Beni ve çocuklarımı namaz kılanlardan eyle. Rabbimiz! Duamı kabul buyur.",
+   [
+    "Rabbimiz! Hesap görülecek günde, beni, anamı babamı ve inananları bağışla.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Hazreti İbrahim'in dualarını aktarır: Mekke'nin güvenli kılınmasını, kendisinin ve çocuklarının putlara tapmaktan uzak tutulmasını ister, ailesini namaz kılsınlar diye Allah'ın kutsal evinin yanına yerleştirdiğini söyler.",
+   "Yaşlılığında kendisine İsmail ve İshak'ı veren Allah'a hamdeder.",
+   [
+    "Kendisinin ve çocuklarının namaz kılanlardan olmasını ister ve anne babası ile müminlerin bağışlanmasını diler.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Rabbim, beni ve çocuklarımı namaz kılanlardan eyle.",
+    1.6
+   ],
+   "Ekımis-Salâte / Kur'an Şifadır. İsrâ suresinin yetmiş sekiz ile seksen dördüncü ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Güneşin batıya yönelmesinden gecenin kararmasına kadar namaz kıl, sabah vakti de namaz kıl, zira sabah namazına melekler şahit olur.",
+   "Geceleyin uyanıp, yalnız sana mahsus olarak fazladan namaz kıl. Belki de Rabbin seni övülecek makama yükseltir.",
+   "De ki: Rabbim! Beni dahil edeceğin yere hoşnutluk ve esenlikle dahil et, çıkaracağın yerden de hoşnutluk ve esenlikle çıkar. Katından beni destekleyecek bir kuvvet ver.",
+   "De ki: Hak geldi, batıl ortadan kalkmaya mahkumdur.",
+   "Kuran'dan inananlara rahmet ve şifa olan şeyler indiriyoruz. O, zalimlerin ise sadece kaybını artırır.",
+   "İnsana nimet verdiğimiz zaman yüz çevirerek yan çizer, başına bir kötülük gelince de yese düşer.",
+   [
+    "De ki: Herkes yaradılışına göre davranır. Rabbiniz kimin en doğru yolda olduğunu bilir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Güneşin batıya yönelmesinden gecenin kararmasına kadar ve sabah vakti namaz kılmayı emreder, sabah namazına meleklerin şahit olduğunu bildirir.",
+   "Peygamberimize gece fazladan namaz kılması emredilir.",
+   [
+    "Hakkın gelip batılın yok olacağını ve Kur'an'ın müminlere şifa ve rahmet olduğunu haber verir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Kur'an müminlere şifa ve rahmettir.",
+    1.6
+   ],
+   "Kul İnnemâ Ene Beşerun. Kehf suresinin yüz yedi ile yüz onuncu ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Ama inanıp yararlı iş işleyenlerin konakları Firdevs cennetleridir.",
+   "Orada temelli kalırlar, başka bir yere gitmek istemezler.",
+   "De ki: Rabbimin sözlerini yazmak için denizler mürekkep olsa ve bir o kadarını da katsak, Rabbimin sözleri tükenmeden denizler tükenirdi.",
+   [
+    "De ki: Ben de ancak sizin gibi bir insanım, ancak bana tanrınızın tek bir Tanrı olduğu vahyolunuyor. Rabbine kavuşmayı uman kimse yararlı iş işleşin ve Rabbine kullukta hiç ortak koşmasın.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "İnanıp yararlı iş işleyenlerin konaklarının Firdevs cennetleri olduğunu bildirir.",
+   "Denizler mürekkep olsa Rabbin sözlerinin tükenmeyeceğini anlatır.",
+   [
+    "Peygamberimize kendisinin de bir insan olduğunu ve ilâhın tek olduğunu söylemesi emredilir, Rabbine kavuşmayı uman, yararlı iş işlesin ve kulluğuna kimseyi ortak etmesin.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Rabbine kavuşmayı uman, salih amel işler ve O’na kimseyi ortak koşmaz.",
+    1.6
+   ],
+   "Yâ Eyyühellezîne Âmenürkeû. Hac suresinin yetmiş yedi ile yetmiş sekizinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Yetmiş yedinci ayet Şâfiî mezhebine göre secde ayetidir, Hanefî mezhebinde bu ayette secde yoktur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Ey inananlar! Rüku edin, secdeye varın, Rabbiniz'e kulluk edin, iyilik yapın ki saadete erişesiniz.",
+   [
+    "Allah uğrunda gereği gibi cihat edin. O, sizi seçmiş, babanız İbrahim'in yolu olan dinde sizin için bir zorluk kılmamıştır. Daha önce ve Kuran'da, peygamberin size şahit olması, sizin de insanlara şahit olmanız için size müslüman adını veren O'dur. Artık, namaz kılın, zekat verin, Allah'a sarılın. O sizin sahibinizdir. Ne güzel sahip ve ne güzel yardımcıdır.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Müminlere rükû etmeyi, secdeye varmayı, Rablerine kulluk etmeyi ve iyilik yapmayı emreder.",
+   "Allah yolunda gereği gibi çalışmayı, Allah'ın onları seçtiğini ve dinde bir zorluk kılmadığını bildirir.",
+   [
+    "Namazı kılmayı, zekâtı vermeyi ve Allah'a sarılmayı emrederek biter.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Rükû et, secde et, Rabbine kulluk et, dinde zorluk yoktur.",
+    1.6
+   ],
+   "Kad Eflaha. Mü’minûn suresinin bir ile on birinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Müminler saadete ermişlerdir.",
+   "Onlar namazda huşu içindedirler.",
+   "Onlar boş şeylerden yüz çevirirler.",
+   "Onlar zekatlarını verirler.",
+   "Onlar, eşleri ve cariyeleri dışında, mahrem yerlerini herkesten korurlar. Doğrusu bunlar yerilemezler.",
+   "Bu sınırları aşmak isteyenler, işte bunlar aşırı gidenlerdir.",
+   "Onlar emanetlerini ve sözlerini yerine getirirler.",
+   "Namazlarına riayet ederler.",
+   [
+    "İşte onlar, temelli kalacakları Firdevs cennetine varis olanlardır.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Kurtuluşa eren müminlerin vasıflarını sayar: namazlarında huşû içindedirler, boş şeylerden yüz çevirirler, zekâtlarını verirler, iffetlerini korurlar, emanetlerine ve sözlerine riayet ederler, namazlarını gözetirler.",
+   [
+    "Bu vasıfları taşıyanların Firdevs cennetine vâris olacağını bildirir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Kurtuluş, namazda huşû ile başlar, namazı gözetmekle tamamlanır.",
+    1.6
+   ],
+   "Âyetü'n-Nûr. Nûr suresinin otuz beş ile otuz sekizinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Allah göklerin ve yerin Nur'udur. O'nun nuru, içinde ışık bulunan bir kandil yuvasına benzer. O ışık bir cam içindedir, cam ise, sanki inci gibi parlayan bir yıldızdır, bu ne yalnız doğuda ve ne de yalnız batıda bulunan bereketli zeytin ağacından yakılır. Ateş değmese bile, nerdeyse yağın kendisi aydınlatacak! Nur üstüne nurdur. Allah dilediğini nuruna kavuşturur. Allah insanlara misaller verir. O, herşeyi bilir.",
+   "Allah'ın yüksek tutulmasına ve içlerinde adının anılmasına izin verdiği evlerde, insanlar sabah akşam O'nu tesbih ederler.",
+   "Bunları ne ticaret ve ne de alışveriş Allah'ı anmaktan, namaz kılmaktan, zekat vermekten alıkoyar. Bunlar, gönüllerin ve gözlerin döneceği günden korkarlar.",
+   [
+    "Allah, onları işlediklerinin en güzeliyle mükafatlandırır ve lütfundan onlara fazlasıyla verir. Allah dilediğini hesapsız şekilde rızıklandırır.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Allah'ın göklerin ve yerin nuru olduğunu bir kandil yuvası, cam ve mübarek zeytin ağacı misaliyle anlatır: nur üstüne nurdur.",
+   [
+    "Allah'ın adının anılmasına izin verdiği evlerde, ticaretin ve alışverişin Allah'ı anmaktan, namazdan ve zekâttan alıkoymadığı kimselerin sabah akşam O'nu tesbih ettiğini bildirir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Nur üstüne nur: Allah dilediğini nuruna kavuşturur.",
+    1.6
+   ],
+   "Ve Min Âyâtihî. Rûm suresinin yirmi ile yirmi yedinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "yirmi birinci ayet nikâhta da okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Sizi topraktan yaratması O'nun varlığının belgelerindendir. Sonra hemen birer insan olup yeryüzüne yayılırsınız.",
+   "İçinizden, kendileriyle huzura kavuşacağınız eşler yaratıp, aranızda muhabbet ve rahmet var etmesi, O'nun varlığının belgelerindendir. Bunlarda, düşünen millet için dersler vardır.",
+   "Gökleri ve yeri yaratması, dillerinizin ve renklerinizin değişik olması, O'nun varlığının belgelerindendir. Doğrusu bunlarda, bilenler için dersler vardır.",
+   "Geceleyin uyumanız, gündüz de lütfundan rızık aramanız O'nun varlığının belgelerindendir. Bunlarda kulak veren millet için dersler vardır.",
+   "Size korku ve ümit veren şimşeği göstermesi, gökten su indirip ölümünden sonra yeri onunla diriltmesi O'nun varlığının belgelerindendir. Bunlarda, düşünen millet için dersler vardır.",
+   "Göğün ve yerin O'nun buyruğu ile ayakta durması O'nun varlığının belgelerindendir. Sonra sizi kabirlerinizden bir çağırmaya görsün, hemen çıkıverirsiniz.",
+   "Göklerde ve yerde olanlar O'nundur, hepsi O'na boyun eğmiştir.",
+   [
+    "Önce yaratan, ölümünden sonra tekrar dirilten O'dur. Bu, O'nun için daha kolaydır. Göklerde ve yerde olan en üstün sıfatlar O'nundur. O, güçlüdür, Hakim'dir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Allah'ın varlığının delillerini sayar: insanın topraktan yaratılması, eşler arasında sevgi ve rahmet, dillerin ve renklerin farklılığı, gece uyku ve gündüz rızık arama, şimşek ve yağmur, göğün ve yerin ayakta durması.",
+   [
+    "Önce yaratanın ve ölümden sonra tekrar diriltenin O olduğunu bildirir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Eşler arasındaki sevgi ve rahmet de O’nun ayetlerindendir.",
+    1.6
+   ],
+   "Lokmân'ın Öğütleri. Lokmân suresinin on iki ile on dokuzuncu ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "And olsun ki, Lokman'a, Allah'a şükretmesi için hikmet verdik. Şükreden kimse ancak kendisi için şükretmiş olur. Nankörlük eden ise, bilsin ki, Allah her şeyden müstağnidir, övülmeğe layık olandır.",
+   "Lokman, oğluna öğüt vererek: Ey oğulcuğum! Allah'a eş koşma, doğrusu eş koşmak büyük zulümdür demişti.",
+   "Biz insana, ana ve babasına karşı iyi davranmasını tavsiye etmişizdir. Annesi onu, güçsüzlükten güçsüzlüğe uğrayarak karnında taşımıştı. Çocuğun sütten kesilmesi iki yıl içinde olur. Bana ve ana babana şükret diye tavsiyede bulunmuşuzdur. Dönüş Bana'dır.",
+   "Ey insanoğlu! Ana baba, seni, körü körüne Bana ortak koşman için zorlarlarsa, onlara itaat etme, dünya işlerinde onlarla güzel geçin, Bana yönelen kimsenin yoluna uy, sonunda dönüşünüz Bana'dır. O zaman, yaptıklarınızı size bildiririm.",
+   "Lokman: Ey oğulcuğum! İşlediğin şey, bir hardal tanesi ağırlığınca olsa da, bir kayanın içinde veya göklerde yahut yerin derinliklerinde bulunsa, Allah onu getirip meydana kor. Doğrusu Allah Latif'tir, haberdardır.",
+   "Ey oğulcuğum! Namazı kıl, uygun olanı buyurup fenalığı önle, başına gelene sabret, doğrusu bunlar, azmedilmeğe değer işlerdir.",
+   "İnsanları küçümseyip yüz çevirme, yeryüzünde böbürlenerek yürüme, Allah, kendini beğenip övünen hiç kimseyi şüphesiz ki sevmez.",
+   [
+    "Yürüyüşünde tabii ol, sesini kıs. Seslerin en çirkini şüphesiz merkeblerin sesidir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Allah'ın Lokmân'a hikmet verdiğini ve onun oğluna verdiği öğütleri aktarır: Allah'a ortak koşma, namazı kıl, iyiliği emret, kötülükten alıkoy, başına gelene sabret, böbürlenme, yürüyüşünde ölçülü ol ve sesini kıs.",
+   [
+    "Araya giren ayetlerde Allah insana anne babasına iyi davranmasını emreder.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Ortak koşma, namazı kıl, sabret, tevazu ile yürü.",
+    1.6
+   ],
+   "Yâ Eyyühen-Nebiyyü İnnâ Erselnâke. Ahzâb suresinin kırk bir ile kırk sekizinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Mevlit ve kandillerde de okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Ey inananlar! Allah'ı çok anın.",
+   "O'nu sabah akşam tesbih edin.",
+   "Karanlıklardan aydınlığa çıkarmak için size rahmet ve istiğfar eden Allah ve melekleridir. İnananlara merhamet eden O'dur.",
+   "O'na kavuştukları gün müminlere yapılacak dirlik temennileri Selam demek olacaktır. Onlara cömertçe verilecek ecir hazırlamıştır.",
+   "Biz seni şahit, müjdeci, uyarıcı, Allah'ın izniyle O'na çağıran, nurlandıran bir ışık olarak göndermişizdir.",
+   "İnananlara, Rablerinden büyük bir lütuf olduğunu müjdele.",
+   [
+    "İnkarcılara, ikiyüzlülere itaat etme, eziyetlerine aldırma, Allah'a güven, güvenilecek olarak Allah yeter.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Müminlere Allah'ı çok anmayı ve sabah akşam tesbih etmeyi emreder, Allah'ın ve meleklerinin onları karanlıklardan aydınlığa çıkarmak için rahmet ettiğini bildirir.",
+   [
+    "Peygamberimizi şahit, müjdeci, uyarıcı, Allah'ın izniyle O'na çağıran ve aydınlatan bir ışık olarak tanıtır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Allah’ı çok anın, Peygamberimiz yolu aydınlatan bir ışıktır.",
+    1.6
+   ],
+   "Yâsîn'in Başı. Yâsîn suresinin bir ile on ikinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Ya, Sin.",
+   "Kuran'ı Hakim'e and olsun ki, sen doğru yol üzere gönderilmiş peygamberlerdensin.",
+   "Bu, babaları uyarılmadığından gafil kalmış bir milleti uyarman için güçlü ve merhametli olan Allah'ın indirdiği Kuran'dır.",
+   "And olsun ki, hüküm çoğunun aleyhine gerçekleşmiştir, bunun için artık inanmazlar.",
+   "Boyunlarına, çenelerine kadar varan demir halkalar geçirmişizdir, bunun için başları yukarı kalkıktır.",
+   "Önlerine ve arkalarına sed çekmişizdir. Gözlerini perdelediğimizden artık göremezler.",
+   "Onları uyarsan da uyarmasan da birdir, inanmazlar.",
+   "Sen ancak, Kuran'a uyan ve görmediği halde Rahman'dan korkan kimseyi uyarabilirsin. Artık o kimseyi, bağışlanma ve cömertçe verilecek bir ecirle müjdele.",
+   [
+    "Şüphesiz ölüleri dirilten, işlediklerini ve eserlerini yazan Biziz, herşeyi, apaçık bir kitabda saymışızdır.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Hikmetli Kur'an'a yemin ederek Peygamberimizin doğru yol üzere gönderilmiş peygamberlerden olduğunu bildirir.",
+   "Uyarıdan ancak Kur'an'a uyan ve görmediği hâlde Rahmân'dan korkan kimsenin yararlanacağını söyler.",
+   [
+    "Ölüleri diriltenin, yapılanları ve geride bırakılan izleri yazanın Allah olduğunu haber verir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Kur'an'a uyan ve Rahmân'dan korkan uyarıdan yararlanır, her iz yazılır.",
+    1.6
+   ],
+   "Evelem Yeral-İnsân / İnnemâ Emruhû. Yâsîn suresinin yetmiş yedi ile seksen üçüncü ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "İnsan kendisini bir nutfeden yarattığımızı görmez mi ki hemen apaçık bir hasım kesilir ve kendi yaratılışını unutur da, Çürümüş kemikleri kim yaratacak diyerek, Bize misal vermeye kalkar.",
+   "De ki: Onları ilk defa yaratan diriltecektir. O, her türlü yaratmayı bilendir.",
+   "Yaş ağaçtan size ateş çıkarandır. Ondan ateş yakarsınız.",
+   "Gökleri ve yeri yaratan, kendilerinin benzerini yaratmaya kadir olmaz mı? Elbette olur, çünkü O, yaratan ve bilendir.",
+   "Bir şeyi dilediği zaman, O'nun buyruğu sadece, o şeye Ol demektir, hemen olur.",
+   [
+    "Her şeyin hükümranlığı elinde olan ve sizin de kendisine döneceğiniz Allah münezzehtir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Bir damla sudan yaratılan insanın çürümüş kemikleri kimin dirilteceğini sormasına cevap verir: onları ilk defa yaratan diriltecektir.",
+   "Gökleri ve yeri yaratanın onların benzerini yaratmaya da kadir olduğunu bildirir.",
+   [
+    "Allah bir şeyi dilediğinde ona ol der, o da hemen oluverir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "İlk defa yaratan tekrar diriltir, O ol der, olur.",
+    1.6
+   ],
+   "Ellezîne Yahmilûnel-Arş. Mü’min suresinin yedi ile dokuzuncu ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Arşı yüklenen ve çevresinde bulunanlar, Rablerini överek tesbih ederler, O'na inanırlar. Müminler için: Rabbimiz! İlmin ve rahmetin herşeyi içine almıştır. Tevbe edip Senin yoluna uyanları bağışla, onları cehennemin azabından koru diye bağışlanma dilerler.",
+   "Rabbimiz! Müminleri ve babalarından, eşlerinden, soylarından iyi olanları, kendilerine söz verdiğin Adn cennetlerine koy, şüphesiz güçlü olan, Hakim olan ancak Sensin.",
+   [
+    "Onları kötülüklerden koru! O gün kötülüklerden kimi korursan, ona şüphesiz rahmet etmiş olursun. Bu büyük kurtuluştur.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Arşı taşıyan ve çevresindeki meleklerin Rablerini hamd ile tesbih ettiğini ve müminler için dua ettiğini bildirir.",
+   [
+    "Melekler, tevbe edip Allah'ın yoluna uyanların bağışlanmasını, onların ve iyi olan yakınlarının Adn cennetlerine konmasını ve kötülüklerden korunmasını dilerler.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Tevbe edip Allah’ın yoluna uyan müminler için melekler dua eder.",
+    1.6
+   ],
+   "Rabbi Evzi'nî. Ahkāf suresinin on üç ile on altıncı ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Doğrusu, Rabbimiz Allah'tır deyip, sonra da dosdoğru gidenlere korku yoktur, onlar üzülmeyeceklerdir.",
+   "İşte onlar, cennetliklerdir, işlediklerine karşılık olarak, içinde temelli kalacaklardır.",
+   "Biz insana, anne ve babasına karşı iyi davranmasını tavsiye etmişizdir, zira annesi, onu, karnında, zorluğa uğrayarak taşımış, onu güçlükle doğurmuştur. Taşınması ve sütten kesilmesi otuz ay sürer. Sonunda erginlik çağına erince ve kırk yaşına varınca: Rabbim! Bana ve anne babama verdiğin nimete şükretmemi ve benim hoşnut olacağın yararlı bir işi yapmamı sağla, bana verdiğin gibi soyuma da salah ver, doğrusu Sana yöneldim, ben, kendini Sana verenlerdenim demesi gerekir.",
+   [
+    "İşte, işlediklerini en güzel şekilde kabul ettiğimiz ve kötülüklerini geçtiğimiz bu kimseler, cennetlikler içindedirler. Bu, verilen doğru bir sözdür.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Rabbimiz Allah'tır deyip dosdoğru gidenlere korku olmadığını ve onların cennetlik olduğunu bildirir.",
+   "İnsana anne babasına iyilik etmesini emreder, annenin onu zorlukla taşıdığını ve doğurduğunu hatırlatır.",
+   [
+    "Olgunluk çağına eren insanın nimete şükür, salih amel ve iyi bir nesil için ettiği duayı öğretir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Anne babana iyilik et, nimete şükretmeyi Rabbinden iste.",
+    1.6
+   ],
+   "İnnemel-Mü'minûne İhvetün. Hucurât suresinin on ile on üçüncü ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Şüphesiz müminler birbiri ile kardeştirler, öyle ise dargın olan kardeşlerinizin arasını düzeltin, Allah'tan sakının ki size acısın.",
+   "Ey inananlar! Bir topluluk bir diğerini alaya almasın, belki de onlar kendilerinden daha iyidirler. Kadınlar da başka kadınları alaya almasınlar, belki onlar kendilerinden daha iyidirler. Kendi kendinizi ayıplamayın, birbirinizi kötü lakaplarla çağırmayın, inandıktan sonra yoldan çıkmış olmak ne kötü bir addır. Tevbe etmeyenler, işte onlar zalimlerdir.",
+   "Ey inananlar! Zannın çoğundan sakının, zira zannın bir kısmı günahtır. Birbirinizin suçunu araştırmayın, kimse kimseyi çekiştirmesin, hangi biriniz ölü kardeşinin etini yemekten hoşlanır? Ondan tiksinirsiniz, Allah'tan sakının, şüphesiz Allah tevbeleri daima kabul edendir, acıyandır.",
+   [
+    "Ey insanlar! Doğrusu Biz sizleri bir erkekle bir dişiden yarattık. Sizi milletler ve kabileler haline koyduk ki birbirinizi kolayca tanıyasınız. Şüphesiz, Allah katında en değerliniz, O'na karşı gelmekten en çok sakınanızdır. Allah bilendir, haberdardır.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Müminlerin kardeş olduğunu ve aralarını düzeltmeyi emreder.",
+   "Alay etmeyi, birbirini ayıplamayı ve kötü lakap takmayı, zannın çoğunu, birbirinin kusurunu araştırmayı ve gıybeti yasaklar.",
+   [
+    "İnsanların tanışsınlar diye milletler ve kabileler hâlinde yaratıldığını, Allah katında en değerlinin O'na karşı gelmekten en çok sakınan olduğunu bildirir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Müminler kardeştir, Allah katında üstünlük takva iledir.",
+    1.6
+   ],
+   "Errahmân. Rahmân suresinin bir ile on üçüncü ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Rahman olan Allah Kuran'ı öğretti.",
+   "İnsanı yarattı, ona konuşmayı öğretti.",
+   "Güneş ve ayın hareketleri bir hesaba göredir.",
+   "Bitkiler ve ağaçlar O'nun buyruğuna boyun eğerler.",
+   "O, göğü yükseltmiştir, tartıyı koymuştur.",
+   "Artık tartıda tecavüz etmeyin.",
+   "Tartmayı doğru yapın, tartıyı eksik tutmayın.",
+   "Allah, yeri yaratıkları için meydana getirmiştir.",
+   "Orada meyveler, salkımlı hurma ağaçları, kabuklu taneler, güzel kokulu otlar vardır.",
+   [
+    "Ey insanlar ve cinler! Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Kur'an'ı öğretenin, insanı yaratıp ona konuşmayı öğretenin Rahmân olduğunu bildirir.",
+   "Güneşin ve ayın bir hesaba göre hareket ettiğini, göğün yükseltilip ölçünün konduğunu anlatır ve tartıda haksızlığı yasaklar.",
+   [
+    "Yeryüzündeki nimetleri saydıktan sonra, Rabbin nimetlerinden hangisinin yalanlanabileceğini sorar.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Rabbinin hangi nimetini yalanlayabilirsin?",
+    1.6
+   ],
+   "İ'lemû Ennemel-Hayâtüd-Dünyâ. Hadîd suresinin yirmi ile yirmi birinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "İki uzun ayettir.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Bilin ki, dünya hayatı oyun, oyalanma, süslenme, aranızda övünme ve daha çok mal ve çocuk sahibi olmaktan ibarettir. Bu, yağmurun bitirdiği, ekicilerin de hoşuna giden bir bitkiye benzer, sonra kurur, sapsarı olduğu görülür, sonra çerçöp olur. Ahirette çetin azap da vardır. Allah'ın hoşnudluğu ve bağışlaması da vardır, dünya hayatı ise sadece aldatıcı bir geçinmedir.",
+   [
+    "Ey İnsanlar! Rabbiniz tarafından bağışlanmaya, Allah'a ve Peygamberine inananlar için hazırlanmış, genişliği yerle göğün genişliği kadar olan cennete koşusun, bu Allah'ın dilediğine verdiği lütfudur. Allah, büyük lütuf sahibidir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Dünya hayatının oyun, oyalanma, süs, övünme ve mal ile çocukta çoğalma yarışından ibaret olduğunu, yağmurla yeşerip sonra kuruyan bitkiye benzediğini anlatır.",
+   [
+    "Rabbin bağışlamasına ve genişliği gökle yer kadar olan cennete koşmaya çağırır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Dünya geçer, bağışlanmaya ve cennete koş.",
+    1.6
+   ],
+   "Hel Edüllüküm Alâ Ticâratin. Saf suresinin on ile on dördüncü ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Ey inananlar! Sizi can yakıcı bir azabdan kurtaracak, kazançlı bir yolu size göstereyim mi.",
+   "Allah'a ve Peygamberine inanırsınız, Allah yolunda canlarınızla, mallarınızla cihat edersiniz, bilseniz, bu sizin için en iyi yoldur.",
+   "Böyle yaparsanız, Allah günahlarınızı size bağışlar, sizi, içlerinden ırmaklar akan cennetlere, Adn cennetlerinde hoş yerlere koyar. Büyük kurtuluş budur.",
+   "Bundan başka, sevdiğiniz bir şey daha: Allah katından bir yardım ve yakın bir zafer vardır. İnananlara müjde ver.",
+   [
+    "Ey inananlar! Allah'ın dininin yardımcıları olun. Nitekim, Meryem oğlu İsa, Havarilere: Allah'a giden yolda yardımcılarım kimlerdir? deyince, Havariler: Allah'ın dininin yardımcıları biziz demişlerdi. İsrailoğullarının bir takımı böylece inanmış, bir takımı da inkar etmişti, ama Biz, inananları düşmanlarına karşı destekledik de üstün geldiler.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Müminlere can yakıcı azaptan kurtaracak kazançlı bir ticareti haber verir: Allah'a ve Peygamberine iman etmek, Allah yolunda malla ve canla çalışmak.",
+   "Bunun karşılığının günahların bağışlanması, cennet ve yakın bir yardım olduğunu bildirir.",
+   [
+    "Havarilerin Hazreti İsa'ya dediği gibi Allah'ın dininin yardımcıları olmaya çağırır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "En kazançlı ticaret, iman ve Allah yolunda gayrettir.",
+    1.6
+   ],
+   "Tevbeten Nasûhâ. Tahrîm suresinin altı ile sekizinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Ey inananlar! Kendinizi ve çoluk çocuğunuzu cehennem ateşinden koruyun, onun yakıtı, insanlar ve taşlardır, görevlileri, Allah'ın kendilerine verdiği emirlere baş kaldırmayan, kendilerine buyrulanları yerine getiren pek haşin meleklerdir.",
+   "Ey inkar edenler! Bugün özür beyan etmeyin, ancak işlediklerinizin karşılığını görmektesiniz denir.",
+   [
+    "Ey inananlar! Yürekten tevbe ederek Allah'a dönün ki, Rabbiniz kötülüklerinizi örtsün, sizi, içlerinden ırmaklar akan cennetlere koysun. Allah'ın Peygamberini ve onunla beraber olan müminleri utandırmayacağı o gün, ışıkları önlerinde ve defterleri sağlarından verilmiş olarak yürürler ve: Rabbimiz! Işığımızı tamamla, bizi bağışla, doğrusu Sen herşeye Kadir'sin derler.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Müminlere kendilerini ve ailelerini yakıtı insanlar ve taşlar olan ateşten korumalarını emreder.",
+   "Yürekten bir tevbe ile Allah'a dönmeye çağırır, Rablerinin kötülüklerini örteceğini ve onları cennete koyacağını bildirir.",
+   [
+    "Müminlerin nurlarının önlerinde koştuğu ve nurlarının tamamlanması için dua ettikleri günü anlatır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Kendini ve aileni koru, yürekten tevbe ile Allah’a dön.",
+    1.6
+   ],
+   "Ve Sîkallezînettekav. Zümer suresinin yetmiş üç ile yetmiş beşinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Rablerine karşı gelmekten sakınanlar, bölük bölük cennete götürülürler. Oraya varıp da kapıları açıldığında, bekçileri onlara: Selam size, hoş geldiniz! Temelli olarak buraya girin derler.",
+   "Onlar: Bize verdiği sözde duran ve bizi bu yere varis kılan Allah'a hamdolsun. Cennette istediğimiz yerde oturabiliriz. Yararlı iş işleyenlerin ecri ne güzelmiş! derler.",
+   [
+    "Melekleri, arşın etrafını çevirmiş oldukları halde, Rablerini hamd ile överken görürsün. Artık insanların aralarında adaletle hüküm olunmuştur. Övgü, Alemlerin Rabbi olan Allah içindir denir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Rablerine karşı gelmekten sakınanların bölük bölük cennete götürüldüğünü ve bekçilerinin onları selâm ile karşıladığını anlatır.",
+   "Cennettekiler, sözünü yerine getiren Allah'a hamdeder.",
+   [
+    "Meleklerin arşın çevresinde Rablerini hamd ile tesbih ettiği ve hamdin âlemlerin Rabbi Allah'a mahsus olduğunun söylendiği bildirilir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Sakınanlar cennete selâm ile karşılanır, hamd Allah’adır.",
+    1.6
+   ],
+   "Kul Yâ İbâdiyellezîne Esrefû. Zümer suresinin elli üç ile elli beşinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "De ki: Ey kendilerine kötülük edip aşırı giden kullarım! Allah'ın rahmetinden umudunuzu kesmeyin. Doğrusu Allah günahların hepsini bağışlar. Çünkü O, bağışlayandır, merhametlidir.",
+   "Rabbinize yönelin. Azap size gelmeden önce O'na teslim olun, sonra yardım görmezsiniz.",
+   [
+    "Size ansızın, farkına varmadan azap gelmeden önce Rabbinizden size indirilen en güzel söze, Kuran'a uyun.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Kendi aleyhine aşırı giden kullara Allah'ın rahmetinden ümit kesmemelerini söyler, Allah'ın bütün günahları bağışladığını bildirir.",
+   [
+    "Azap gelmeden önce Rabbe yönelmeye, O'na teslim olmaya ve indirilen en güzel söz olan Kur'an'a uymaya çağırır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Rahmetten ümit kesme, azap gelmeden Rabbine yönel.",
+    1.6
+   ],
+   "Kulid'ullâhe. İsrâ suresinin yüz on ile yüz on birinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "İsrâ suresinin son iki ayetidir.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "De ki: İster Allah deyin, ister Rahman deyin, hangisini derseniz deyin, en güzel isimler O'nundur. Namaz kılarken sesini yükseltme, gizli de okuma, ikisi ortasında bir yol tut.",
+   [
+    "De ki: Hamd, çocuk edinmemiş olan, hükümranlığında ortağı bulunmayan, düşkün olmayıp yardımcıya da ihtiyaç göstermeyen Allah'a mahsustur. O'nu gereği gibi büyükle.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Allah'a ister Allah ister Rahmân denilsin, en güzel isimlerin O'nun olduğunu bildirir, namazda sesin ne çok yüksek ne çok gizli, ikisinin ortasında tutulmasını öğretir.",
+   [
+    "Çocuk edinmemiş, hükümranlığında ortağı olmayan Allah'a hamdetmeyi ve O'nu gereği gibi büyüklemeyi emreder.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "En güzel isimler O’nundur, O’nu gereği gibi büyükle.",
+    1.6
+   ],
+   "Efehasibtüm. Mü’minûn suresinin yüz on dört ile yüz on sekizinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "Bilinen kısım yüz on beşinci ayetle başlar, Diyanet mealinde yüz on dördüncü ve yüz on beşinci ayetler tek metin olduğundan aralık yüz on dördüncü ayetten başlar.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   "Allah' Pek az kaldınız, keşke bilseydiniz! Sizi boşuna yarattığımızı ve Bize döndürülmeyeceğinizi mi sandınız? der.",
+   "Gerçek hükümdar olan Allah yücedir. O'ndan başka tanrı yoktur. O, yüce arşın Rabbidir.",
+   "Allah'la beraber, varlığına hiçbir delili olmadığı halde başka tanrıya tapanın hesabını Rabbi görecektir. İnkarcılar elbette kurtulamazlar.",
+   [
+    "De ki: Rabbim! Bağışla, merhamet et, Sen merhamet edenlerin en hayırlısısın.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "İnsanların boşuna yaratılmadıklarını ve Allah'a döndürüleceklerini bildirir.",
+   "Gerçek hükümdar olan Allah'ın yüce olduğunu, O'ndan başka ilâh bulunmadığını söyler.",
+   [
+    "Bağışlanma ve merhamet dileyen, Allah'ın merhamet edenlerin en hayırlısı olduğunu söyleyen bir duayla biter.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Boşuna yaratılmadık, Rabbimize döneceğiz.",
+    1.6
+   ],
+   "Ve Men Yettekıllâhe. Talâk suresinin iki ile üçüncü ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "İkinci ayet boşanmaya dair hükümle başlar, bilinen kısım ikinci ayetin ortasındadır.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   [
+    "Kadınların iddet süreleri biteceğinde, onları ya uygun bir şekilde alıkoyun, ya da onlardan ayrılın, içinizden de iki adil şahit getirin, şahidliği Allah için yapın, işte bu, Allah'a ve ahiret gününe inanan kimseye verilen öğüttür. Allah, kendisine karşı gelmekten sakınan kimseye kurtuluş yolu sağlar, ona beklemediği yerden rızık verir. Allah'a güvenen kimseye O yeter. Allah, buyruğunu yerine getirendir. Allah her şey için bir ölçü var etmiştir.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Boşanmayla ilgili hükümlerin ardından, Allah'a karşı gelmekten sakınana Allah'ın bir çıkış yolu açacağını ve onu beklemediği yerden rızıklandıracağını bildirir.",
+   [
+    "Allah'a güvenene O'nun yeteceğini, Allah'ın buyruğunu yerine getirdiğini ve her şey için bir ölçü koyduğunu haber verir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Allah’tan sakınana çıkış yolu açılır, O’na güvenene O yeter.",
+    1.6
+   ],
+   "Rabbişrah Lî Sadrî. Tâhâ suresinin yirmi beş ile otuz beşinci ayetleri arasıdır.",
+   "Namazda zamm-ı sure olarak okunur.",
+   "İlk dört ayeti ayrıca dua olarak da okunur.",
+   "Diyanet mealinde yirmi beşinci ayetten otuz beşinci ayete kadar olan kısım tek metin olduğundan aralık otuz beşinci ayete kadar uzar.",
+   [
+    "Anlamı şöyledir.",
+    0.6
+   ],
+   [
+    "Musa: Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin dedi.",
+    0.8
+   ],
+   [
+    "Kısa açıklaması şöyledir.",
+    0.6
+   ],
+   "Hazreti Musa'nın, Firavun'a gönderilirken ettiği duadır: göğsünün genişletilmesini, işinin kolaylaştırılmasını ve sözünün anlaşılması için dilindeki düğümün çözülmesini ister.",
+   [
+    "Kardeşi Hârûn'un kendisine yardımcı kılınmasını ve birlikte Allah'ı çokça tesbih edip anmayı diler.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Rabbim, göğsümü genişlet, işimi kolaylaştır.",
     1.6
    ],
    "Ezan Duası. Ezan bittikten sonra okunur.",
@@ -2455,6 +3934,1620 @@
      0.5
     ],
     "Vesvese fısıldar, Allah'ı anınca siner."
+   ]
+  },
+  {
+   "dosya": "bakara-1-5",
+   "baslik": "Elif Lâm Mîm",
+   "tur": "ayet",
+   "parcalar": [
+    "Elif Lâm Mîm. Bakara suresinin bir ile beşinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Bakara suresinin ilk beş ayetidir.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Elif, Lam, Mim.",
+    "Bu, doğruluğu şüphe götürmeyen ve Allah'a karşı gelmekten sakınanlara yol gösteren Kitap'dır.",
+    "Onlar, gaybe inanırlar, namazı kılarlar, kendilerine verdiğimiz rızıktan yerli yerince sarfederler.",
+    "Onlar, sana indirilen Kitap'a da, senden önce indirilenlere de inanırlar, ahirete de yalnız onlar kesinlikle inanırlar.",
+    [
+     "İşte Rab'lerinin yolunda olanlar ve saadete erişenler bunlardır.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Bakara suresi harf-i mukattaa ile açılır.",
+    "Ayetler Kur'an'ı, doğruluğu şüphe götürmeyen ve Allah'a karşı gelmekten sakınanlara yol gösteren kitap olarak tanıtır.",
+    [
+     "Ardından bu kimselerin vasıflarını sayar: gayba inanırlar, namazı kılarlar, verilen rızıktan infak ederler, önceki kitaplara ve ahirete kesin olarak inanırlar.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Kur'an yol gösterir, ondan yararlanan, inanan ve namazını kılan kimsedir."
+   ]
+  },
+  {
+   "dosya": "bakara-255-257",
+   "baslik": "Âyetü'l-Kürsî ve devamı",
+   "tur": "ayet",
+   "parcalar": [
+    "Âyetü'l-Kürsî ve devamı. Bakara suresinin iki yüz elli beş ile iki yüz elli yedinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Âyetü'l-Kürsî, yani iki yüz elli beşinci ayet, Zikirler bölümünde tek başına da vardır.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Allah, O'ndan başka tanrı olmayan, kendisini uyuklama ve uyku tutmayan, diri, her an yaratıklarını gözetip durandır. Göklerde olan ve yerde olan ancak O'nundur. O'nun izni olmadan katında şefaat edecek kimdir? Onların işlediklerini ve işleyeceklerini bilir, dilediğinden başka ilminden hiçbir şeyi kavrayamazlar. Hükümranlığı gökleri ve yeri kaplamıştır, onların gözetilmesi O'na ağır gelmez. O yücedir, büyüktür.",
+    "Dinde zorlama yoktur, Artık hak ile batıl iyice ayrılmıştır. Tağutu saptırıcıları inkar edip Allah'a inanan kimse, kopmak bilmeyen sağlam bir kulpa sarılmıştır. Allah işitendir, bilendir.",
+    [
+     "Allah inananların dostudur, onları karanlıklardan aydınlığa çıkarır. İnkar edenlerin ise dostları tağuttur. Onları aydınlıktan karanlıklara sürüklerler. İşte onlar cehennemliklerdir, onlar orada temelli kalacaklardır.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Âyetü'l-Kürsî, Allah'ın diri olduğunu, her şeyi ayakta tuttuğunu, ilminin ve hükümranlığının gökleri ve yeri kuşattığını anlatır.",
+    "Peygamberimiz, Übey bin Kâ'b'ın bu ayeti Kur'an'ın en büyük ayeti olarak söylemesini onaylamıştır.",
+    [
+     "Devamındaki ayetler dinde zorlama olmadığını ve Allah'ın, inananları karanlıklardan aydınlığa çıkaran dostları olduğunu bildirir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "O'nun ilmi ve hükmü her şeyi kuşatır, O'na inanan, kopmayan kulpa tutunmuştur."
+   ]
+  },
+  {
+   "dosya": "bakara-285-286",
+   "baslik": "Âmenerrasûlü",
+   "tur": "ayet",
+   "parcalar": [
+    "Âmenerrasûlü. Bakara suresinin iki yüz seksen beş ile iki yüz seksen altıncı ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Yatsı namazından sonra okunması yaygın bir gelenektir.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Peygamber ve inananlar, ona Rabb'inden indirilene inandı. Hepsi Allah'a, meleklerine, kitaplarına, peygamberlerine inandı. Peygamberleri arasından hiçbirini ayırdetmeyiz, işittik, itaat ettik, Rabbimiz! Affını dileriz, dönüş Sanadır dediler.",
+    [
+     "Allah kişiye ancak gücünün yeteceği kadar yükler, kazandığı iyilik lehine, ettiği kötülük de aleyhinedir. Rabbimiz! Eğer unutacak veya yanılacak olursak bizi sorumlu tutma. Rabbimiz bizden öncekilere yüklediğin gibi, bize de ağır yük yükleme. Rabbimiz! Bize gücümüzün yetmeyeceği şeyi taşıtma, bizi affet, bizi bağışla, bize acı. Sen Mevlamızsın, kafirlere karşı bize yardım et.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Bakara suresinin son iki ayetidir.",
+    "Peygamberin ve müminlerin Allah'a, meleklerine, kitaplarına ve peygamberlerine iman ettiğini, işitip itaat ettiklerini bildirir.",
+    "Allah'ın kimseye gücünün üstünde yük yüklemediğini haber verir ve af, bağışlanma ve yardım dileyen bir duayla biter.",
+    [
+     "Peygamberimiz, bu iki ayeti geceleyin okuyana bunların yeteceğini bildirmiştir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "İman ettik, işittik, itaat ettik, gücümüzün yetmediğini Rabbimizden affetmesini dileriz."
+   ]
+  },
+  {
+   "dosya": "hasr-21-24",
+   "baslik": "Lev Enzelnâ / Hüvallâhüllezî",
+   "tur": "ayet",
+   "parcalar": [
+    "Lev Enzelnâ / Hüvallâhüllezî. Haşr suresinin yirmi bir ile yirmi dördüncü ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Sabah ve akşam namazlarından sonra okunması yaygın bir gelenektir.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Eğer Biz Kuran'ı bir dağa indirmiş olsaydık, sen, onun, Allah korkusuyla başeğerek parça parça olduğunu görürdün. Bu misalleri, insanlar düşünsünler diye veriyoruz.",
+    "O, görüleni de görülmeyeni de bilen, kendisinden başka tanrı olmayan Allah'tır. O, acıyıcı olandır, acıyandır.",
+    "O, kendisinden başka tanrı olmayan, hükümran, çok kutsal, esenlik veren, güvenlik veren, görüp gözeten, güçlü, buyruğunu herşeye geçiren, ulu olan, Allah'tır. Allah onların koştukları eşlerden ortaklardan münezzehtir.",
+    [
+     "O, vareden, güzel yaratan, yarattıklarına şekil veren, en güzel adlar kendisinin olan Allah'tır. Göklerde ve yerde olanlar O'nu tesbih ederler. O güçlüdür, Hakim'dir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Haşr suresinin son dört ayetidir.",
+    "Kur'an bir dağa indirilseydi, dağın Allah korkusuyla parça parça olacağını bir misalle anlatır.",
+    "Ardından Allah'ı güzel isimleriyle tanıtır: görüleni ve görülmeyeni bilen, hükümran, kutsal, esenlik ve güven veren, yaratan ve şekil veren.",
+    [
+     "Göklerde ve yerde olanların O'nu tesbih ettiğini bildirir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Kur'an'ın ağırlığını dağ taşıyamazdı, en güzel isimler Allah'ındır."
+   ]
+  },
+  {
+   "dosya": "fetih-27-29",
+   "baslik": "Lekad Sadakallâhu",
+   "tur": "ayet",
+   "parcalar": [
+    "Lekad Sadakallâhu. Fetih suresinin yirmi yedi ile yirmi dokuzuncu ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Öğle namazından sonra okunması yaygın bir gelenektir.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "And olsun ki Allah, Peygamberinin rüyasının gerçek olduğunu tasdik eder. Ey inananlar! Siz, Allah dilerse, güven içinde, başlarınızı tıraş etmiş veya saçlarınızı kısaltmış olarak, korkmadan Mescidi Haram'a gireceksiniz. Allah, sizin bilmediğinizi bilir. Size, bundan başka, yakın zamanda bir zafer verecektir.",
+    "Bütün dinlerden üstün kılmak üzere, Peygamberini, doğruluk rehberi Kuran ve hak din ile gönderen O'dur. Şahit olarak Allah yeter.",
+    [
+     "Muhammed Allah'ın elçisidir. Onun beraberinde bulunanlar, inkarcılara karşı sert, birbirlerine merhametlidirler. Onları rükua varırken, secde ederken, Allah'tan lütuf ve hoşnudluk dilerken görürsün. Onlar, yüzlerindeki secde izi ile tanınırlar. İşte bu, onların Tevrat'ta anlatılan vasıflarıdır. İncil'de de şöyle vasıflandırılmışlardı: Filizini çıkarmış, onu kuvvetlendirmiş, kalınlaşmış, gövdesi üzerine dikilmiş, ekincilerin hoşuna giden ekin gibidirler. Allah böylece bunları çoğaltıp kuvvetlendirmekle inkarcıları öfkelendirir. Allah, inanıp yararlı işler işleyenlere, bağışlama ve büyük ecir vadetmiştir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Fetih suresinin son üç ayetidir.",
+    "Allah'ın, Peygamberinin Mescid-i Haram'a güven içinde girileceğine dair rüyasını doğruladığını bildirir.",
+    "Peygamberini doğru yol rehberi ve hak din ile gönderenin Allah olduğunu söyler.",
+    [
+     "Son ayet, Peygamberimizle beraber olanların birbirine merhametini, rükû ve secdelerini ve yüzlerindeki secde izini anlatır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Muhammed Allah'ın elçisidir, onunla beraber olanlar birbirine merhametlidir."
+   ]
+  },
+  {
+   "dosya": "tevbe-128-129",
+   "baslik": "Lekad Câeküm",
+   "tur": "ayet",
+   "parcalar": [
+    "Lekad Câeküm. Tevbe suresinin yüz yirmi sekiz ile yüz yirmi dokuzuncu ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "İki uzun ayettir.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Ey inananlar! And olsun ki, içinizden size, sıkıntıya uğramanız kendisine ağır gelen, size düşkün, inananlara şefkatli ve merhametli bir peygamber gelmiştir.",
+    [
+     "Eğer yüz çevirirlerse de ki: Allah bana yeter, O'ndan başka tanrı yoktur, yalnız O'na güveniyorum, O büyük arşın Rabbidir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Tevbe suresinin son iki ayetidir.",
+    "İnananlara, sıkıntıya uğramaları kendisine ağır gelen, onlara düşkün, şefkatli ve merhametli bir peygamber geldiğini bildirir.",
+    [
+     "Son ayet, yüz çevirenlere karşı Allah'ın yeteceğini ve yalnız O'na güvenmeyi öğretir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Peygamberimiz ümmetine düşkündür, mümin, Allah bana yeter der."
+   ]
+  },
+  {
+   "dosya": "aliimran-26-27",
+   "baslik": "Kulillâhümme Mâlike'l-Mülk",
+   "tur": "ayet",
+   "parcalar": [
+    "Kulillâhümme Mâlike'l-Mülk. Âl-i İmrân suresinin yirmi altı ile yirmi yedinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "İki uzun ayettir.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "De ki: Mülkün sahibi olan Allah'ım! Mülkü dilediğine verirsin, dilediğinden çekip alırsın, dilediğini aziz kılar, dilediğini alçaltırsın, iyilik elindedir. Doğrusu Sen, her şeye Kadir'sin.",
+    [
+     "Geceyi gündüze, gündüzü geceye geçirirsin, ölüden diri, diriden ölü çıkarırsın, dilediğini hesapsız rızıklandırırsın.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Mülkün sahibinin Allah olduğunu, mülkü dilediğine verip dilediğinden aldığını, dilediğini aziz kılıp dilediğini alçalttığını bildirir.",
+    "Hayrın O'nun elinde olduğunu söyler.",
+    [
+     "Geceyi gündüze, gündüzü geceye katan, ölüden diri, diriden ölü çıkaran ve dilediğini hesapsız rızıklandıranın da O olduğunu anlatır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Mülk de izzet de Allah'ındır, hayır O'nun elindedir."
+   ]
+  },
+  {
+   "dosya": "aliimran-18-19",
+   "baslik": "Şehidallâhu",
+   "tur": "ayet",
+   "parcalar": [
+    "Şehidallâhu. Âl-i İmrân suresinin on sekiz ile on dokuzuncu ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Allah, melekler ve adaleti yerine getiren ilim sahibleri, O'ndan başka tanrı olmadığına şahidlik etmişlerdir. O'ndan başka tanrı yoktur, O güçlüdür, Hakim'dir.",
+    [
+     "Allah katında din, şüphesiz İslam'dır. Ancak, Kitap verilenler, kendilerine ilim geldikten sonra, aralarındaki ihtiras yüzünden ayrılığa düştüler. Allah'ın ayetlerini kim inkar ederse bilsin ki, Allah hesabı çabuk görür.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Allah'ın, meleklerin ve adaleti gözeten ilim sahiplerinin, O'ndan başka ilâh olmadığına şahitlik ettiğini bildirir.",
+    "Allah katında dinin İslâm olduğunu söyler.",
+    [
+     "Kitap verilenlerin, kendilerine ilim geldikten sonra aralarındaki ihtiras yüzünden ayrılığa düştüklerini haber verir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Tevhide Allah, melekler ve ilim sahipleri şahittir."
+   ]
+  },
+  {
+   "dosya": "aliimran-190-194",
+   "baslik": "İnne fî Halkıs-Semâvâti",
+   "tur": "ayet",
+   "parcalar": [
+    "İnne fî Halkıs-Semâvâti. Âl-i İmrân suresinin yüz doksan ile yüz doksan dördüncü ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Gece namazında da okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Göklerin ve yerin yaratılışında, gece ile gündüzün birbiri ardınca gelmesinde akıl sahiblerine şüphesiz deliller vardır.",
+    "Onlar ayakta iken, otururken, yan yatarken Allah'ı anarlar, göklerin ve yerin yaratılışını düşünürler: Rabbimiz! Sen bunu boşuna yaratmadın, Sen münezzehsin. Bizi ateşin azabından koru.",
+    "Rabbimiz! Sen ateşe kimi sokarsan, onu şüphesiz rezil etmiş olursun, zulmedenlerin hiç yardımcıları yoktur.",
+    "Rabbimiz! Doğrusu biz Rabbinize inanın diye inanmaya çağıran bir çağırıcıyı işittik de iman ettik. Rabbimiz! Günahlarımızı bize bağışla, kötülüklerimizi ört, canımızi iyilerle beraber al.",
+    [
+     "Rabbimiz! Peygamberlerinle vadettiklerini bize ver, kıyamet günü bizi rezil etme. Sen şüphesiz sözünden caymazsın.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Göklerin ve yerin yaratılışında, gece ile gündüzün art arda gelişinde akıl sahipleri için deliller olduğunu bildirir.",
+    "Akıl sahipleri ayakta, otururken ve yan yatarken Allah'ı anar, yaratılışı düşünür ve Rablerinin bunu boşuna yaratmadığını söyleyerek dua ederler.",
+    [
+     "Peygamberimiz gece uyandığında Âl-i İmrân suresinin son on ayetini okurdu, bu ayetler onların başıdır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Kâinatı düşünen, Rabbinin onu boşuna yaratmadığını anlar."
+   ]
+  },
+  {
+   "dosya": "fussilet-30-32",
+   "baslik": "İnnellezîne Kâlû Rabbünallâh",
+   "tur": "ayet",
+   "parcalar": [
+    "İnnellezîne Kâlû Rabbünallâh. Fussılet suresinin otuz ile otuz ikinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    [
+     "Rabbimiz Allah'tır deyip sonra da doğrulukta devam edenler, onları, melekler, ölümleri anında: Korkmayınız, üzülmeyiniz, size söz verilen cennetle sevinin, biz dünya hayatında da, ahirette de size dostuz. Burada, canlarınızın çektiği, umduğunuz şeyler, bağışlayan ve acıyan Allah katından bir ziyafet olarak size sunulur diyerek inerler.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Rabbimiz Allah'tır deyip sonra doğrulukta devam edenlere meleklerin indiğini bildirir.",
+    "Melekler onlara korkmamalarını ve üzülmemelerini söyler, vaat edilen cenneti müjdeler.",
+    [
+     "Dünyada da ahirette de onların dostu olduklarını haber verirler.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Rabbimiz Allah deyip dosdoğru yürüyene melekler dost olur."
+   ]
+  },
+  {
+   "dosya": "fussilet-33-36",
+   "baslik": "Ve Men Ahsenü Kavlen",
+   "tur": "ayet",
+   "parcalar": [
+    "Ve Men Ahsenü Kavlen. Fussılet suresinin otuz üç ile otuz altıncı ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Bu aralığın hemen ardından, otuz yedinci ve otuz sekizinci ayetlerde secde ayeti gelir, aralık otuz altıncı ayette bittiği için secde gerekmez.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Doğrusu ben, kendini Allah'a verenlerdenim diyen, yararlı iş işleyen ve Allah'a çağıran kimseden daha güzel sözlü kim vardır.",
+    "İyilik ve fenalık bir değildir. Ey inanan kişi: Sen, fenalığı en güzel şekilde sav, o zaman, seninle arasında düşmanlık bulunan kişinin yakın bir dost gibi olduğunu görürsün.",
+    "Bu, ancak sabredenlere vergidir, bu ancak o büyük hazzı tadanlara vergidir.",
+    [
+     "Şeytan seni dürtecek olursa Allah'a sığın, doğrusu O, işitendir, bilendir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Allah'a çağıran, yararlı iş işleyen ve kendini Allah'a verdiğini söyleyenden daha güzel sözlü kimse olmadığını bildirir.",
+    "İyilikle kötülüğün bir olmadığını, kötülüğü en güzel şekilde savmanın, düşmanı yakın bir dosta çevirebileceğini öğretir.",
+    [
+     "Şeytan dürttüğünde Allah'a sığınmayı emreder.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Kötülüğü en güzel şekilde sav, düşman dost olur."
+   ]
+  },
+  {
+   "dosya": "furkan-63-77",
+   "baslik": "İbâdurrahmân",
+   "tur": "ayet",
+   "parcalar": [
+    "İbâdurrahmân. Furkān suresinin altmış üç ile yetmiş yedinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Uzun olduğundan iki rekâta bölünerek de okunabilir.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Rahman'ın kulları yeryüzünde mütevazı yürürler. Bilgisizler kendilerine takıldıkları zaman onlara güzel ve yumuşak söz söylerler.",
+    "Onlar, gecelerini Rableri için kıyama durarak ve secdeye vararak geçirirler.",
+    "Onlar, Rabbimiz! Bizden cehennem azabını uzaklaştır, doğrusu onun azabı sürekli ve acıdır. Orası şüphesiz kötü bir yer ve kötü bir duraktır derler.",
+    "Onlar, sarfettikleri zaman ne israf ederler ne de cimrilik, ikisi arasında orta bir yol tutarlar.",
+    "Onlar, Allah'ın yanında başka tanrı tutup ona yalvarmazlar. Allah'ın haram kıldığı cana haksız yere kıymazlar. Zina etmezler. Bunları yapan günaha girmiş olur.",
+    "Kıyamet günü azabı kat kat olur, orada, alçaltılarak temelli kalır.",
+    "Ancak tevbe eden, inanıp yararlı iş işleyenlerin, işte Allah onların kötülüklerini iyiliklere çevirir. Allah bağışlar ve merhamet eder.",
+    "Kim tevbe edip yararlı iş işlerse, şüphesiz o, Allah'a gereği gibi yönelmiş olur.",
+    "Onlar yalan yere şehadet etmezler, faydasız birşeye rastladıkları zaman yüz çevirip vakarla geçerler.",
+    "Kendilerine Rablerinin ayetleri hatırlatıldığı zaman, onlara karşı kör ve sağır davranmazlar.",
+    "Onlar: Rabbimiz! Bize eşlerimizden ve çocuklarımızdan gözümüzün aydınlığı olacak insanlar ihsan et ve bizi, Allah'a karşı gelmekten sakınanlara önder yap derler.",
+    "İşte onlar, sabrettiklerinden ötürü cennetin en yüksek dereceleriyle mükafatlandırılırlar. Orada esenlik ve dirlik dilekleriyle karşılanırlar.",
+    "Orada temellidirler. Orası ne güzel bir yer ve ne güzel duraktır.",
+    [
+     "De ki: İbadetiniz duanız olmasa Rabbim size ne diye değer versin? Ey inkarcılar! Yalanladığınız için, azap yakanızı bırakmayacaktır.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Rahmân'ın kullarının vasıflarını sayar: yeryüzünde tevazu ile yürür, bilgisizlere yumuşak söz söyler, geceyi kıyam ve secdeyle geçirir, harcamada orta yolu tutarlar.",
+    "Allah'a ortak koşmaktan, haksız yere cana kıymaktan ve zinadan uzak dururlar, tevbe edenin kötülüklerini Allah iyiliklere çevirir.",
+    [
+     "Eşlerinden ve çocuklarından göz aydınlığı isteyen dua da bu ayetlerdedir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Rahmân'ın kulu tevazu ile yürür, dengeli harcar, ailesi için dua eder."
+   ]
+  },
+  {
+   "dosya": "bakara-152-157",
+   "baslik": "Fezkürûnî / İnnâ Lillâh",
+   "tur": "ayet",
+   "parcalar": [
+    "Fezkürûnî / İnnâ Lillâh. Bakara suresinin yüz elli iki ile yüz elli yedinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Artık Beni anın, Ben de sizi anayım, Bana şükredin, nankörlük etmeyin.",
+    "Ey İnananlar! Sabır ve namazla yardım dileyin. Allah, muhakkak ki sabredenlerle beraberdir.",
+    "Allah yolunda öldürülenlere Ölüler demeyin, zira onlar diridirler, fakat siz farkında değilsiniz.",
+    "Muhakkak sizi biraz korku, biraz açlık ve mallardan, canlardan, ürünlerden biraz eksiltmekle deneriz, sabredenleri müjdele.",
+    "Onlara bir musibet geldiğinde: Biz Allah'ınız ve elbette O'na döneceğiz derler.",
+    [
+     "Rablerinin mağfiret ve rahmeti onlaradır. O'nun yolunda olanlar da onlardır.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Beni anın, ben de sizi anayım buyruğuyla başlar, şükretmeyi ve sabır ile namazla yardım istemeyi öğretir.",
+    "Allah yolunda öldürülenlerin diri olduğunu bildirir.",
+    [
+     "Korku, açlık ve kayıplarla denenen ve musibet anında Allah'a ait olduklarını ve O'na döneceklerini söyleyen sabırlıları müjdeler.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Allah'ı anan anılır, musibette İnnâ lillâh diyen sabırlıdır."
+   ]
+  },
+  {
+   "dosya": "kehf-1-10",
+   "baslik": "Kehf'in İlk On Ayeti",
+   "tur": "ayet",
+   "parcalar": [
+    "Kehf'in İlk On Ayeti. Kehf suresinin bir ile onuncu ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Hamd Allah'a mahsustur ki, kendi katından şiddetli bir baskını haber vermek ve yararlı iş yapan müminlere, içinde temelli kalacakları güzel bir mükafatı müjdelemek ve: Allah çocuk edindi diyenleri uyarmak için kuluna eğri bir taraf bırakmadığı dosdoğru Kitap'ı indirmiştir.",
+    "Allah'ın çocuk edindiğine dair ne kendilerinin ve ne de babalarının bir bilgisi vardır. Ağızlarından çıkan söz ne büyük iftiradır. Onlar yalnız ve yalnız yalan söylerler.",
+    "Bu söze inanmayanların ardından üzülerek nerdeyse kendini mahvedeceksin.",
+    "İnsanların hangisinin daha iyi iş işlediğini ortaya koyalım diye, yeryüzünde olan şeyleri, yeryüzünün süsü yaptık.",
+    "Şüphesiz Biz, yeryüzünde olanları kupkuru bir toprak haline getirebiliriz.",
+    "Yoksa sen Mağara ve Kitap ehlini şaşılacak ayetlerimizden mi zannettin.",
+    [
+     "Birkaç genç mağaraya sığınmış: Rabbimiz! Katından bize rahmet ver ve işimizde doğruyu göster, bizi başarılı kıl demişlerdi.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Allah'ın kuluna eğrilik bulunmayan, dosdoğru kitabı indirdiğini, onunla inanıp yararlı iş yapanları müjdelediğini ve Allah çocuk edindi diyenleri uyardığını bildirir.",
+    "Yeryüzündeki süsün bir imtihan olduğunu anlatır ve mağaraya sığınan gençlerin rahmet ve doğruluk isteyen duasıyla biter.",
+    [
+     "Peygamberimiz, Kehf suresinin başından on ayeti ezberleyenin Deccâl'den korunacağını bildirmiştir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Dünya süsü bir imtihandır, mağaradaki gençler gibi Rabbinden rahmet ve doğruluk iste."
+   ]
+  },
+  {
+   "dosya": "bakara-136",
+   "baslik": "Kûlû Âmennâ Billâhi",
+   "tur": "ayet",
+   "parcalar": [
+    "Kûlû Âmennâ Billâhi. Bakara suresinin yüz otuz altıncı ayetidir.",
+    "Sabah namazının sünnetinin birinci rekâtında okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    [
+     "Allah'a, bize gönderilene, İbrahim'e, İsmail'e, İshak'a, Yakub'a ve torunlarına gönderilene, Musa ve İsa'ya verilene, Rableri tarafından peygamberlere verilene, onları birbirinden ayırt etmeyerek inandık, biz O'na teslim olanlarız deyin.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Müminlere, Allah'a ve İbrahim, İsmail, İshak, Yakub, Musa ve İsa ile bütün peygamberlere indirilene, aralarında ayrım yapmadan inandıklarını söylemelerini emreder.",
+    [
+     "Peygamberimiz sabah namazının sünnetinin birinci rekâtında bu ayeti okurdu.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Peygamberler arasında ayrım yapmadan hepsine inanırız, biz Allah’a teslim olanlarız."
+   ]
+  },
+  {
+   "dosya": "aliimran-64",
+   "baslik": "Kul Yâ Ehle'l-Kitâbi Teâlev",
+   "tur": "ayet",
+   "parcalar": [
+    "Kul Yâ Ehle'l-Kitâbi Teâlev. Âl-i İmrân suresinin altmış dördüncü ayetidir.",
+    "Sabah namazının sünnetinin ikinci rekâtında okunur.",
+    "Müslim'deki başka bir rivayette ikinci rekâtta Âl-i İmrân suresinin elli ikinci ayeti okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    [
+     "De ki: Ey Kitap ehli! Ancak Allah'a kulluk etmek, O'na bir şeyi eş koşmamak, Allah'ı bırakıp birbirimizi rab olarak benimsememek üzere, bizimle sizin aranızda müşterek bir söze gelin. Eğer yüz çevirirlerse: Bizim müslüman olduğumuza şahid olun deyin.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Kitap ehlini, yalnız Allah'a kulluk etmek, O'na ortak koşmamak ve birbirini rab edinmemek üzere ortak bir söze çağırır.",
+    "Yüz çevirirlerse müminlere, Müslüman olduklarına şahit olunmasını söylemelerini öğretir.",
+    [
+     "Peygamberimiz sabah namazının sünnetinin ikinci rekâtında bu ayeti okurdu.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Ortak söz şudur: yalnız Allah’a kulluk."
+   ]
+  },
+  {
+   "dosya": "bakara-183-186",
+   "baslik": "Kütibe Aleykümüs-Sıyâm",
+   "tur": "ayet",
+   "parcalar": [
+    "Kütibe Aleykümüs-Sıyâm. Bakara suresinin yüz seksen üç ile yüz seksen altıncı ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Ramazan ayında okunması yaygındır.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Ey İnananlar! Oruç, sizden öncekilere farz kılındığı gibi, Allah'a karşı gelmekten sakınasınız diye, size sayılı günlerde farz kılındı. İçinizden hasta olan veya yolculukta bulunan, tutamadığı günlerin sayısınca diğer günlerde tutar. Oruca dayanamıyanlar, bir düşkünü doyuracak kadar fidye verir. Kim gönülden iyilik yaparsa o iyilik kendisinedir. Oruç tutmanız eğer bilirseniz sizin için hayırlıdır.",
+    "Ramazan ayı, ki onda Kuran, insanlara yol gösterici ve doğruyu yanlıştan ayırıcı belgeler olarak indirildi. Sizden bu ayı idrak eden, onda oruç tutsun, hasta veya yolculukta olan, tutamadığı günlerin sayısınca diğer günlerde tutsun. Allah size kolaylık ister, zorluk istemez. Bu kolaylıkları, sayıyı tamamlamanız ve size yol gösterdiğine karşılık O'nu ululamanız için meşru kılmıştır, ola ki şükredersiniz.",
+    [
+     "Kullarım sana Beni sorarlarsa, bilsinler ki Ben, şüphesiz onlara yakınım. Benden isteyenin, dua ettiğinde duasını kabul ederim. Artık onlar da davetimi kabul edip Bana inansınlar ki doğru yolda yürüyenlerden olsunlar.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Orucun, önceki ümmetlere olduğu gibi müminlere de takva için farz kılındığını bildirir, hasta ve yolcunun tutamadığı günleri sonra tutacağını söyler.",
+    "Kur'an'ın Ramazan ayında indirildiğini haber verir.",
+    [
+     "yüz seksen altıncı ayette Allah, kullarına yakın olduğunu ve dua edenin duasına icabet ettiğini bildirir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Oruç takva içindir, Allah kuluna yakındır, duasına icabet eder."
+   ]
+  },
+  {
+   "dosya": "aliimran-102-108",
+   "baslik": "Va'tasımû Bi Hablillâh",
+   "tur": "ayet",
+   "parcalar": [
+    "Va'tasımû Bi Hablillâh. Âl-i İmrân suresinin yüz iki ile yüz sekizinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Ey inananlar! Allah'tan, sakınılması gerektiği gibi sakının, sizler ancak müslüman olarak can verin.",
+    "Toptan Allah'ın ipine sarılın, ayrılmayın. Allah'ın size olan nimetini anın: Düşmandınız, kalblerinizin arasını uzlaştırdı da onun nimeti sayesinde kardeş oldunuz. Bir ateş çukurunun kenarında idiniz, sizi oradan kurtardı. Allah, doğru yola erişesiniz diye size böylece ayetlerini açıklar.",
+    "Sizden, iyiye çağıran, doğruluğu emreden ve fenalıktan meneden bir cemaat olsun. İşte başarıya erişenler yalnız onlardır.",
+    "Kendilerine belgeler geldikten sonra ayrılan ve ayrılığa düşenler gibi olmayın. Bir takım yüzlerin ağaracağı ve bir takım yüzlerin kararacağı günde büyük azab onlaradır. Yüzleri kararanlara: İnanmanızdan sonra inkar eder misiniz? İnkar etmenizden dolayı tadın azabı denecektir.",
+    "Yüzleri ağaranlar ise Allah'ın rahmetindedirler. Onlar orada temellidirler.",
+    [
+     "İşte bunlar, sana doğru olarak okuduğumuz Allah'ın ayetleridir. Allah hiç kimseye zulmetmek istemez.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Allah'tan gereği gibi sakınmayı ve ancak Müslüman olarak can vermeyi emreder.",
+    "Hep birlikte Allah'ın ipine sarılmayı, ayrılığa düşmemeyi ve düşmanken kalpleri birleştiren nimeti anmayı öğütler.",
+    [
+     "Müminlerin içinden iyiliğe çağıran ve kötülükten alıkoyan bir topluluk bulunmasını ister.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Hep birlikte Allah'ın ipine sarılın, ayrılmayın."
+   ]
+  },
+  {
+   "dosya": "aliimran-1-9",
+   "baslik": "Âl-i İmrân'ın Başı / Rabbenâ Lâ Tüzığ",
+   "tur": "ayet",
+   "parcalar": [
+    "Âl-i İmrân'ın Başı / Rabbenâ Lâ Tüzığ. Âl-i İmrân suresinin bir ile dokuzuncu ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Elif, Lam, Mim.",
+    "Allah, Ondan başka tanrı olmayan, diri, her an yaratıklarını gözetip durandır.",
+    "Kendisinden önceki Kitapları tasdik eden Hak Kitap'ı sana indirdi. Önceden insanlara yol gösterici olarak Tevrat ve İncil'i de indirmişti. O, doğruyu yanlıştan ayıran Kitap'ı indirdi. Doğrusu Allah'ın ayetlerini inkar edenler için şiddetli azab vardır. Allah güçlüdür, mazlumların öcünü alır.",
+    "Şüphesiz gökte ve yerde hiçbir şey Allah'tan gizli kalmaz.",
+    "Ana rahminde sizi dilediği gibi şekillendiren O'dur. O'ndan başka tanrı yoktur, güçlüdür, Hakim'dir.",
+    "Sana Kitap'ı indiren O'dur. Onda Kitap'ın temeli olan kesin anlamlı ayetler vardır, diğerleri de çeşitli anlamlıdırlar. Kalblerinde eğrilik olan kimseler, fitne çıkarmak, kendilerine göre yorumlamak için onların çeşitli anlamlı olanlarına uyarlar. Oysa onların yorumunu ancak Allah bilir. İlimde derinleşmiş olanlar: Ona inandık, hepsi Rabbimiz'in katındandır derler. Bunu ancak akıl sahipleri düşünür.",
+    "Rabbimiz! Bizi doğru yola erdirdikten sonra kalblerimizi eğriltme, katından bize rahmet bağışla, şüphesiz Sen sonsuz bağışta bulunansın.",
+    [
+     "Rabbimiz! Doğrusu geleceği şüphe götürmeyen günde, insanları toplayacak olan Sensin. Şüphesiz ki Allah verdiği sözden caymaz.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Allah'ın, kendisinden önceki kitapları doğrulayan Kur'an'ı indirdiğini, Tevrat ve İncil'i de daha önce indirdiğini bildirir.",
+    "Kitapta temel olan kesin anlamlı ayetlerle başka anlamlara da gelebilen ayetler bulunduğunu anlatır.",
+    [
+     "Doğru yola erdirdikten sonra kalplerin kaydırılmaması için yapılan dua da bu ayetlerdedir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Rabbimiz, bizi doğru yola erdirdikten sonra kalplerimizi kaydırma."
+   ]
+  },
+  {
+   "dosya": "enam-160-165",
+   "baslik": "Kul İnnenî Hedânî / İnne Salâtî",
+   "tur": "ayet",
+   "parcalar": [
+    "Kul İnnenî Hedânî / İnne Salâtî. En‘âm suresinin yüz altmış ile yüz altmış beşinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Kim ortaya bir iyilik koyarsa ona on katı verilir, ortaya bir kötülük koyan ise ancak misliyle cezalandırılır, onlara haksızlık yapılmaz.",
+    "Şüphesiz Rabbim beni doğru yola, gerçek dine, doğruya yönelen ve puta tapanlardan olmayan İbrahim'in dinine iletmiştir de.",
+    "De ki: Namazım, ibadetlerim, hayatım ve ölümüm, alemlerin Rabbi Allah içindir.",
+    "O'nun hiçbir ortağı yoktur, böyle emrolundum ve ben Müslümanların ilkiyim.",
+    "De ki: Allah her şeyin Rabbi iken O'ndan başka bir rab mi arayayım? Herkesin kazandığı kendisinedir, kimse başkasının yükünü taşımaz, sonunda dönüşünüz Rabbinizedir, ayrılığa düştüğünüz şeyleri size bildirecektir.",
+    [
+     "Verdikleriyle denemek için sizi yeryüzünün halifeleri kılan ve kiminizi kiminize derecelerle üstün yapan O'dur. Doğrusu Rabbinin cezalandırması süratlidir. Şüphesiz O bağışlar, merhamet eder.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "İyiliğe on kat karşılık verildiğini, kötülüğün ise yalnız misliyle cezalandırıldığını bildirir.",
+    "Peygamberimize, namazının, ibadetlerinin, hayatının ve ölümünün âlemlerin Rabbi Allah için olduğunu söylemesi emredilir.",
+    [
+     "Kimsenin başkasının yükünü taşımayacağını ve insanın yeryüzünde halife kılınarak denendiğini haber verir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Namazım, ibadetim, hayatım ve ölümüm Allah içindir."
+   ]
+  },
+  {
+   "dosya": "yunus-61-65",
+   "baslik": "Elâ İnne Evliyâallâh",
+   "tur": "ayet",
+   "parcalar": [
+    "Elâ İnne Evliyâallâh. Yûnus suresinin altmış bir ile altmış beşinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Ne iş yaparsan yap ve sizler ona dair Kuran'dan ne okursanız okuyun, ne yaparsanız yapın, yaptıklarınıza daldığınız anda, mutlaka Biz sizi görürüz. Yerde ve gökte hiçbir zerre Rabbinden gizli değildir. Bundan daha küçüğü veya daha büyüğü şüphesiz apaçık bir Kitap'dadır.",
+    "İyi bilin ki, Allah'ın dostlarına korku yoktur, onlar üzülmeyeceklerdir.",
+    "Onlar Allah'a inanmış ve O'na karşı gelmekten sakınmışlardır.",
+    "Dünya hayatında da, ahirette de müjde onlaradır. Allah'ın sözlerinde hiçbir değişme yoktur. Bu büyük başarıdır.",
+    [
+     "İnkarcıların sözleri seni üzmesin, çünkü bütün kudret Allah'ındır. O, işitir ve bilir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Yapılan her işin ve okunan her ayetin Allah tarafından görüldüğünü, yerde ve gökte zerre kadar bir şeyin O'ndan gizli kalmadığını bildirir.",
+    "Allah'ın dostlarına korku olmadığını, onların iman edip Allah'a karşı gelmekten sakınanlar olduğunu söyler.",
+    [
+     "Dünyada da ahirette de müjdenin onlara ait olduğunu haber verir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Allah'ın dostları iman edip sakınanlardır, onlara korku yoktur."
+   ]
+  },
+  {
+   "dosya": "ibrahim-35-41",
+   "baslik": "Rabbic'alnî Mukîmes-Salâti",
+   "tur": "ayet",
+   "parcalar": [
+    "Rabbic'alnî Mukîmes-Salâti. İbrâhîm suresinin otuz beş ile kırk birinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Son ayet, Namaz Duaları bölümündeki Rabbenağfirlî duasıdır.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "İbrahim şöyle demişti: Rabbim! Bu şehri güvenli kıl, beni ve oğullarımı putlara tapmaktan uzak tut.",
+    "Rabbim! O putlar çok insanları saptırdı, bana uyan bendendir, bana karşı gelen kimseyi Sana bırakırım, Sen bağışlarsın, merhamet edersin.",
+    "Rabbimiz! Ben çocuklarımdan kimini, namaz kılabilmeleri için Senin kutsal evinin yanında, ziraata elverişsiz bir vadiye yerleştirdim. Rabbimiz! İnsanların gönüllerini onlara meylettir, şükretmeleri için onları ürünlerle rızıklandır.",
+    "Rabbimiz! Doğrusu Sen gizlediğimizi de, açığa vurduğumuzu da bilirsin. Yerde ve gökte hiçbir şey Allah'tan gizli kalmaz.",
+    "Kocamışken, bana İsmail ve İshak'ı veren Allah'a hamdolsun. Doğrusu Rabbim duaları işitendir.",
+    "Rabbim! Beni ve çocuklarımı namaz kılanlardan eyle. Rabbimiz! Duamı kabul buyur.",
+    [
+     "Rabbimiz! Hesap görülecek günde, beni, anamı babamı ve inananları bağışla.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Hazreti İbrahim'in dualarını aktarır: Mekke'nin güvenli kılınmasını, kendisinin ve çocuklarının putlara tapmaktan uzak tutulmasını ister, ailesini namaz kılsınlar diye Allah'ın kutsal evinin yanına yerleştirdiğini söyler.",
+    "Yaşlılığında kendisine İsmail ve İshak'ı veren Allah'a hamdeder.",
+    [
+     "Kendisinin ve çocuklarının namaz kılanlardan olmasını ister ve anne babası ile müminlerin bağışlanmasını diler.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Rabbim, beni ve çocuklarımı namaz kılanlardan eyle."
+   ]
+  },
+  {
+   "dosya": "isra-78-84",
+   "baslik": "Ekımis-Salâte / Kur'an Şifadır",
+   "tur": "ayet",
+   "parcalar": [
+    "Ekımis-Salâte / Kur'an Şifadır. İsrâ suresinin yetmiş sekiz ile seksen dördüncü ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Güneşin batıya yönelmesinden gecenin kararmasına kadar namaz kıl, sabah vakti de namaz kıl, zira sabah namazına melekler şahit olur.",
+    "Geceleyin uyanıp, yalnız sana mahsus olarak fazladan namaz kıl. Belki de Rabbin seni övülecek makama yükseltir.",
+    "De ki: Rabbim! Beni dahil edeceğin yere hoşnutluk ve esenlikle dahil et, çıkaracağın yerden de hoşnutluk ve esenlikle çıkar. Katından beni destekleyecek bir kuvvet ver.",
+    "De ki: Hak geldi, batıl ortadan kalkmaya mahkumdur.",
+    "Kuran'dan inananlara rahmet ve şifa olan şeyler indiriyoruz. O, zalimlerin ise sadece kaybını artırır.",
+    "İnsana nimet verdiğimiz zaman yüz çevirerek yan çizer, başına bir kötülük gelince de yese düşer.",
+    [
+     "De ki: Herkes yaradılışına göre davranır. Rabbiniz kimin en doğru yolda olduğunu bilir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Güneşin batıya yönelmesinden gecenin kararmasına kadar ve sabah vakti namaz kılmayı emreder, sabah namazına meleklerin şahit olduğunu bildirir.",
+    "Peygamberimize gece fazladan namaz kılması emredilir.",
+    [
+     "Hakkın gelip batılın yok olacağını ve Kur'an'ın müminlere şifa ve rahmet olduğunu haber verir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Kur'an müminlere şifa ve rahmettir."
+   ]
+  },
+  {
+   "dosya": "kehf-107-110",
+   "baslik": "Kul İnnemâ Ene Beşerun",
+   "tur": "ayet",
+   "parcalar": [
+    "Kul İnnemâ Ene Beşerun. Kehf suresinin yüz yedi ile yüz onuncu ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Ama inanıp yararlı iş işleyenlerin konakları Firdevs cennetleridir.",
+    "Orada temelli kalırlar, başka bir yere gitmek istemezler.",
+    "De ki: Rabbimin sözlerini yazmak için denizler mürekkep olsa ve bir o kadarını da katsak, Rabbimin sözleri tükenmeden denizler tükenirdi.",
+    [
+     "De ki: Ben de ancak sizin gibi bir insanım, ancak bana tanrınızın tek bir Tanrı olduğu vahyolunuyor. Rabbine kavuşmayı uman kimse yararlı iş işleşin ve Rabbine kullukta hiç ortak koşmasın.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "İnanıp yararlı iş işleyenlerin konaklarının Firdevs cennetleri olduğunu bildirir.",
+    "Denizler mürekkep olsa Rabbin sözlerinin tükenmeyeceğini anlatır.",
+    [
+     "Peygamberimize kendisinin de bir insan olduğunu ve ilâhın tek olduğunu söylemesi emredilir, Rabbine kavuşmayı uman, yararlı iş işlesin ve kulluğuna kimseyi ortak etmesin.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Rabbine kavuşmayı uman, salih amel işler ve O’na kimseyi ortak koşmaz."
+   ]
+  },
+  {
+   "dosya": "hac-77-78",
+   "baslik": "Yâ Eyyühellezîne Âmenürkeû",
+   "tur": "ayet",
+   "parcalar": [
+    "Yâ Eyyühellezîne Âmenürkeû. Hac suresinin yetmiş yedi ile yetmiş sekizinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Yetmiş yedinci ayet Şâfiî mezhebine göre secde ayetidir, Hanefî mezhebinde bu ayette secde yoktur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Ey inananlar! Rüku edin, secdeye varın, Rabbiniz'e kulluk edin, iyilik yapın ki saadete erişesiniz.",
+    [
+     "Allah uğrunda gereği gibi cihat edin. O, sizi seçmiş, babanız İbrahim'in yolu olan dinde sizin için bir zorluk kılmamıştır. Daha önce ve Kuran'da, peygamberin size şahit olması, sizin de insanlara şahit olmanız için size müslüman adını veren O'dur. Artık, namaz kılın, zekat verin, Allah'a sarılın. O sizin sahibinizdir. Ne güzel sahip ve ne güzel yardımcıdır.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Müminlere rükû etmeyi, secdeye varmayı, Rablerine kulluk etmeyi ve iyilik yapmayı emreder.",
+    "Allah yolunda gereği gibi çalışmayı, Allah'ın onları seçtiğini ve dinde bir zorluk kılmadığını bildirir.",
+    [
+     "Namazı kılmayı, zekâtı vermeyi ve Allah'a sarılmayı emrederek biter.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Rükû et, secde et, Rabbine kulluk et, dinde zorluk yoktur."
+   ]
+  },
+  {
+   "dosya": "muminun-1-11",
+   "baslik": "Kad Eflaha",
+   "tur": "ayet",
+   "parcalar": [
+    "Kad Eflaha. Mü’minûn suresinin bir ile on birinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Müminler saadete ermişlerdir.",
+    "Onlar namazda huşu içindedirler.",
+    "Onlar boş şeylerden yüz çevirirler.",
+    "Onlar zekatlarını verirler.",
+    "Onlar, eşleri ve cariyeleri dışında, mahrem yerlerini herkesten korurlar. Doğrusu bunlar yerilemezler.",
+    "Bu sınırları aşmak isteyenler, işte bunlar aşırı gidenlerdir.",
+    "Onlar emanetlerini ve sözlerini yerine getirirler.",
+    "Namazlarına riayet ederler.",
+    [
+     "İşte onlar, temelli kalacakları Firdevs cennetine varis olanlardır.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Kurtuluşa eren müminlerin vasıflarını sayar: namazlarında huşû içindedirler, boş şeylerden yüz çevirirler, zekâtlarını verirler, iffetlerini korurlar, emanetlerine ve sözlerine riayet ederler, namazlarını gözetirler.",
+    [
+     "Bu vasıfları taşıyanların Firdevs cennetine vâris olacağını bildirir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Kurtuluş, namazda huşû ile başlar, namazı gözetmekle tamamlanır."
+   ]
+  },
+  {
+   "dosya": "nur-35-38",
+   "baslik": "Âyetü'n-Nûr",
+   "tur": "ayet",
+   "parcalar": [
+    "Âyetü'n-Nûr. Nûr suresinin otuz beş ile otuz sekizinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Allah göklerin ve yerin Nur'udur. O'nun nuru, içinde ışık bulunan bir kandil yuvasına benzer. O ışık bir cam içindedir, cam ise, sanki inci gibi parlayan bir yıldızdır, bu ne yalnız doğuda ve ne de yalnız batıda bulunan bereketli zeytin ağacından yakılır. Ateş değmese bile, nerdeyse yağın kendisi aydınlatacak! Nur üstüne nurdur. Allah dilediğini nuruna kavuşturur. Allah insanlara misaller verir. O, herşeyi bilir.",
+    "Allah'ın yüksek tutulmasına ve içlerinde adının anılmasına izin verdiği evlerde, insanlar sabah akşam O'nu tesbih ederler.",
+    "Bunları ne ticaret ve ne de alışveriş Allah'ı anmaktan, namaz kılmaktan, zekat vermekten alıkoyar. Bunlar, gönüllerin ve gözlerin döneceği günden korkarlar.",
+    [
+     "Allah, onları işlediklerinin en güzeliyle mükafatlandırır ve lütfundan onlara fazlasıyla verir. Allah dilediğini hesapsız şekilde rızıklandırır.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Allah'ın göklerin ve yerin nuru olduğunu bir kandil yuvası, cam ve mübarek zeytin ağacı misaliyle anlatır: nur üstüne nurdur.",
+    [
+     "Allah'ın adının anılmasına izin verdiği evlerde, ticaretin ve alışverişin Allah'ı anmaktan, namazdan ve zekâttan alıkoymadığı kimselerin sabah akşam O'nu tesbih ettiğini bildirir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Nur üstüne nur: Allah dilediğini nuruna kavuşturur."
+   ]
+  },
+  {
+   "dosya": "rum-20-27",
+   "baslik": "Ve Min Âyâtihî",
+   "tur": "ayet",
+   "parcalar": [
+    "Ve Min Âyâtihî. Rûm suresinin yirmi ile yirmi yedinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "yirmi birinci ayet nikâhta da okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Sizi topraktan yaratması O'nun varlığının belgelerindendir. Sonra hemen birer insan olup yeryüzüne yayılırsınız.",
+    "İçinizden, kendileriyle huzura kavuşacağınız eşler yaratıp, aranızda muhabbet ve rahmet var etmesi, O'nun varlığının belgelerindendir. Bunlarda, düşünen millet için dersler vardır.",
+    "Gökleri ve yeri yaratması, dillerinizin ve renklerinizin değişik olması, O'nun varlığının belgelerindendir. Doğrusu bunlarda, bilenler için dersler vardır.",
+    "Geceleyin uyumanız, gündüz de lütfundan rızık aramanız O'nun varlığının belgelerindendir. Bunlarda kulak veren millet için dersler vardır.",
+    "Size korku ve ümit veren şimşeği göstermesi, gökten su indirip ölümünden sonra yeri onunla diriltmesi O'nun varlığının belgelerindendir. Bunlarda, düşünen millet için dersler vardır.",
+    "Göğün ve yerin O'nun buyruğu ile ayakta durması O'nun varlığının belgelerindendir. Sonra sizi kabirlerinizden bir çağırmaya görsün, hemen çıkıverirsiniz.",
+    "Göklerde ve yerde olanlar O'nundur, hepsi O'na boyun eğmiştir.",
+    [
+     "Önce yaratan, ölümünden sonra tekrar dirilten O'dur. Bu, O'nun için daha kolaydır. Göklerde ve yerde olan en üstün sıfatlar O'nundur. O, güçlüdür, Hakim'dir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Allah'ın varlığının delillerini sayar: insanın topraktan yaratılması, eşler arasında sevgi ve rahmet, dillerin ve renklerin farklılığı, gece uyku ve gündüz rızık arama, şimşek ve yağmur, göğün ve yerin ayakta durması.",
+    [
+     "Önce yaratanın ve ölümden sonra tekrar diriltenin O olduğunu bildirir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Eşler arasındaki sevgi ve rahmet de O’nun ayetlerindendir."
+   ]
+  },
+  {
+   "dosya": "lokman-12-19",
+   "baslik": "Lokmân'ın Öğütleri",
+   "tur": "ayet",
+   "parcalar": [
+    "Lokmân'ın Öğütleri. Lokmân suresinin on iki ile on dokuzuncu ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "And olsun ki, Lokman'a, Allah'a şükretmesi için hikmet verdik. Şükreden kimse ancak kendisi için şükretmiş olur. Nankörlük eden ise, bilsin ki, Allah her şeyden müstağnidir, övülmeğe layık olandır.",
+    "Lokman, oğluna öğüt vererek: Ey oğulcuğum! Allah'a eş koşma, doğrusu eş koşmak büyük zulümdür demişti.",
+    "Biz insana, ana ve babasına karşı iyi davranmasını tavsiye etmişizdir. Annesi onu, güçsüzlükten güçsüzlüğe uğrayarak karnında taşımıştı. Çocuğun sütten kesilmesi iki yıl içinde olur. Bana ve ana babana şükret diye tavsiyede bulunmuşuzdur. Dönüş Bana'dır.",
+    "Ey insanoğlu! Ana baba, seni, körü körüne Bana ortak koşman için zorlarlarsa, onlara itaat etme, dünya işlerinde onlarla güzel geçin, Bana yönelen kimsenin yoluna uy, sonunda dönüşünüz Bana'dır. O zaman, yaptıklarınızı size bildiririm.",
+    "Lokman: Ey oğulcuğum! İşlediğin şey, bir hardal tanesi ağırlığınca olsa da, bir kayanın içinde veya göklerde yahut yerin derinliklerinde bulunsa, Allah onu getirip meydana kor. Doğrusu Allah Latif'tir, haberdardır.",
+    "Ey oğulcuğum! Namazı kıl, uygun olanı buyurup fenalığı önle, başına gelene sabret, doğrusu bunlar, azmedilmeğe değer işlerdir.",
+    "İnsanları küçümseyip yüz çevirme, yeryüzünde böbürlenerek yürüme, Allah, kendini beğenip övünen hiç kimseyi şüphesiz ki sevmez.",
+    [
+     "Yürüyüşünde tabii ol, sesini kıs. Seslerin en çirkini şüphesiz merkeblerin sesidir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Allah'ın Lokmân'a hikmet verdiğini ve onun oğluna verdiği öğütleri aktarır: Allah'a ortak koşma, namazı kıl, iyiliği emret, kötülükten alıkoy, başına gelene sabret, böbürlenme, yürüyüşünde ölçülü ol ve sesini kıs.",
+    [
+     "Araya giren ayetlerde Allah insana anne babasına iyi davranmasını emreder.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Ortak koşma, namazı kıl, sabret, tevazu ile yürü."
+   ]
+  },
+  {
+   "dosya": "ahzab-41-48",
+   "baslik": "Yâ Eyyühen-Nebiyyü İnnâ Erselnâke",
+   "tur": "ayet",
+   "parcalar": [
+    "Yâ Eyyühen-Nebiyyü İnnâ Erselnâke. Ahzâb suresinin kırk bir ile kırk sekizinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Mevlit ve kandillerde de okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Ey inananlar! Allah'ı çok anın.",
+    "O'nu sabah akşam tesbih edin.",
+    "Karanlıklardan aydınlığa çıkarmak için size rahmet ve istiğfar eden Allah ve melekleridir. İnananlara merhamet eden O'dur.",
+    "O'na kavuştukları gün müminlere yapılacak dirlik temennileri Selam demek olacaktır. Onlara cömertçe verilecek ecir hazırlamıştır.",
+    "Biz seni şahit, müjdeci, uyarıcı, Allah'ın izniyle O'na çağıran, nurlandıran bir ışık olarak göndermişizdir.",
+    "İnananlara, Rablerinden büyük bir lütuf olduğunu müjdele.",
+    [
+     "İnkarcılara, ikiyüzlülere itaat etme, eziyetlerine aldırma, Allah'a güven, güvenilecek olarak Allah yeter.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Müminlere Allah'ı çok anmayı ve sabah akşam tesbih etmeyi emreder, Allah'ın ve meleklerinin onları karanlıklardan aydınlığa çıkarmak için rahmet ettiğini bildirir.",
+    [
+     "Peygamberimizi şahit, müjdeci, uyarıcı, Allah'ın izniyle O'na çağıran ve aydınlatan bir ışık olarak tanıtır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Allah’ı çok anın, Peygamberimiz yolu aydınlatan bir ışıktır."
+   ]
+  },
+  {
+   "dosya": "yasin-1-12",
+   "baslik": "Yâsîn'in Başı",
+   "tur": "ayet",
+   "parcalar": [
+    "Yâsîn'in Başı. Yâsîn suresinin bir ile on ikinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Ya, Sin.",
+    "Kuran'ı Hakim'e and olsun ki, sen doğru yol üzere gönderilmiş peygamberlerdensin.",
+    "Bu, babaları uyarılmadığından gafil kalmış bir milleti uyarman için güçlü ve merhametli olan Allah'ın indirdiği Kuran'dır.",
+    "And olsun ki, hüküm çoğunun aleyhine gerçekleşmiştir, bunun için artık inanmazlar.",
+    "Boyunlarına, çenelerine kadar varan demir halkalar geçirmişizdir, bunun için başları yukarı kalkıktır.",
+    "Önlerine ve arkalarına sed çekmişizdir. Gözlerini perdelediğimizden artık göremezler.",
+    "Onları uyarsan da uyarmasan da birdir, inanmazlar.",
+    "Sen ancak, Kuran'a uyan ve görmediği halde Rahman'dan korkan kimseyi uyarabilirsin. Artık o kimseyi, bağışlanma ve cömertçe verilecek bir ecirle müjdele.",
+    [
+     "Şüphesiz ölüleri dirilten, işlediklerini ve eserlerini yazan Biziz, herşeyi, apaçık bir kitabda saymışızdır.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Hikmetli Kur'an'a yemin ederek Peygamberimizin doğru yol üzere gönderilmiş peygamberlerden olduğunu bildirir.",
+    "Uyarıdan ancak Kur'an'a uyan ve görmediği hâlde Rahmân'dan korkan kimsenin yararlanacağını söyler.",
+    [
+     "Ölüleri diriltenin, yapılanları ve geride bırakılan izleri yazanın Allah olduğunu haber verir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Kur'an'a uyan ve Rahmân'dan korkan uyarıdan yararlanır, her iz yazılır."
+   ]
+  },
+  {
+   "dosya": "yasin-77-83",
+   "baslik": "Evelem Yeral-İnsân / İnnemâ Emruhû",
+   "tur": "ayet",
+   "parcalar": [
+    "Evelem Yeral-İnsân / İnnemâ Emruhû. Yâsîn suresinin yetmiş yedi ile seksen üçüncü ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "İnsan kendisini bir nutfeden yarattığımızı görmez mi ki hemen apaçık bir hasım kesilir ve kendi yaratılışını unutur da, Çürümüş kemikleri kim yaratacak diyerek, Bize misal vermeye kalkar.",
+    "De ki: Onları ilk defa yaratan diriltecektir. O, her türlü yaratmayı bilendir.",
+    "Yaş ağaçtan size ateş çıkarandır. Ondan ateş yakarsınız.",
+    "Gökleri ve yeri yaratan, kendilerinin benzerini yaratmaya kadir olmaz mı? Elbette olur, çünkü O, yaratan ve bilendir.",
+    "Bir şeyi dilediği zaman, O'nun buyruğu sadece, o şeye Ol demektir, hemen olur.",
+    [
+     "Her şeyin hükümranlığı elinde olan ve sizin de kendisine döneceğiniz Allah münezzehtir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Bir damla sudan yaratılan insanın çürümüş kemikleri kimin dirilteceğini sormasına cevap verir: onları ilk defa yaratan diriltecektir.",
+    "Gökleri ve yeri yaratanın onların benzerini yaratmaya da kadir olduğunu bildirir.",
+    [
+     "Allah bir şeyi dilediğinde ona ol der, o da hemen oluverir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "İlk defa yaratan tekrar diriltir, O ol der, olur."
+   ]
+  },
+  {
+   "dosya": "mumin-7-9",
+   "baslik": "Ellezîne Yahmilûnel-Arş",
+   "tur": "ayet",
+   "parcalar": [
+    "Ellezîne Yahmilûnel-Arş. Mü’min suresinin yedi ile dokuzuncu ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Arşı yüklenen ve çevresinde bulunanlar, Rablerini överek tesbih ederler, O'na inanırlar. Müminler için: Rabbimiz! İlmin ve rahmetin herşeyi içine almıştır. Tevbe edip Senin yoluna uyanları bağışla, onları cehennemin azabından koru diye bağışlanma dilerler.",
+    "Rabbimiz! Müminleri ve babalarından, eşlerinden, soylarından iyi olanları, kendilerine söz verdiğin Adn cennetlerine koy, şüphesiz güçlü olan, Hakim olan ancak Sensin.",
+    [
+     "Onları kötülüklerden koru! O gün kötülüklerden kimi korursan, ona şüphesiz rahmet etmiş olursun. Bu büyük kurtuluştur.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Arşı taşıyan ve çevresindeki meleklerin Rablerini hamd ile tesbih ettiğini ve müminler için dua ettiğini bildirir.",
+    [
+     "Melekler, tevbe edip Allah'ın yoluna uyanların bağışlanmasını, onların ve iyi olan yakınlarının Adn cennetlerine konmasını ve kötülüklerden korunmasını dilerler.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Tevbe edip Allah’ın yoluna uyan müminler için melekler dua eder."
+   ]
+  },
+  {
+   "dosya": "ahkaf-13-16",
+   "baslik": "Rabbi Evzi'nî",
+   "tur": "ayet",
+   "parcalar": [
+    "Rabbi Evzi'nî. Ahkāf suresinin on üç ile on altıncı ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Doğrusu, Rabbimiz Allah'tır deyip, sonra da dosdoğru gidenlere korku yoktur, onlar üzülmeyeceklerdir.",
+    "İşte onlar, cennetliklerdir, işlediklerine karşılık olarak, içinde temelli kalacaklardır.",
+    "Biz insana, anne ve babasına karşı iyi davranmasını tavsiye etmişizdir, zira annesi, onu, karnında, zorluğa uğrayarak taşımış, onu güçlükle doğurmuştur. Taşınması ve sütten kesilmesi otuz ay sürer. Sonunda erginlik çağına erince ve kırk yaşına varınca: Rabbim! Bana ve anne babama verdiğin nimete şükretmemi ve benim hoşnut olacağın yararlı bir işi yapmamı sağla, bana verdiğin gibi soyuma da salah ver, doğrusu Sana yöneldim, ben, kendini Sana verenlerdenim demesi gerekir.",
+    [
+     "İşte, işlediklerini en güzel şekilde kabul ettiğimiz ve kötülüklerini geçtiğimiz bu kimseler, cennetlikler içindedirler. Bu, verilen doğru bir sözdür.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Rabbimiz Allah'tır deyip dosdoğru gidenlere korku olmadığını ve onların cennetlik olduğunu bildirir.",
+    "İnsana anne babasına iyilik etmesini emreder, annenin onu zorlukla taşıdığını ve doğurduğunu hatırlatır.",
+    [
+     "Olgunluk çağına eren insanın nimete şükür, salih amel ve iyi bir nesil için ettiği duayı öğretir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Anne babana iyilik et, nimete şükretmeyi Rabbinden iste."
+   ]
+  },
+  {
+   "dosya": "hucurat-10-13",
+   "baslik": "İnnemel-Mü'minûne İhvetün",
+   "tur": "ayet",
+   "parcalar": [
+    "İnnemel-Mü'minûne İhvetün. Hucurât suresinin on ile on üçüncü ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Şüphesiz müminler birbiri ile kardeştirler, öyle ise dargın olan kardeşlerinizin arasını düzeltin, Allah'tan sakının ki size acısın.",
+    "Ey inananlar! Bir topluluk bir diğerini alaya almasın, belki de onlar kendilerinden daha iyidirler. Kadınlar da başka kadınları alaya almasınlar, belki onlar kendilerinden daha iyidirler. Kendi kendinizi ayıplamayın, birbirinizi kötü lakaplarla çağırmayın, inandıktan sonra yoldan çıkmış olmak ne kötü bir addır. Tevbe etmeyenler, işte onlar zalimlerdir.",
+    "Ey inananlar! Zannın çoğundan sakının, zira zannın bir kısmı günahtır. Birbirinizin suçunu araştırmayın, kimse kimseyi çekiştirmesin, hangi biriniz ölü kardeşinin etini yemekten hoşlanır? Ondan tiksinirsiniz, Allah'tan sakının, şüphesiz Allah tevbeleri daima kabul edendir, acıyandır.",
+    [
+     "Ey insanlar! Doğrusu Biz sizleri bir erkekle bir dişiden yarattık. Sizi milletler ve kabileler haline koyduk ki birbirinizi kolayca tanıyasınız. Şüphesiz, Allah katında en değerliniz, O'na karşı gelmekten en çok sakınanızdır. Allah bilendir, haberdardır.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Müminlerin kardeş olduğunu ve aralarını düzeltmeyi emreder.",
+    "Alay etmeyi, birbirini ayıplamayı ve kötü lakap takmayı, zannın çoğunu, birbirinin kusurunu araştırmayı ve gıybeti yasaklar.",
+    [
+     "İnsanların tanışsınlar diye milletler ve kabileler hâlinde yaratıldığını, Allah katında en değerlinin O'na karşı gelmekten en çok sakınan olduğunu bildirir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Müminler kardeştir, Allah katında üstünlük takva iledir."
+   ]
+  },
+  {
+   "dosya": "rahman-1-13",
+   "baslik": "Errahmân",
+   "tur": "ayet",
+   "parcalar": [
+    "Errahmân. Rahmân suresinin bir ile on üçüncü ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Rahman olan Allah Kuran'ı öğretti.",
+    "İnsanı yarattı, ona konuşmayı öğretti.",
+    "Güneş ve ayın hareketleri bir hesaba göredir.",
+    "Bitkiler ve ağaçlar O'nun buyruğuna boyun eğerler.",
+    "O, göğü yükseltmiştir, tartıyı koymuştur.",
+    "Artık tartıda tecavüz etmeyin.",
+    "Tartmayı doğru yapın, tartıyı eksik tutmayın.",
+    "Allah, yeri yaratıkları için meydana getirmiştir.",
+    "Orada meyveler, salkımlı hurma ağaçları, kabuklu taneler, güzel kokulu otlar vardır.",
+    [
+     "Ey insanlar ve cinler! Öyleyken, Rabbinizin nimetlerinden hangisini yalanlarsınız.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Kur'an'ı öğretenin, insanı yaratıp ona konuşmayı öğretenin Rahmân olduğunu bildirir.",
+    "Güneşin ve ayın bir hesaba göre hareket ettiğini, göğün yükseltilip ölçünün konduğunu anlatır ve tartıda haksızlığı yasaklar.",
+    [
+     "Yeryüzündeki nimetleri saydıktan sonra, Rabbin nimetlerinden hangisinin yalanlanabileceğini sorar.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Rabbinin hangi nimetini yalanlayabilirsin?"
+   ]
+  },
+  {
+   "dosya": "hadid-20-21",
+   "baslik": "İ'lemû Ennemel-Hayâtüd-Dünyâ",
+   "tur": "ayet",
+   "parcalar": [
+    "İ'lemû Ennemel-Hayâtüd-Dünyâ. Hadîd suresinin yirmi ile yirmi birinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "İki uzun ayettir.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Bilin ki, dünya hayatı oyun, oyalanma, süslenme, aranızda övünme ve daha çok mal ve çocuk sahibi olmaktan ibarettir. Bu, yağmurun bitirdiği, ekicilerin de hoşuna giden bir bitkiye benzer, sonra kurur, sapsarı olduğu görülür, sonra çerçöp olur. Ahirette çetin azap da vardır. Allah'ın hoşnudluğu ve bağışlaması da vardır, dünya hayatı ise sadece aldatıcı bir geçinmedir.",
+    [
+     "Ey İnsanlar! Rabbiniz tarafından bağışlanmaya, Allah'a ve Peygamberine inananlar için hazırlanmış, genişliği yerle göğün genişliği kadar olan cennete koşusun, bu Allah'ın dilediğine verdiği lütfudur. Allah, büyük lütuf sahibidir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Dünya hayatının oyun, oyalanma, süs, övünme ve mal ile çocukta çoğalma yarışından ibaret olduğunu, yağmurla yeşerip sonra kuruyan bitkiye benzediğini anlatır.",
+    [
+     "Rabbin bağışlamasına ve genişliği gökle yer kadar olan cennete koşmaya çağırır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Dünya geçer, bağışlanmaya ve cennete koş."
+   ]
+  },
+  {
+   "dosya": "saf-10-14",
+   "baslik": "Hel Edüllüküm Alâ Ticâratin",
+   "tur": "ayet",
+   "parcalar": [
+    "Hel Edüllüküm Alâ Ticâratin. Saf suresinin on ile on dördüncü ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Ey inananlar! Sizi can yakıcı bir azabdan kurtaracak, kazançlı bir yolu size göstereyim mi.",
+    "Allah'a ve Peygamberine inanırsınız, Allah yolunda canlarınızla, mallarınızla cihat edersiniz, bilseniz, bu sizin için en iyi yoldur.",
+    "Böyle yaparsanız, Allah günahlarınızı size bağışlar, sizi, içlerinden ırmaklar akan cennetlere, Adn cennetlerinde hoş yerlere koyar. Büyük kurtuluş budur.",
+    "Bundan başka, sevdiğiniz bir şey daha: Allah katından bir yardım ve yakın bir zafer vardır. İnananlara müjde ver.",
+    [
+     "Ey inananlar! Allah'ın dininin yardımcıları olun. Nitekim, Meryem oğlu İsa, Havarilere: Allah'a giden yolda yardımcılarım kimlerdir? deyince, Havariler: Allah'ın dininin yardımcıları biziz demişlerdi. İsrailoğullarının bir takımı böylece inanmış, bir takımı da inkar etmişti, ama Biz, inananları düşmanlarına karşı destekledik de üstün geldiler.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Müminlere can yakıcı azaptan kurtaracak kazançlı bir ticareti haber verir: Allah'a ve Peygamberine iman etmek, Allah yolunda malla ve canla çalışmak.",
+    "Bunun karşılığının günahların bağışlanması, cennet ve yakın bir yardım olduğunu bildirir.",
+    [
+     "Havarilerin Hazreti İsa'ya dediği gibi Allah'ın dininin yardımcıları olmaya çağırır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "En kazançlı ticaret, iman ve Allah yolunda gayrettir."
+   ]
+  },
+  {
+   "dosya": "tahrim-6-8",
+   "baslik": "Tevbeten Nasûhâ",
+   "tur": "ayet",
+   "parcalar": [
+    "Tevbeten Nasûhâ. Tahrîm suresinin altı ile sekizinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Ey inananlar! Kendinizi ve çoluk çocuğunuzu cehennem ateşinden koruyun, onun yakıtı, insanlar ve taşlardır, görevlileri, Allah'ın kendilerine verdiği emirlere baş kaldırmayan, kendilerine buyrulanları yerine getiren pek haşin meleklerdir.",
+    "Ey inkar edenler! Bugün özür beyan etmeyin, ancak işlediklerinizin karşılığını görmektesiniz denir.",
+    [
+     "Ey inananlar! Yürekten tevbe ederek Allah'a dönün ki, Rabbiniz kötülüklerinizi örtsün, sizi, içlerinden ırmaklar akan cennetlere koysun. Allah'ın Peygamberini ve onunla beraber olan müminleri utandırmayacağı o gün, ışıkları önlerinde ve defterleri sağlarından verilmiş olarak yürürler ve: Rabbimiz! Işığımızı tamamla, bizi bağışla, doğrusu Sen herşeye Kadir'sin derler.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Müminlere kendilerini ve ailelerini yakıtı insanlar ve taşlar olan ateşten korumalarını emreder.",
+    "Yürekten bir tevbe ile Allah'a dönmeye çağırır, Rablerinin kötülüklerini örteceğini ve onları cennete koyacağını bildirir.",
+    [
+     "Müminlerin nurlarının önlerinde koştuğu ve nurlarının tamamlanması için dua ettikleri günü anlatır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Kendini ve aileni koru, yürekten tevbe ile Allah’a dön."
+   ]
+  },
+  {
+   "dosya": "zumer-73-75",
+   "baslik": "Ve Sîkallezînettekav",
+   "tur": "ayet",
+   "parcalar": [
+    "Ve Sîkallezînettekav. Zümer suresinin yetmiş üç ile yetmiş beşinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Rablerine karşı gelmekten sakınanlar, bölük bölük cennete götürülürler. Oraya varıp da kapıları açıldığında, bekçileri onlara: Selam size, hoş geldiniz! Temelli olarak buraya girin derler.",
+    "Onlar: Bize verdiği sözde duran ve bizi bu yere varis kılan Allah'a hamdolsun. Cennette istediğimiz yerde oturabiliriz. Yararlı iş işleyenlerin ecri ne güzelmiş! derler.",
+    [
+     "Melekleri, arşın etrafını çevirmiş oldukları halde, Rablerini hamd ile överken görürsün. Artık insanların aralarında adaletle hüküm olunmuştur. Övgü, Alemlerin Rabbi olan Allah içindir denir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Rablerine karşı gelmekten sakınanların bölük bölük cennete götürüldüğünü ve bekçilerinin onları selâm ile karşıladığını anlatır.",
+    "Cennettekiler, sözünü yerine getiren Allah'a hamdeder.",
+    [
+     "Meleklerin arşın çevresinde Rablerini hamd ile tesbih ettiği ve hamdin âlemlerin Rabbi Allah'a mahsus olduğunun söylendiği bildirilir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Sakınanlar cennete selâm ile karşılanır, hamd Allah’adır."
+   ]
+  },
+  {
+   "dosya": "zumer-53-55",
+   "baslik": "Kul Yâ İbâdiyellezîne Esrefû",
+   "tur": "ayet",
+   "parcalar": [
+    "Kul Yâ İbâdiyellezîne Esrefû. Zümer suresinin elli üç ile elli beşinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "De ki: Ey kendilerine kötülük edip aşırı giden kullarım! Allah'ın rahmetinden umudunuzu kesmeyin. Doğrusu Allah günahların hepsini bağışlar. Çünkü O, bağışlayandır, merhametlidir.",
+    "Rabbinize yönelin. Azap size gelmeden önce O'na teslim olun, sonra yardım görmezsiniz.",
+    [
+     "Size ansızın, farkına varmadan azap gelmeden önce Rabbinizden size indirilen en güzel söze, Kuran'a uyun.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Kendi aleyhine aşırı giden kullara Allah'ın rahmetinden ümit kesmemelerini söyler, Allah'ın bütün günahları bağışladığını bildirir.",
+    [
+     "Azap gelmeden önce Rabbe yönelmeye, O'na teslim olmaya ve indirilen en güzel söz olan Kur'an'a uymaya çağırır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Rahmetten ümit kesme, azap gelmeden Rabbine yönel."
+   ]
+  },
+  {
+   "dosya": "isra-110-111",
+   "baslik": "Kulid'ullâhe",
+   "tur": "ayet",
+   "parcalar": [
+    "Kulid'ullâhe. İsrâ suresinin yüz on ile yüz on birinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "İsrâ suresinin son iki ayetidir.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "De ki: İster Allah deyin, ister Rahman deyin, hangisini derseniz deyin, en güzel isimler O'nundur. Namaz kılarken sesini yükseltme, gizli de okuma, ikisi ortasında bir yol tut.",
+    [
+     "De ki: Hamd, çocuk edinmemiş olan, hükümranlığında ortağı bulunmayan, düşkün olmayıp yardımcıya da ihtiyaç göstermeyen Allah'a mahsustur. O'nu gereği gibi büyükle.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Allah'a ister Allah ister Rahmân denilsin, en güzel isimlerin O'nun olduğunu bildirir, namazda sesin ne çok yüksek ne çok gizli, ikisinin ortasında tutulmasını öğretir.",
+    [
+     "Çocuk edinmemiş, hükümranlığında ortağı olmayan Allah'a hamdetmeyi ve O'nu gereği gibi büyüklemeyi emreder.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "En güzel isimler O’nundur, O’nu gereği gibi büyükle."
+   ]
+  },
+  {
+   "dosya": "muminun-114-118",
+   "baslik": "Efehasibtüm",
+   "tur": "ayet",
+   "parcalar": [
+    "Efehasibtüm. Mü’minûn suresinin yüz on dört ile yüz on sekizinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "Bilinen kısım yüz on beşinci ayetle başlar, Diyanet mealinde yüz on dördüncü ve yüz on beşinci ayetler tek metin olduğundan aralık yüz on dördüncü ayetten başlar.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    "Allah' Pek az kaldınız, keşke bilseydiniz! Sizi boşuna yarattığımızı ve Bize döndürülmeyeceğinizi mi sandınız? der.",
+    "Gerçek hükümdar olan Allah yücedir. O'ndan başka tanrı yoktur. O, yüce arşın Rabbidir.",
+    "Allah'la beraber, varlığına hiçbir delili olmadığı halde başka tanrıya tapanın hesabını Rabbi görecektir. İnkarcılar elbette kurtulamazlar.",
+    [
+     "De ki: Rabbim! Bağışla, merhamet et, Sen merhamet edenlerin en hayırlısısın.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "İnsanların boşuna yaratılmadıklarını ve Allah'a döndürüleceklerini bildirir.",
+    "Gerçek hükümdar olan Allah'ın yüce olduğunu, O'ndan başka ilâh bulunmadığını söyler.",
+    [
+     "Bağışlanma ve merhamet dileyen, Allah'ın merhamet edenlerin en hayırlısı olduğunu söyleyen bir duayla biter.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Boşuna yaratılmadık, Rabbimize döneceğiz."
+   ]
+  },
+  {
+   "dosya": "talak-2-3",
+   "baslik": "Ve Men Yettekıllâhe",
+   "tur": "ayet",
+   "parcalar": [
+    "Ve Men Yettekıllâhe. Talâk suresinin iki ile üçüncü ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "İkinci ayet boşanmaya dair hükümle başlar, bilinen kısım ikinci ayetin ortasındadır.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    [
+     "Kadınların iddet süreleri biteceğinde, onları ya uygun bir şekilde alıkoyun, ya da onlardan ayrılın, içinizden de iki adil şahit getirin, şahidliği Allah için yapın, işte bu, Allah'a ve ahiret gününe inanan kimseye verilen öğüttür. Allah, kendisine karşı gelmekten sakınan kimseye kurtuluş yolu sağlar, ona beklemediği yerden rızık verir. Allah'a güvenen kimseye O yeter. Allah, buyruğunu yerine getirendir. Allah her şey için bir ölçü var etmiştir.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Boşanmayla ilgili hükümlerin ardından, Allah'a karşı gelmekten sakınana Allah'ın bir çıkış yolu açacağını ve onu beklemediği yerden rızıklandıracağını bildirir.",
+    [
+     "Allah'a güvenene O'nun yeteceğini, Allah'ın buyruğunu yerine getirdiğini ve her şey için bir ölçü koyduğunu haber verir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Allah’tan sakınana çıkış yolu açılır, O’na güvenene O yeter."
+   ]
+  },
+  {
+   "dosya": "taha-25-35",
+   "baslik": "Rabbişrah Lî Sadrî",
+   "tur": "ayet",
+   "parcalar": [
+    "Rabbişrah Lî Sadrî. Tâhâ suresinin yirmi beş ile otuz beşinci ayetleri arasıdır.",
+    "Namazda zamm-ı sure olarak okunur.",
+    "İlk dört ayeti ayrıca dua olarak da okunur.",
+    "Diyanet mealinde yirmi beşinci ayetten otuz beşinci ayete kadar olan kısım tek metin olduğundan aralık otuz beşinci ayete kadar uzar.",
+    [
+     "Anlamı şöyledir.",
+     0.6
+    ],
+    [
+     "Musa: Rabbim! Göğsümü genişlet, işimi kolaylaştır, dilimin düğümünü çöz ki sözümü iyi anlasınlar. Ailemden kardeşim Harun'u bana vezir yap, beni onunla destekle, onu görevimde ortak kıl ki Seni daha çok tesbih edelim ve çokça analım. Şüphesiz Sen bizi görmektesin dedi.",
+     0.8
+    ],
+    [
+     "Kısa açıklaması şöyledir.",
+     0.6
+    ],
+    "Hazreti Musa'nın, Firavun'a gönderilirken ettiği duadır: göğsünün genişletilmesini, işinin kolaylaştırılmasını ve sözünün anlaşılması için dilindeki düğümün çözülmesini ister.",
+    [
+     "Kardeşi Hârûn'un kendisine yardımcı kılınmasını ve birlikte Allah'ı çokça tesbih edip anmayı diler.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    "Rabbim, göğsümü genişlet, işimi kolaylaştır."
    ]
   },
   {

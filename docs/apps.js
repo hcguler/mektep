@@ -67,12 +67,12 @@ window.HCG_APPS = [
             en: 'Surahs, Prayer Duas and Dhikr'
         },
         description: {
-            tr: "Fâtiha ile Duhâ'dan Nâs'a kısa sureler, namaz duaları ve zikirler. Arapçası, okunuşu, anlamı ve akılda kalan kısa tefsiriyle; Suûd eş-Şüreym kıraatinden ayet ayet dinleyerek ezberleyin.",
-            en: "Short surahs from al-Fatiha and ad-Duha to an-Nas, prayer duas and dhikr. With Arabic text, transliteration, meaning and a short tafsir; memorise verse by verse with Saud ash-Shuraym's recitation."
+            tr: "Fâtiha ile Duhâ'dan Nâs'a kısa sureler, namazda okunan aşr-ı şerifler, namaz duaları ve zikirler. Arapçası, okunuşu, anlamı ve akılda kalan kısa tefsiriyle; Suûd eş-Şüreym kıraatinden ayet ayet dinleyerek ezberleyin.",
+            en: "Short surahs from al-Fatiha and ad-Duha to an-Nas, verse passages recited in prayer, prayer duas and dhikr. With Arabic text, transliteration, meaning and a short tafsir; memorise verse by verse with Saud ash-Shuraym's recitation."
         },
         features: {
-            tr: ['23 kısa sure', 'Namaz duaları ve zikirler', 'Şüreym kıraatiyle dinleme', 'Zikir sayacı', 'Sesli anlatım', 'Çocuk ve yetişkin teması'],
-            en: ['23 short surahs', 'Prayer duas and dhikr', 'Recitation by ash-Shuraym', 'Dhikr counter', 'Audio narration', 'Kids and adult themes']
+            tr: ['23 kısa sure', '45 aşr-ı şerif', 'Namaz duaları ve zikirler', 'Şüreym kıraatiyle dinleme', 'Zikir sayacı', 'Sesli anlatım', 'Çocuk ve yetişkin teması'],
+            en: ['23 short surahs', '45 verse passages', 'Prayer duas and dhikr', 'Recitation by ash-Shuraym', 'Dhikr counter', 'Audio narration', 'Kids and adult themes']
         }
     },
     {
