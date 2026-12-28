@@ -67,6 +67,7 @@ Tasarım ilkeleri:
 | Kur'an Duaları | `docs/dualar/` | "Rabbenâ" ile başlayan 43 dua |
 | Giyim ve Görünüş | `docs/giyim/` | Kur'an ve sahih sünnetle |
 | Kur'an'da Hayvanlar | `docs/hayvanlar/` | Çocuklar için keşif |
+| Kur'an'da Yiyecekler | `docs/yiyecekler/` | Ayetlerde geçen nimetler |
 | Sureler Atlası | `docs/sureler/` | 114 sure, bir bakışta |
 | Sahabe Hayatları | `docs/sahabe/` | Peygamberimizin arkadaşları |
 | Kur'an'dan Mucizeler | `docs/mucizeler/` | Gelecekten haberler, o gün bilinmeyenler |

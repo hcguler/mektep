@@ -11,6 +11,7 @@ veri modeli, ekranlar, anlatım, doğrulama ve yayın adımları.
 | Sahabe Hayatları | `sahabe` | [sahabe-hayatlari.md](sahabe-hayatlari.md) | 1. sürüm yayında (16.11.2026) |
 | Zekât ve Sadaka Rehberi | `zekat` | [zekat-sadaka-rehberi.md](zekat-sadaka-rehberi.md) | 1. sürüm yayında (16.11.2026) |
 | Kur'an'da Hayvanlar | `hayvanlar` | [kuran-hayvanlar.md](kuran-hayvanlar.md) | 1. sürüm yayında (16.11.2026) |
+| Kur'an'da Yiyecekler | `yiyecekler` | [kuran-yiyecekler.md](kuran-yiyecekler.md) | 1. sürüm hazır (28.12.2026) |
 | Ayet Ayet Arapça | `arapca` | [ayet-ayet-arapca.md](ayet-ayet-arapca.md) | Cüz cüz yayında |
 | Kur'an'dan Mucizeler | `mucizeler` | [kuran-mucizeler.md](kuran-mucizeler.md) | 1. sürüm yayında (20.11.2026) |
 

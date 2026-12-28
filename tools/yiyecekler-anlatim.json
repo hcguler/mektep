@@ -1,0 +1,2076 @@
+{
+ "_aciklama": "Kur’an’da Yiyecekler sesli anlatım metinleri. Yalnızca seslendirme için yazılmıştır; uygulamada gösterilmez. Ses yalnızca bu bilgisayarda, yerel modellerle tools/tts/seslendir.py ile üretilir (yetişkin profili erkek sesi, çocuk profili kadın sesi); bulut TTS kullanılmaz. tam: bütün duraklar sırayla tek kayıtta; duraklar: her durak ayrı kayıt (giris, her yiyecek için <sıra>-<id>, adab). Her kayıt sırayla seslendirilen parçalardan oluşur; parça ya bir metindir ya da [metin, duraklama] çiftidir (saniye). Arapça ayet metni ve okunuş seslendirilmez, meali okunur. Bu dosya tools/yiyecekler-anlatim.mjs ile üretilir; elle düzenlemeyin.",
+ "tam": {
+  "dosya": "tam",
+  "baslik": "Kur’an’da Yiyecekler: tam anlatım",
+  "tur": "Tam anlatım",
+  "duraklar": [
+   "giris",
+   "01-hurma",
+   "02-uzum",
+   "03-zeytin",
+   "04-incir",
+   "05-nar",
+   "06-tahil",
+   "07-sut",
+   "08-bal",
+   "09-balik",
+   "10-kudret",
+   "11-sebze",
+   "12-sofra",
+   "13-hardal",
+   "14-muz",
+   "15-zencefil",
+   "adab"
+  ],
+  "parcalar": [
+   [
+    "Kur’an’da Yiyecekler.",
+    0.8
+   ],
+   "Kur’an’da adı geçen on beş yiyeceği tanıyacağız.",
+   [
+    "Onları dört bölümde dinleyeceğiz: topraktan ve ağaçtan gelenler, hayvanlardan ve denizden gelenler, peygamber kıssalarında geçenler, son olarak da örnek verilenler ve cennet nimetleri.",
+    0.6
+   ],
+   "Her yiyecek için bir ya da birkaç ayet okuyacak, ayetin ne anlattığını ve bize bıraktığı dersi öğreneceğiz.",
+   "Birçok yiyecek, Kur’an’ın başka surelerinde de geçer.",
+   "Ayetlerin anlamı, Diyanet İşleri Başkanlığı mealinden okunur.",
+   "Ayetin söylemediği ayrıntıları anlatmayacağız; müfessirlerin farklı görüşleri olan yerlerde bunu ayrıca belirteceğiz.",
+   [
+    "Sonunda, sofra adabı üzerine ayetleri ve Peygamberimizin hadislerini dinleyeceğiz.",
+    1.6
+   ],
+   [
+    "Topraktan ve ağaçtan.",
+    0.8
+   ],
+   [
+    "Hurma.",
+    0.7
+   ],
+   "Hazreti Meryem’e en zor anında ikram edilen taze meyve.",
+   "Meryem suresinden okuyacağız.",
+   [
+    "Bu, Hazreti Meryem kıssasıdır.",
+    0.7
+   ],
+   "Meryem Suresi, yirmi üçüncü ile yirmi altıncı ayetler arasının anlamı şöyledir.",
+   "Doğum sancısı onu bir hurma ağacının dibine gitmeğe mecbur etti.",
+   "Keşke ben bundan önce ölmüş olsaydım da unutulup gitseydim dedi.",
+   "Onun altından bir ses kendisine şöyle seslendi: Sakın üzülme, Rabbin içinde bulunanı şerefli kılmıştır.",
+   "Hurma ağacını kendine doğru silkele, üstüne taze hurma dökülsün.",
+   "Ye iç, gözün aydın olsun.",
+   [
+    "İnsanlardan birini görecek olursan 'Ben Rahman için oruç adadım, bugün hiçbir insanla konuşmayacağım' de.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Hazreti Meryem, doğum sancısı gelince bir hurma ağacının dibine gitti ve çok üzüldü.",
+   "Ona Sakın üzülme diye seslenildi; hurma ağacını kendine doğru silkelemesi ve dökülen taze hurmadan yemesi söylendi.",
+   "Ye iç, gözün aydın olsun sözünde hem bir ikram hem de bir teselli vardır.",
+   [
+    "Kur’an hurmayı başka surelerde de anar; onu üzüm, zeytin ve nar gibi ürünlerle birlikte Allah’ın nimetleri arasında sayar.",
+    0.7
+   ],
+   [
+    "Bir hadis.",
+    0.5
+   ],
+   "Peygamberimiz bir gün, Ağaçlar arasında yaprağı düşmeyen bir ağaç vardır; o, Müslümana benzer.",
+   "Bana onun hangi ağaç olduğunu söyleyin buyurdu.",
+   "Abdullah bin Ömer’in aklına hurma ağacı geldi, ama söylemeye utandı.",
+   "Sahabiler sorunca Peygamberimiz, O, hurma ağacıdır buyurdu.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Yaprağını dökmeyen hurma ağacı gibi, Müslüman da iyiliğini her zaman sürdürür.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Allah, Hazreti Meryem’e en zor anında hem teselli hem rızık verdi.",
+    1.6
+   ],
+   [
+    "Üzüm.",
+    0.7
+   ],
+   "Komşu topraklarda, aynı suyla yetişen ama tadı farklı ürünlerden biri.",
+   [
+    "Rad suresinden okuyacağız.",
+    0.7
+   ],
+   "Rad Suresi, dördüncü ayetin anlamı şöyledir.",
+   "Yeryüzünde, hepsi de aynı su ile sulanan, birbirine komşu toprak parçaları, tek ve çok köklü üzüm bağları, ekinler, hurma ağaçları vardır.",
+   "Fakat onları şekil ve lezzetçe birbirinden farklı kılmışızdır.",
+   [
+    "Düşünen kimseler için bunda ibretler vardır.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Rad suresi, birbirine komşu toprak parçalarını, üzüm bağlarını, ekinleri ve hurma ağaçlarını anlatır.",
+   "Hepsi aynı suyla sulanır; ama şekilleri ve lezzetleri birbirinden farklıdır.",
+   [
+    "Ayet, düşünen kimseler için bunda ibretler olduğunu söyler.",
+    0.7
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Su aynı, tatlar ayrı; düşünen bunda Allah’ın kudretini görür.",
+    1.6
+   ],
+   [
+    "Zeytin.",
+    0.7
+   ],
+   "Yağıyla hem sofraya katık hem kandile ışık olan ağaç.",
+   [
+    "Mü’minûn ve Nûr surelerinden okuyacağız.",
+    0.7
+   ],
+   "Mü’minûn Suresi, on dokuzuncu ve yirminci ayetlerin anlamı şöyledir.",
+   [
+    "Onunla, içinde, yediğiniz birçok meyvalar bulunan hurmalık ve üzüm bağları, Tur-i Sina'da yetişen, yiyenlere, yağ ve katık veren zeytin ağacını var ettik.",
+    0.7
+   ],
+   "Nûr Suresi, otuz beşinci ayetin anlamı şöyledir.",
+   "Allah göklerin ve yerin Nur'udur.",
+   "O'nun nuru, içinde ışık bulunan bir kandil yuvasına benzer.",
+   "O ışık bir cam içindedir, cam ise, sanki inci gibi parlayan bir yıldızdır; bu ne yalnız doğuda ve ne de yalnız batıda bulunan bereketli zeytin ağacından yakılır.",
+   "Ateş değmese bile, nerdeyse yağın kendisi aydınlatacak!",
+   "Nur üstüne nurdur.",
+   "Allah dilediğini nuruna kavuşturur.",
+   "Allah insanlara misaller verir.",
+   [
+    "O, herşeyi bilir.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Mü’minûn suresinde Allah, gökten indirdiği suyla bahçeleri ve Sînâ dağında yetişen, yiyenlere yağ ve katık veren zeytin ağacını var ettiğini bildirir.",
+   "Nûr suresinde ise zeytin bir örneğin içinde geçer: Cam içindeki kandil, bereketli bir zeytin ağacından yakılır.",
+   "Yağı öyle parlaktır ki, ateş değmese bile neredeyse aydınlatacaktır.",
+   [
+    "Müyesser Tefsiri bu örneği, müminin kalbinde parlayan hidayet diye açıklar.",
+    0.7
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Zeytin hem sofraya katık, hem kandile ışıktır.",
+    1.6
+   ],
+   [
+    "İncir.",
+    0.7
+   ],
+   "Bir sureye adını veren meyve.",
+   [
+    "Tîn suresinden okuyacağız.",
+    0.7
+   ],
+   "Tîn Suresi, birinci ile dördüncü ayetler arasının anlamı şöyledir.",
+   "İncir ve zeytine and olsun.",
+   "And olsun Sina dağına.",
+   "And olsun bu güvenli Mekke şehrine ki.",
+   [
+    "Biz insanı en güzel şekilde yarattık.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Tîn suresi İncir ve zeytine and olsun diye başlar.",
+   "Ardından Sînâ dağına ve güvenli Mekke şehrine de and edilir.",
+   "Bu yeminlerden sonra insanın en güzel şekilde yaratıldığı bildirilir.",
+   "Sure adını ilk ayetteki tîn, incir, kelimesinden alır.",
+   [
+    "İncir, Kur’an’da yalnızca bu ayette geçer.",
+    0.7
+   ],
+   [
+    "Görüş farkı.",
+    0.4
+   ],
+   "İbn Abbâs, Hasan-ı Basrî ve Mücâhid gibi müfessirler, burada bildiğimiz incirin ve yağı çıkarılan zeytinin kastedildiğini söyler; Taberî de bu görüşü doğru bulur.",
+   [
+    "Katâde’ye göre ise incir ile Şam’ın, zeytin ile Kudüs’ün bulunduğu dağ kastedilir.",
+    0.7
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "İncire and eden sure, insanın en güzel şekilde yaratıldığını hatırlatır.",
+    1.6
+   ],
+   [
+    "Nar.",
+    0.7
+   ],
+   "İsraf etmemeyi öğreten ayette geçen meyvelerden biri.",
+   [
+    "Enâm suresinden okuyacağız.",
+    0.7
+   ],
+   "Enâm Suresi, doksan dokuzuncu ayetin anlamı şöyledir.",
+   "O, gökten su indirendir.",
+   "Her bitkiyi onunla bitirdik, ondan bitirdiğimiz yeşilden, birbirine benzeyen ve benzemeyen yığın yığın taneler, hurmaların tomurcuklarından sarkan salkımlar, üzüm bağları, zeytin ve nar çıkardık.",
+   "Ürün verdiklerinde ürünlerine, olgunlaşmalarına bir bakın.",
+   [
+    "Bunlarda, inananlar için, şüphesiz, deliller vardır.",
+    0.7
+   ],
+   "Enâm Suresi, yüz kırk birinci ayetin anlamı şöyledir.",
+   "Çardaklı ve çardaksız bağları inşa eden Allah'tır.",
+   "Tadları çeşitli ekin ve hurmaları, zeytin ve narı birbirine benzer ve benzemez şekilde yaratan O'dur.",
+   [
+    "Ürün verdiği zaman ürününden yiyin, devşirildiği ve biçildiği gün hakkını verin; israf etmeyin, çünkü Allah müsrifleri sevmez.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Enâm suresinde Allah’ın gökten indirdiği suyla bitirdiği ürünler sayılır: taneler, hurma salkımları, üzüm bağları, zeytin ve nar.",
+   "Ayet, Ürün verdiklerinde ürünlerine, olgunlaşmalarına bir bakın der.",
+   "Aynı surenin yüz kırk birinci ayeti üç şey ister: Ürününden yemek, toplandığı gün hakkını vermek ve israf etmemek.",
+   "Müyesser Tefsiri bu hakkı zekât diye açıklar.",
+   [
+    "Rahmân suresinin altmış sekizinci ayetinde nar, cennet nimetleri arasında da geçer.",
+    0.7
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Nimetten ye, hakkını ver, israf etme.",
+    1.6
+   ],
+   [
+    "Tahıl.",
+    0.7
+   ],
+   "Bir taneden yedi başak, her başakta yüz tane.",
+   [
+    "Bakara ve Yâsîn surelerinden okuyacağız.",
+    0.7
+   ],
+   "Bakara Suresi, iki yüz altmış birinci ayetin anlamı şöyledir.",
+   "Mallarını Allah yolunda sarfedenlerin durumu, her başağında yüz tane olmak üzere yedi başak veren tanenin durumu gibidir.",
+   "Allah dilediğine kat kat verir.",
+   [
+    "Allah'ın lütfü geniştir, O her şeyi bilendir.",
+    0.7
+   ],
+   "Yâsîn Suresi, otuz üçüncü ile otuz beşinci ayetler arasının anlamı şöyledir.",
+   "İşte onlara bir delil: Ölü yeri diriltir ve oradan taneler çıkarırız da ondan yerler.",
+   "Orada hurmalıklar ve üzüm bağları var ederiz, aralarında pınarlar fışkırtırız.",
+   [
+    "Onun ve elleriyle yaptıklarının ürünlerini yesinler; şükretmezler mi?",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Bakara suresinde, malını Allah yolunda harcayanların durumu bir taneye benzetilir: O tane yedi başak verir, her başakta yüz tane vardır.",
+   "Allah dilediğine kat kat verir.",
+   "Yâsîn suresinde ise ölü toprağın diriltilmesi ve ondan insanların yediği tanelerin çıkarılması bir delil olarak gösterilir.",
+   [
+    "Müyesser Tefsiri’ne göre bu delil, toprağı dirilten Allah’ın ölüleri de dirilteceğini gösterir.",
+    0.7
+   ],
+   [
+    "Bir hadis.",
+    0.5
+   ],
+   "Peygamberimiz şöyle buyurdu: Bir Müslüman bir ağaç diker ya da ekin eker de ondan bir kuş, bir insan ya da bir hayvan yerse, bu onun için mutlaka bir sadaka olur.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Ekip dikmek, başkalarının rızkına vesile olduğu için sevaptır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Bir taneden yedi yüz tane çıkar; Allah yolunda verilen de böyle çoğalır.",
+    1.6
+   ],
+   [
+    "Hayvanlardan ve denizden.",
+    0.8
+   ],
+   [
+    "Süt.",
+    0.7
+   ],
+   "Hayvanlardan gelen, içimi kolay ve halis içecek.",
+   [
+    "Nahl suresinden okuyacağız.",
+    0.7
+   ],
+   "Nahl Suresi, altmış altıncı ayetin anlamı şöyledir.",
+   "Hayvanlarda da size ibretler vardır.",
+   [
+    "Bağırsaklarındakiler ile kan arasından, içenlere halis ve içimi kolay süt içiririz.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Nahl suresi hayvanlarda insanlar için ibretler olduğunu söyler: Allah, onların bağırsaklarındakiler ile kan arasından halis ve içimi kolay süt içirir.",
+   "Müyesser Tefsiri ayetteki hayvanları deve, sığır, koyun ve keçi diye açıklar.",
+   [
+    "Muhammed suresinin on beşinci ayeti, cennette tadı bozulmayan süt ırmakları olduğunu bildirir.",
+    0.7
+   ],
+   [
+    "Bir hadis.",
+    0.5
+   ],
+   "Peygamberimiz süt içti, sonra ağzını çalkaladı ve Onun yağı vardır buyurdu.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Yiyip içtikten sonra ağzı temizlemek güzel bir alışkanlıktır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Bir bardak süt bile, düşünen için bir ibrettir.",
+    1.6
+   ],
+   [
+    "Bal.",
+    0.7
+   ],
+   "Arıların, Rablerinin gösterdiği yolda yaptığı şifalı yiyecek.",
+   [
+    "Nahl ve Muhammed surelerinden okuyacağız.",
+    0.7
+   ],
+   "Nahl Suresi, altmış sekizinci ve altmış dokuzuncu ayetlerin anlamı şöyledir.",
+   "Rabbin bal arısına: Dağlarda, ağaçlarda ve hazırlanmış kovanlarda yuva edin; sonra her çeşit üründen ye; sonra da Rabbinin işlemen için gösterdiği yollardan yürü diye öğretti.",
+   "Karınlarından insanlara şifa olan çeşitli renklerde bal çıkar.",
+   [
+    "Düşünen bir millet için bunda ibret vardır.",
+    0.7
+   ],
+   "Muhammed Suresi, on beşinci ayetin anlamı şöyledir.",
+   "Allah'a karşı gelmekten sakınanlara söz verilen cennet şöyledir: Orada temiz su ırmakları, tadı bozulmayan süt ırmakları, içenlere zevk veren şarap ırmakları, süzme bal ırmakları vardır.",
+   "Onlara orada her türlü ürün ve Rablerinden mağfiret vardır.",
+   [
+    "Bunların durumu, ateşte temelli kalan ve bağırsaklarını parça parça edecek kaynar su içirilen kimselerin durumu gibi olur mu?",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Nahl suresinde Allah’ın bal arısına dağlarda, ağaçlarda ve kovanlarda yuva edinmesini, sonra her çeşit üründen yemesini öğrettiği bildirilir.",
+   "Arıların karınlarından, insanlara şifa olan çeşitli renklerde bal çıkar.",
+   "Ayet, Düşünen bir millet için bunda ibret vardır diye biter.",
+   [
+    "Muhammed suresinde cennet anlatılırken süzme bal ırmakları da sayılır.",
+    0.7
+   ],
+   [
+    "Bir not.",
+    0.4
+   ],
+   "Bal bir besindir; hastalıkta tedavi için doktora danışılır.",
+   [
+    "Muhammed suresinde sayılan cennet içeceği dünyadaki içki gibi değildir: Sâffât suresinin kırk beşinci, kırk altıncı ve kırk yedinci ayetleri cennetteki içeceğin baş ağrısı vermediğini ve sarhoş etmediğini bildirir.",
+    0.7
+   ],
+   [
+    "Bir hadis.",
+    0.5
+   ],
+   "Hazreti Âişe, Peygamberimizin tatlıyı ve balı sevdiğini anlatmıştır.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Helal ve güzel yiyecekleri sevmekte bir sakınca yoktur.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Bal, Allah’ın arı eliyle verdiği bir nimettir; düşünen bunda ibret bulur.",
+    1.6
+   ],
+   [
+    "Balık.",
+    0.7
+   ],
+   "Denizden çıkan taze et.",
+   [
+    "Nahl ve Fâtır surelerinden okuyacağız.",
+    0.7
+   ],
+   "Nahl Suresi, on dördüncü ayetin anlamı şöyledir.",
+   "Taze et yemeniz, takındığınız süsleri edinmeniz ve Allah'ın bol nimetinden faydalanmanız için denize, ki gemilerin onu yara yara gittiğini görürsün, boyun eğdiren de O'dur.",
+   [
+    "Artık belki şükredersiniz.",
+    0.7
+   ],
+   "Fâtır Suresi, on ikinci ayetin anlamı şöyledir.",
+   "İki deniz bir değildir.",
+   "Birinin suyu tatlı ve kolay içimlidir; diğeri tuzlu ve acıdır.",
+   "Her birinden taze balık eti yersiniz; takındığınız süsler çıkarırsınız; Allah'ın lütfuyla rızık aramanız için gemilerin onu yararak gittiğini görürsün.",
+   [
+    "Belki artık şükredersiniz.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Nahl suresinde, taze et yemeleri için denizi insanların hizmetine verenin Allah olduğu bildirilir.",
+   "Müyesser Tefsiri bu taze eti balık diye açıklar.",
+   "Fâtır suresinde iki denizin bir olmadığı söylenir: Birinin suyu tatlı ve kolay içimlidir, diğeri tuzlu ve acıdır.",
+   "İkisinden de taze balık eti yenir.",
+   [
+    "Her iki ayet de insanları şükretmeye çağırarak biter.",
+    0.7
+   ],
+   [
+    "Bir hadis.",
+    0.5
+   ],
+   "Câbir bin Abdullah anlattı: Ebû Ubeyde’nin komutasında sefere çıkmıştık, çok acıktık.",
+   "Deniz kıyıya, benzerini görmediğimiz, anber denen bir balık attı.",
+   "On beş gün ondan yedik.",
+   "Medine’ye dönünce bunu Peygamberimize anlattık.",
+   "O da, Yiyin; o, Allah’ın sizin için çıkardığı bir rızıktır.",
+   "Yanınızda varsa bize de verin buyurdu.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Denizden çıkan yiyecek de Allah’ın verdiği bir rızıktır.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Tatlı sudan da tuzlu sudan da taze rızık çıkar; ikisi de şükür ister.",
+    1.6
+   ],
+   [
+    "Peygamber kıssalarında.",
+    0.8
+   ],
+   [
+    "Kudret helvası ve bıldırcın.",
+    0.7
+   ],
+   "Hazreti Mûsâ’nın kavmine indirilen yiyecekler.",
+   "Bakara ve Tâhâ surelerinden okuyacağız.",
+   [
+    "Bu, Hazreti Mûsâ kıssasıdır.",
+    0.7
+   ],
+   "Bakara Suresi, elli yedinci ayetin anlamı şöyledir.",
+   "Bulutla sizi gölgelendirdik, kudret helvası ve bıldırcın indirdik, Verdiğimiz rızıkların iyi ve güzel olanlarından yiyin dedik.",
+   [
+    "Onlar Bize değil, fakat kendilerine yazık ediyorlardı.",
+    0.7
+   ],
+   "Tâhâ Suresi, sekseninci ve seksen birinci ayetlerin anlamı şöyledir.",
+   "Ey İsrailoğulları!",
+   "Sizleri düşmanınızdan kurtardık, Tur'un sağ yanını size vadettik ve üzerinize kudret helvasıyla bıldırcın indirdik.",
+   "Size verdiğimiz rızıkların temizlerinden yiyin, bunda aşırı gitmeyin ki gazabımı haketmeyesiniz.",
+   [
+    "Gazabımı hakeden kimse muhakkak mahvolur.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Allah, Hazreti Mûsâ’nın kavmini bulutla gölgelendirdi, onlara kudret helvası ve bıldırcın indirdi.",
+   "Onlara, Verdiğimiz rızıkların iyi ve güzel olanlarından yiyin denildi.",
+   "Fakat onlar bu nimetin değerini bilmedi.",
+   "Ayet, onların Allah’a değil, kendilerine yazık ettiklerini bildirir.",
+   [
+    "Tâhâ suresi aynı nimeti hatırlatır; rızıkların temizinden yemeyi ve aşırı gitmemeyi emreder.",
+    0.7
+   ],
+   [
+    "Görüş farkı.",
+    0.4
+   ],
+   "Meal, ayetteki men kelimesini kudret helvası, selvâ kelimesini bıldırcın diye çevirir.",
+   "Kurtubî, menin ne olduğu konusunda farklı görüşler aktarır: bitkiden toplanan tatlı bir madde, tatlı bir zamk, bal ya da tatlı bir içecek.",
+   [
+    "İbn Kesîr’e göre ise men, Allah’ın onlara emek harcatmadan verdiği yiyecek ve içeceklerin hepsidir.",
+    0.7
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Nimetin değerini bilmeyen, en çok kendine yazık eder.",
+    1.6
+   ],
+   [
+    "Soğan, sarımsak, mercimek ve hıyar.",
+    0.7
+   ],
+   "Hazreti Mûsâ’nın kavminin, tek çeşit yemekten bıkıp istediği ürünler.",
+   "Bakara suresinden okuyacağız.",
+   [
+    "Bu, Hazreti Mûsâ kıssasıdır.",
+    0.7
+   ],
+   "Bakara Suresi, altmış birinci ayetin anlamı şöyledir.",
+   "Ey Musa!",
+   "Bir çeşit yemeğe dayanamayacağız, bizim için Rabbine yalvar, bize, yerin bitirdiği sebze, hıyar, sarımsak, mercimek ve soğan yetiştirsin demiştiniz de, Hayırlı olanı daha düşük şeyle mi değiştirmek istiyorsunuz?",
+   "Bir şehre inin, şüphesiz orada istediğiniz vardır demişti.",
+   "Onlara yoksulluk ve düşkünlük damgası vuruldu, Allah'ın gazabına uğradılar.",
+   [
+    "Bu, Allah'ın ayetlerini inkar etmeleri ve haksız yere peygamberleri öldürmelerindendi; bu, karşı gelmeleri ve taşkınlık yapmalarındandı.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Hazreti Mûsâ’nın kavmi, Bir çeşit yemeğe dayanamayacağız dedi ve yerin bitirdiği sebze, hıyar, sarımsak, mercimek ve soğan istedi.",
+   "Hazreti Mûsâ onlara, Hayırlı olanı daha düşük şeyle mi değiştirmek istiyorsunuz? diye sordu ve istediklerini bir şehirde bulacaklarını söyledi.",
+   "Ayetin sonunda anılan cezanın sebebi bu yiyecekler değildir.",
+   [
+    "Ayet bunu Allah’ın ayetlerini inkâr etmelerine, haksız yere peygamberleri öldürmelerine ve taşkınlıklarına bağlar.",
+    0.7
+   ],
+   [
+    "Görüş farkı.",
+    0.4
+   ],
+   "Meal, ayetteki fûm kelimesini sarımsak diye çevirir.",
+   "İbn Abbâs’tan hem sarımsak hem buğday açıklaması aktarılmıştır.",
+   [
+    "Kurtubî, müfessirlerin çoğunun buğday dediğini yazar.",
+    0.7
+   ],
+   [
+    "Bir hadis.",
+    0.5
+   ],
+   "Peygamberimiz, Sarımsak ya da soğan yiyen, mescidimizden uzak dursun, evinde otursun buyurdu.",
+   "Bir gün kendisine, içinde kokulu sebzeler olan bir kap getirildi.",
+   "Onu yanındaki bir sahabiye verdirdi ve Sen ye; ben, senin konuşmadığın biriyle konuşuyorum buyurdu.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Bu yiyecekleri yemek yasak değildir; ama kokusuyla camide ve toplulukta kimseyi rahatsız etmemek gerekir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Hayırlı olanı daha düşük şeyle değiştirmemek gerekir.",
+    1.6
+   ],
+   [
+    "Gökten inen sofra.",
+    0.7
+   ],
+   "Havarilerin Hazreti Îsâ’dan istediği sofra.",
+   "Mâide suresinden okuyacağız.",
+   [
+    "Bu, Hazreti Îsâ kıssasıdır.",
+    0.7
+   ],
+   "Mâide Suresi, yüz on ikinci ile yüz on beşinci ayetler arasının anlamı şöyledir.",
+   "Havariler, Ey Meryem oğlu İsa!",
+   "Rabbin bize gökten bir sofra indirebilir mi? demişlerdi de, İnanıyorsanız Allah'tan sakının demişti.",
+   "Ondan yemeyi, kalblerimizin kanmasını ve senin bize doğru söylediğini bilmeyi, ona şahid olmayı istiyoruz dediler.",
+   "Meryem oğlu İsa, Allahım!",
+   "Rabbimiz!",
+   "Bize ve bizden sonra geleceklere bayram ve Sen'den bir delil olarak gökten bir sofra indir, bizi rızıklandır, Sen rızık verenlerin en hayırlısısın dedi.",
+   [
+    "Allah, Ben onu size indireceğim; bundan sonra içinizden kim inkar ederse, dünyalarda kimseye azabetmiyeceğim şekilde ona azabedeceğim dedi.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Havariler Hazreti Îsâ’ya, Rabbin bize gökten bir sofra indirebilir mi? dediler.",
+   "O da, İnanıyorsanız Allah’tan sakının dedi.",
+   "Havariler o sofradan yemek, kalplerinin kanmasını ve Hazreti Îsâ’nın doğru söylediğini bilmek istediklerini anlattılar.",
+   "Hazreti Îsâ, kendilerine ve sonra geleceklere bir bayram ve bir delil olsun diye Allah’tan bir sofra istedi.",
+   "Allah sofrayı indireceğini, bundan sonra inkâr edenin ise ağır bir azap göreceğini bildirdi.",
+   "Mâide suresi adını bu ayetlerde geçen mâide, sofra, kelimesinden alır.",
+   [
+    "Sofrada hangi yiyeceklerin olduğunu ayet bildirmez.",
+    0.7
+   ],
+   [
+    "Görüş farkı.",
+    0.4
+   ],
+   "Müfessirlerin çoğuna göre sofra indirilmiştir; Taberî, Kurtubî ve İbn Kesîr de bu görüştedir.",
+   [
+    "Mücâhid ve Hasan-ı Basrî’den ise sofranın indirilmediği görüşü aktarılır.",
+    0.7
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Rızkı veren Allah’tır; Hazreti Îsâ da sofrayı O’ndan istedi.",
+    1.6
+   ],
+   [
+    "Örnek ve cennet nimetleri.",
+    0.8
+   ],
+   [
+    "Hardal tanesi.",
+    0.7
+   ],
+   "Küçücük bir iş bile kaybolmaz diye örnek verilen tohum.",
+   [
+    "Lokmân ve Enbiyâ surelerinden okuyacağız.",
+    0.7
+   ],
+   "Lokmân Suresi, on altıncı ayetin anlamı şöyledir.",
+   "Lokman: Ey oğulcuğum!",
+   "İşlediğin şey, bir hardal tanesi ağırlığınca olsa da, bir kayanın içinde veya göklerde yahut yerin derinliklerinde bulunsa, Allah onu getirip meydana kor.",
+   [
+    "Doğrusu Allah Latif'tir, haberdardır.",
+    0.7
+   ],
+   "Enbiyâ Suresi, kırk yedinci ayetin anlamı şöyledir.",
+   "Kıyamet günü doğru teraziler kurarız; hiçbir kimse hiçbir haksızlığa uğratılmaz.",
+   "Hardal tanesi kadar olsa bile yapılanı ortaya koyarız.",
+   [
+    "Hesap gören olarak Biz yeteriz.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Lokmân suresinde Lokman oğluna öğüt verir: İşlediği şey bir hardal tanesi ağırlığınca olsa, bir kayanın içinde, göklerde ya da yerin derinliklerinde bulunsa bile Allah onu ortaya koyar.",
+   "Enbiyâ suresinde kıyamet günü doğru terazilerin kurulacağı ve hiç kimseye haksızlık edilmeyeceği bildirilir.",
+   [
+    "Yapılan iş hardal tanesi kadar olsa bile ortaya konur.",
+    0.7
+   ],
+   [
+    "Bir hadis.",
+    0.5
+   ],
+   "Peygamberimiz, cennetlikler cennete, cehennemlikler cehenneme girdikten sonra Allah’ın, Kalbinde hardal tanesi ağırlığınca iman olanı çıkarın buyuracağını haber verdi.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Kalpteki iman küçücük de olsa Allah katında değerlidir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Hardal tanesi kadar küçük bir iş bile Allah katında kaybolmaz.",
+    1.6
+   ],
+   [
+    "Muz.",
+    0.7
+   ],
+   "Cennette salkımları sarkmış ağaçların meyvesi.",
+   [
+    "Vâkıa suresinden okuyacağız.",
+    0.7
+   ],
+   "Vâkıa Suresi, yirmi yedinci ile otuz dördüncü ayetler arasının anlamı şöyledir.",
+   [
+    "Onlar dikensiz sedir ağaçları, salkımları sarkmış muz ağaçları, uzamış gölge altında, çağlayarak akan sular kenarlarında; bitip tükenmeyen ve yasak da edilmeyen bol meyveler arasında; yüksek döşekler üzerindedirler.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "Vâkıa suresi, cennetteki bir topluluğun nimetlerini anlatır: dikensiz sedir ağaçları, salkımları sarkmış muz ağaçları, uzamış gölgeler ve akan sular.",
+   [
+    "Oradaki bol meyveler bitip tükenmez, kimseye yasak da edilmez.",
+    0.7
+   ],
+   [
+    "Görüş farkı.",
+    0.4
+   ],
+   "Ayetteki talh kelimesini İbn Abbâs ve müfessirlerin çoğu muz diye açıklar; meal de böyledir.",
+   [
+    "Hasan-ı Basrî bunun muz değil, serin gölgeli bir ağaç olduğunu; Ferrâ ve Ebû Ubeyde ise büyük, dikenli bir ağaç olduğunu söyler.",
+    0.7
+   ],
+   [
+    "Bir hadis.",
+    0.5
+   ],
+   "Peygamberimiz, Allah’ın şöyle buyurduğunu bildirdi: İyi kullarım için hiçbir gözün görmediği, hiçbir kulağın işitmediği ve hiçbir insanın aklına gelmeyen nimetler hazırladım.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Cennetin nimetleri, dünyada bildiklerimizle ölçülemeyecek kadar güzeldir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Dünyadaki meyve biter; cennetin meyvesi bitip tükenmez.",
+    1.6
+   ],
+   [
+    "Zencefil.",
+    0.7
+   ],
+   "Cennette iyilere sunulan içeceğe katılan tat.",
+   [
+    "İnsân suresinden okuyacağız.",
+    0.7
+   ],
+   "İnsân Suresi, sekizinci ile onuncu ayetler arasının anlamı şöyledir.",
+   "Onlar içleri çektiği halde, yiyeceği yoksula, öksüze ve esire yedirirler.",
+   "Biz sizi ancak Allah rızası için doyuruyoruz, bir karşılık ve teşekkür beklemiyoruz.",
+   [
+    "Doğrusu biz çok asık suratların bulunacağı bir günde Rabbimizden korkarız derler.",
+    0.7
+   ],
+   "İnsân Suresi, on yedinci ve on sekizinci ayetlerin anlamı şöyledir.",
+   "Orada, zencefil karışık bir tasla içirilirler.",
+   [
+    "O pınara Selsebil denir.",
+    0.7
+   ],
+   [
+    "Ayet ne anlatıyor?",
+    0.5
+   ],
+   "İnsân suresi, yiyeceği kendi canları çektiği hâlde yoksula, öksüze ve esire yediren iyileri anlatır.",
+   "Onlar bunu yalnızca Allah rızası için yapar, karşılık ve teşekkür beklemezler.",
+   "Aynı surede onlara cennette zencefil karışık bir tasla içirileceği ve oradaki pınarın adının Selsebil olduğu bildirilir.",
+   "Kurtubî’ye göre Araplar, içine zencefil katılan içeceği güzel kokusu için severdi.",
+   [
+    "Zencefil, Kur’an’da yalnızca bu surede geçer.",
+    0.7
+   ],
+   [
+    "Görüş farkı.",
+    0.4
+   ],
+   [
+    "Mücâhid ve Katâde’ye göre buradaki zencebîl, cennetteki bir pınarın adıdır.",
+    0.7
+   ],
+   [
+    "Bir hadis.",
+    0.5
+   ],
+   "Peygamberimiz şöyle buyurdu: Aç olana yemek yedirin, hastayı ziyaret edin, esiri kurtarın.",
+   [
+    "Bu hadisi Buhârî rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Yemek yedirmek, Müslümanın en güzel işlerinden biridir.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Karşılık beklemeden yemek yedirmek, cennetle müjdelenen iyilerin bir özelliğidir.",
+    1.6
+   ],
+   [
+    "Sofra adabı.",
+    0.8
+   ],
+   "Kur’an, helal ve temiz olandan yemeyi, israf etmemeyi ve şükretmeyi öğretir.",
+   [
+    "Peygamberimiz de sofrada nasıl davranacağımızı göstermiştir.",
+    0.8
+   ],
+   "Bakara Suresi, yüz altmış sekizinci ayetin anlamı şöyledir.",
+   "Ey İnsanlar!",
+   [
+    "Yeryüzündeki temiz ve helal şeylerden yiyin, şeytana ayak uydurmayın, zira o sizin için apaçık bir düşmandır.",
+    0.7
+   ],
+   "Arâf Suresi, otuz birinci ayetin anlamı şöyledir.",
+   "Ey Ademoğulları!",
+   [
+    "Her mescide güzel elbiselerinizi giyinerek gidin; yiyin için fakat israf etmeyin, çünkü Allah müsrifleri sevmez.",
+    0.7
+   ],
+   "Nahl Suresi, yüz on dördüncü ayetin anlamı şöyledir.",
+   [
+    "Yalnız Allah'a kulluk ediyorsanız, Allah'ın size helal ve temiz olarak verdiği rızıklardan yiyin, O'nun nimetine şükredin.",
+    0.7
+   ],
+   [
+    "Ayetler ne anlatıyor?",
+    0.5
+   ],
+   "Bakara suresi bütün insanlara seslenir ve yeryüzündeki temiz ve helal şeylerden yemelerini ister.",
+   "Arâf suresi Yiyin için fakat israf etmeyin der; Allah israf edenleri sevmez.",
+   [
+    "Nahl suresi, helal ve temiz rızıktan yiyip Allah’ın nimetine şükretmeyi emreder.",
+    0.8
+   ],
+   [
+    "Besmele, sağ el, önünden yemek.",
+    0.5
+   ],
+   "Ömer bin Ebû Seleme anlattı: Çocukken Peygamberimizin himayesindeydim.",
+   "Yemekte elim kabın her yanında dolaşırdı.",
+   "Peygamberimiz bana, Ey çocuk!",
+   "Allah’ın adını an, sağ elinle ye ve önünden ye buyurdu.",
+   "Ondan sonra hep böyle yedim.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Yemeğe besmeleyle başlanır, sağ elle ve önünden yenir.",
+    0.8
+   ],
+   [
+    "Yemeği kötülememek.",
+    0.5
+   ],
+   "Ebû Hüreyre şöyle dedi: Peygamberimiz hiçbir yemeği kötülemedi.",
+   "Canı isterse yer, istemezse bırakırdı.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Sevmediğimiz bir yemeği kötülemeyiz; yemesek de nimete saygı gösteririz.",
+    0.8
+   ],
+   [
+    "İki kişinin yemeği üç kişiye yeter.",
+    0.5
+   ],
+   "Peygamberimiz şöyle buyurdu: İki kişinin yemeği üç kişiye, üç kişinin yemeği dört kişiye yeter.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Paylaşılan yemek bereketlenir; sofrada bir kişiye daha yer vardır.",
+    0.8
+   ],
+   [
+    "Düşen lokma.",
+    0.5
+   ],
+   "Peygamberimiz şöyle buyurdu: Birinizin lokması düşerse onu alsın, üzerindekini temizleyip yesin, şeytana bırakmasın.",
+   "Çünkü bereketin, yemeğin neresinde olduğunu bilmez.",
+   [
+    "Bu hadisi Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Bir lokma bile değerlidir; yiyecek ziyan edilmez.",
+    0.8
+   ],
+   [
+    "Aç olanı doyurmak.",
+    0.5
+   ],
+   "Peygamberimiz şöyle buyurdu: Aç olana yemek yedirin, hastayı ziyaret edin, esiri kurtarın.",
+   [
+    "Bu hadisi Buhârî rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Yemek yedirmek, Müslümanın en güzel işlerinden biridir.",
+    0.8
+   ],
+   [
+    "Yarım hurma da olsa.",
+    0.5
+   ],
+   "Peygamberimiz şöyle buyurdu: Yarım hurma vererek de olsa kendinizi ateşten koruyun.",
+   [
+    "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Paylaşılan şey az da olsa Allah katında değerlidir.",
+    0.8
+   ],
+   [
+    "Yiyince ve içince hamd etmek.",
+    0.5
+   ],
+   "Peygamberimiz şöyle buyurdu: Allah, bir şey yiyince ondan dolayı kendisine hamd eden, bir şey içince ondan dolayı kendisine hamd eden kulundan razı olur.",
+   [
+    "Bu hadisi Müslim rivayet etmiştir.",
+    0.5
+   ],
+   [
+    "Yemekten sonra Elhamdülillah demek, Allah’ın hoşnut olduğu bir şükürdür.",
+    0.8
+   ],
+   [
+    "Akılda kalsın.",
+    0.5
+   ],
+   [
+    "Helal ve temiz olandan ye, israf etme, paylaş ve şükret.",
+    1
+   ]
+  ]
+ },
+ "duraklar": [
+  {
+   "dosya": "giris",
+   "baslik": "Kur’an’da Yiyecekler",
+   "tur": "Giriş",
+   "parcalar": [
+    [
+     "Kur’an’da Yiyecekler.",
+     0.8
+    ],
+    "Kur’an’da adı geçen on beş yiyeceği tanıyacağız.",
+    [
+     "Onları dört bölümde dinleyeceğiz: topraktan ve ağaçtan gelenler, hayvanlardan ve denizden gelenler, peygamber kıssalarında geçenler, son olarak da örnek verilenler ve cennet nimetleri.",
+     0.6
+    ],
+    "Her yiyecek için bir ya da birkaç ayet okuyacak, ayetin ne anlattığını ve bize bıraktığı dersi öğreneceğiz.",
+    "Birçok yiyecek, Kur’an’ın başka surelerinde de geçer.",
+    "Ayetlerin anlamı, Diyanet İşleri Başkanlığı mealinden okunur.",
+    "Ayetin söylemediği ayrıntıları anlatmayacağız; müfessirlerin farklı görüşleri olan yerlerde bunu ayrıca belirteceğiz.",
+    [
+     "Sonunda, sofra adabı üzerine ayetleri ve Peygamberimizin hadislerini dinleyeceğiz.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "01-hurma",
+   "baslik": "Hurma",
+   "tur": "Topraktan ve ağaçtan",
+   "parcalar": [
+    [
+     "Topraktan ve ağaçtan.",
+     0.8
+    ],
+    [
+     "Hurma.",
+     0.7
+    ],
+    "Hazreti Meryem’e en zor anında ikram edilen taze meyve.",
+    "Meryem suresinden okuyacağız.",
+    [
+     "Bu, Hazreti Meryem kıssasıdır.",
+     0.7
+    ],
+    "Meryem Suresi, yirmi üçüncü ile yirmi altıncı ayetler arasının anlamı şöyledir.",
+    "Doğum sancısı onu bir hurma ağacının dibine gitmeğe mecbur etti.",
+    "Keşke ben bundan önce ölmüş olsaydım da unutulup gitseydim dedi.",
+    "Onun altından bir ses kendisine şöyle seslendi: Sakın üzülme, Rabbin içinde bulunanı şerefli kılmıştır.",
+    "Hurma ağacını kendine doğru silkele, üstüne taze hurma dökülsün.",
+    "Ye iç, gözün aydın olsun.",
+    [
+     "İnsanlardan birini görecek olursan 'Ben Rahman için oruç adadım, bugün hiçbir insanla konuşmayacağım' de.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Hazreti Meryem, doğum sancısı gelince bir hurma ağacının dibine gitti ve çok üzüldü.",
+    "Ona Sakın üzülme diye seslenildi; hurma ağacını kendine doğru silkelemesi ve dökülen taze hurmadan yemesi söylendi.",
+    "Ye iç, gözün aydın olsun sözünde hem bir ikram hem de bir teselli vardır.",
+    [
+     "Kur’an hurmayı başka surelerde de anar; onu üzüm, zeytin ve nar gibi ürünlerle birlikte Allah’ın nimetleri arasında sayar.",
+     0.7
+    ],
+    [
+     "Bir hadis.",
+     0.5
+    ],
+    "Peygamberimiz bir gün, Ağaçlar arasında yaprağı düşmeyen bir ağaç vardır; o, Müslümana benzer.",
+    "Bana onun hangi ağaç olduğunu söyleyin buyurdu.",
+    "Abdullah bin Ömer’in aklına hurma ağacı geldi, ama söylemeye utandı.",
+    "Sahabiler sorunca Peygamberimiz, O, hurma ağacıdır buyurdu.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Yaprağını dökmeyen hurma ağacı gibi, Müslüman da iyiliğini her zaman sürdürür.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Allah, Hazreti Meryem’e en zor anında hem teselli hem rızık verdi.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "02-uzum",
+   "baslik": "Üzüm",
+   "tur": "Topraktan ve ağaçtan",
+   "parcalar": [
+    [
+     "Üzüm.",
+     0.7
+    ],
+    "Komşu topraklarda, aynı suyla yetişen ama tadı farklı ürünlerden biri.",
+    [
+     "Rad suresinden okuyacağız.",
+     0.7
+    ],
+    "Rad Suresi, dördüncü ayetin anlamı şöyledir.",
+    "Yeryüzünde, hepsi de aynı su ile sulanan, birbirine komşu toprak parçaları, tek ve çok köklü üzüm bağları, ekinler, hurma ağaçları vardır.",
+    "Fakat onları şekil ve lezzetçe birbirinden farklı kılmışızdır.",
+    [
+     "Düşünen kimseler için bunda ibretler vardır.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Rad suresi, birbirine komşu toprak parçalarını, üzüm bağlarını, ekinleri ve hurma ağaçlarını anlatır.",
+    "Hepsi aynı suyla sulanır; ama şekilleri ve lezzetleri birbirinden farklıdır.",
+    [
+     "Ayet, düşünen kimseler için bunda ibretler olduğunu söyler.",
+     0.7
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Su aynı, tatlar ayrı; düşünen bunda Allah’ın kudretini görür.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "03-zeytin",
+   "baslik": "Zeytin",
+   "tur": "Topraktan ve ağaçtan",
+   "parcalar": [
+    [
+     "Zeytin.",
+     0.7
+    ],
+    "Yağıyla hem sofraya katık hem kandile ışık olan ağaç.",
+    [
+     "Mü’minûn ve Nûr surelerinden okuyacağız.",
+     0.7
+    ],
+    "Mü’minûn Suresi, on dokuzuncu ve yirminci ayetlerin anlamı şöyledir.",
+    [
+     "Onunla, içinde, yediğiniz birçok meyvalar bulunan hurmalık ve üzüm bağları, Tur-i Sina'da yetişen, yiyenlere, yağ ve katık veren zeytin ağacını var ettik.",
+     0.7
+    ],
+    "Nûr Suresi, otuz beşinci ayetin anlamı şöyledir.",
+    "Allah göklerin ve yerin Nur'udur.",
+    "O'nun nuru, içinde ışık bulunan bir kandil yuvasına benzer.",
+    "O ışık bir cam içindedir, cam ise, sanki inci gibi parlayan bir yıldızdır; bu ne yalnız doğuda ve ne de yalnız batıda bulunan bereketli zeytin ağacından yakılır.",
+    "Ateş değmese bile, nerdeyse yağın kendisi aydınlatacak!",
+    "Nur üstüne nurdur.",
+    "Allah dilediğini nuruna kavuşturur.",
+    "Allah insanlara misaller verir.",
+    [
+     "O, herşeyi bilir.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Mü’minûn suresinde Allah, gökten indirdiği suyla bahçeleri ve Sînâ dağında yetişen, yiyenlere yağ ve katık veren zeytin ağacını var ettiğini bildirir.",
+    "Nûr suresinde ise zeytin bir örneğin içinde geçer: Cam içindeki kandil, bereketli bir zeytin ağacından yakılır.",
+    "Yağı öyle parlaktır ki, ateş değmese bile neredeyse aydınlatacaktır.",
+    [
+     "Müyesser Tefsiri bu örneği, müminin kalbinde parlayan hidayet diye açıklar.",
+     0.7
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Zeytin hem sofraya katık, hem kandile ışıktır.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "04-incir",
+   "baslik": "İncir",
+   "tur": "Topraktan ve ağaçtan",
+   "parcalar": [
+    [
+     "İncir.",
+     0.7
+    ],
+    "Bir sureye adını veren meyve.",
+    [
+     "Tîn suresinden okuyacağız.",
+     0.7
+    ],
+    "Tîn Suresi, birinci ile dördüncü ayetler arasının anlamı şöyledir.",
+    "İncir ve zeytine and olsun.",
+    "And olsun Sina dağına.",
+    "And olsun bu güvenli Mekke şehrine ki.",
+    [
+     "Biz insanı en güzel şekilde yarattık.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Tîn suresi İncir ve zeytine and olsun diye başlar.",
+    "Ardından Sînâ dağına ve güvenli Mekke şehrine de and edilir.",
+    "Bu yeminlerden sonra insanın en güzel şekilde yaratıldığı bildirilir.",
+    "Sure adını ilk ayetteki tîn, incir, kelimesinden alır.",
+    [
+     "İncir, Kur’an’da yalnızca bu ayette geçer.",
+     0.7
+    ],
+    [
+     "Görüş farkı.",
+     0.4
+    ],
+    "İbn Abbâs, Hasan-ı Basrî ve Mücâhid gibi müfessirler, burada bildiğimiz incirin ve yağı çıkarılan zeytinin kastedildiğini söyler; Taberî de bu görüşü doğru bulur.",
+    [
+     "Katâde’ye göre ise incir ile Şam’ın, zeytin ile Kudüs’ün bulunduğu dağ kastedilir.",
+     0.7
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "İncire and eden sure, insanın en güzel şekilde yaratıldığını hatırlatır.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "05-nar",
+   "baslik": "Nar",
+   "tur": "Topraktan ve ağaçtan",
+   "parcalar": [
+    [
+     "Nar.",
+     0.7
+    ],
+    "İsraf etmemeyi öğreten ayette geçen meyvelerden biri.",
+    [
+     "Enâm suresinden okuyacağız.",
+     0.7
+    ],
+    "Enâm Suresi, doksan dokuzuncu ayetin anlamı şöyledir.",
+    "O, gökten su indirendir.",
+    "Her bitkiyi onunla bitirdik, ondan bitirdiğimiz yeşilden, birbirine benzeyen ve benzemeyen yığın yığın taneler, hurmaların tomurcuklarından sarkan salkımlar, üzüm bağları, zeytin ve nar çıkardık.",
+    "Ürün verdiklerinde ürünlerine, olgunlaşmalarına bir bakın.",
+    [
+     "Bunlarda, inananlar için, şüphesiz, deliller vardır.",
+     0.7
+    ],
+    "Enâm Suresi, yüz kırk birinci ayetin anlamı şöyledir.",
+    "Çardaklı ve çardaksız bağları inşa eden Allah'tır.",
+    "Tadları çeşitli ekin ve hurmaları, zeytin ve narı birbirine benzer ve benzemez şekilde yaratan O'dur.",
+    [
+     "Ürün verdiği zaman ürününden yiyin, devşirildiği ve biçildiği gün hakkını verin; israf etmeyin, çünkü Allah müsrifleri sevmez.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Enâm suresinde Allah’ın gökten indirdiği suyla bitirdiği ürünler sayılır: taneler, hurma salkımları, üzüm bağları, zeytin ve nar.",
+    "Ayet, Ürün verdiklerinde ürünlerine, olgunlaşmalarına bir bakın der.",
+    "Aynı surenin yüz kırk birinci ayeti üç şey ister: Ürününden yemek, toplandığı gün hakkını vermek ve israf etmemek.",
+    "Müyesser Tefsiri bu hakkı zekât diye açıklar.",
+    [
+     "Rahmân suresinin altmış sekizinci ayetinde nar, cennet nimetleri arasında da geçer.",
+     0.7
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Nimetten ye, hakkını ver, israf etme.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "06-tahil",
+   "baslik": "Tahıl",
+   "tur": "Topraktan ve ağaçtan",
+   "parcalar": [
+    [
+     "Tahıl.",
+     0.7
+    ],
+    "Bir taneden yedi başak, her başakta yüz tane.",
+    [
+     "Bakara ve Yâsîn surelerinden okuyacağız.",
+     0.7
+    ],
+    "Bakara Suresi, iki yüz altmış birinci ayetin anlamı şöyledir.",
+    "Mallarını Allah yolunda sarfedenlerin durumu, her başağında yüz tane olmak üzere yedi başak veren tanenin durumu gibidir.",
+    "Allah dilediğine kat kat verir.",
+    [
+     "Allah'ın lütfü geniştir, O her şeyi bilendir.",
+     0.7
+    ],
+    "Yâsîn Suresi, otuz üçüncü ile otuz beşinci ayetler arasının anlamı şöyledir.",
+    "İşte onlara bir delil: Ölü yeri diriltir ve oradan taneler çıkarırız da ondan yerler.",
+    "Orada hurmalıklar ve üzüm bağları var ederiz, aralarında pınarlar fışkırtırız.",
+    [
+     "Onun ve elleriyle yaptıklarının ürünlerini yesinler; şükretmezler mi?",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Bakara suresinde, malını Allah yolunda harcayanların durumu bir taneye benzetilir: O tane yedi başak verir, her başakta yüz tane vardır.",
+    "Allah dilediğine kat kat verir.",
+    "Yâsîn suresinde ise ölü toprağın diriltilmesi ve ondan insanların yediği tanelerin çıkarılması bir delil olarak gösterilir.",
+    [
+     "Müyesser Tefsiri’ne göre bu delil, toprağı dirilten Allah’ın ölüleri de dirilteceğini gösterir.",
+     0.7
+    ],
+    [
+     "Bir hadis.",
+     0.5
+    ],
+    "Peygamberimiz şöyle buyurdu: Bir Müslüman bir ağaç diker ya da ekin eker de ondan bir kuş, bir insan ya da bir hayvan yerse, bu onun için mutlaka bir sadaka olur.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Ekip dikmek, başkalarının rızkına vesile olduğu için sevaptır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Bir taneden yedi yüz tane çıkar; Allah yolunda verilen de böyle çoğalır.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "07-sut",
+   "baslik": "Süt",
+   "tur": "Hayvanlardan ve denizden",
+   "parcalar": [
+    [
+     "Hayvanlardan ve denizden.",
+     0.8
+    ],
+    [
+     "Süt.",
+     0.7
+    ],
+    "Hayvanlardan gelen, içimi kolay ve halis içecek.",
+    [
+     "Nahl suresinden okuyacağız.",
+     0.7
+    ],
+    "Nahl Suresi, altmış altıncı ayetin anlamı şöyledir.",
+    "Hayvanlarda da size ibretler vardır.",
+    [
+     "Bağırsaklarındakiler ile kan arasından, içenlere halis ve içimi kolay süt içiririz.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Nahl suresi hayvanlarda insanlar için ibretler olduğunu söyler: Allah, onların bağırsaklarındakiler ile kan arasından halis ve içimi kolay süt içirir.",
+    "Müyesser Tefsiri ayetteki hayvanları deve, sığır, koyun ve keçi diye açıklar.",
+    [
+     "Muhammed suresinin on beşinci ayeti, cennette tadı bozulmayan süt ırmakları olduğunu bildirir.",
+     0.7
+    ],
+    [
+     "Bir hadis.",
+     0.5
+    ],
+    "Peygamberimiz süt içti, sonra ağzını çalkaladı ve Onun yağı vardır buyurdu.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Yiyip içtikten sonra ağzı temizlemek güzel bir alışkanlıktır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Bir bardak süt bile, düşünen için bir ibrettir.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "08-bal",
+   "baslik": "Bal",
+   "tur": "Hayvanlardan ve denizden",
+   "parcalar": [
+    [
+     "Bal.",
+     0.7
+    ],
+    "Arıların, Rablerinin gösterdiği yolda yaptığı şifalı yiyecek.",
+    [
+     "Nahl ve Muhammed surelerinden okuyacağız.",
+     0.7
+    ],
+    "Nahl Suresi, altmış sekizinci ve altmış dokuzuncu ayetlerin anlamı şöyledir.",
+    "Rabbin bal arısına: Dağlarda, ağaçlarda ve hazırlanmış kovanlarda yuva edin; sonra her çeşit üründen ye; sonra da Rabbinin işlemen için gösterdiği yollardan yürü diye öğretti.",
+    "Karınlarından insanlara şifa olan çeşitli renklerde bal çıkar.",
+    [
+     "Düşünen bir millet için bunda ibret vardır.",
+     0.7
+    ],
+    "Muhammed Suresi, on beşinci ayetin anlamı şöyledir.",
+    "Allah'a karşı gelmekten sakınanlara söz verilen cennet şöyledir: Orada temiz su ırmakları, tadı bozulmayan süt ırmakları, içenlere zevk veren şarap ırmakları, süzme bal ırmakları vardır.",
+    "Onlara orada her türlü ürün ve Rablerinden mağfiret vardır.",
+    [
+     "Bunların durumu, ateşte temelli kalan ve bağırsaklarını parça parça edecek kaynar su içirilen kimselerin durumu gibi olur mu?",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Nahl suresinde Allah’ın bal arısına dağlarda, ağaçlarda ve kovanlarda yuva edinmesini, sonra her çeşit üründen yemesini öğrettiği bildirilir.",
+    "Arıların karınlarından, insanlara şifa olan çeşitli renklerde bal çıkar.",
+    "Ayet, Düşünen bir millet için bunda ibret vardır diye biter.",
+    [
+     "Muhammed suresinde cennet anlatılırken süzme bal ırmakları da sayılır.",
+     0.7
+    ],
+    [
+     "Bir not.",
+     0.4
+    ],
+    "Bal bir besindir; hastalıkta tedavi için doktora danışılır.",
+    [
+     "Muhammed suresinde sayılan cennet içeceği dünyadaki içki gibi değildir: Sâffât suresinin kırk beşinci, kırk altıncı ve kırk yedinci ayetleri cennetteki içeceğin baş ağrısı vermediğini ve sarhoş etmediğini bildirir.",
+     0.7
+    ],
+    [
+     "Bir hadis.",
+     0.5
+    ],
+    "Hazreti Âişe, Peygamberimizin tatlıyı ve balı sevdiğini anlatmıştır.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Helal ve güzel yiyecekleri sevmekte bir sakınca yoktur.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Bal, Allah’ın arı eliyle verdiği bir nimettir; düşünen bunda ibret bulur.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "09-balik",
+   "baslik": "Balık",
+   "tur": "Hayvanlardan ve denizden",
+   "parcalar": [
+    [
+     "Balık.",
+     0.7
+    ],
+    "Denizden çıkan taze et.",
+    [
+     "Nahl ve Fâtır surelerinden okuyacağız.",
+     0.7
+    ],
+    "Nahl Suresi, on dördüncü ayetin anlamı şöyledir.",
+    "Taze et yemeniz, takındığınız süsleri edinmeniz ve Allah'ın bol nimetinden faydalanmanız için denize, ki gemilerin onu yara yara gittiğini görürsün, boyun eğdiren de O'dur.",
+    [
+     "Artık belki şükredersiniz.",
+     0.7
+    ],
+    "Fâtır Suresi, on ikinci ayetin anlamı şöyledir.",
+    "İki deniz bir değildir.",
+    "Birinin suyu tatlı ve kolay içimlidir; diğeri tuzlu ve acıdır.",
+    "Her birinden taze balık eti yersiniz; takındığınız süsler çıkarırsınız; Allah'ın lütfuyla rızık aramanız için gemilerin onu yararak gittiğini görürsün.",
+    [
+     "Belki artık şükredersiniz.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Nahl suresinde, taze et yemeleri için denizi insanların hizmetine verenin Allah olduğu bildirilir.",
+    "Müyesser Tefsiri bu taze eti balık diye açıklar.",
+    "Fâtır suresinde iki denizin bir olmadığı söylenir: Birinin suyu tatlı ve kolay içimlidir, diğeri tuzlu ve acıdır.",
+    "İkisinden de taze balık eti yenir.",
+    [
+     "Her iki ayet de insanları şükretmeye çağırarak biter.",
+     0.7
+    ],
+    [
+     "Bir hadis.",
+     0.5
+    ],
+    "Câbir bin Abdullah anlattı: Ebû Ubeyde’nin komutasında sefere çıkmıştık, çok acıktık.",
+    "Deniz kıyıya, benzerini görmediğimiz, anber denen bir balık attı.",
+    "On beş gün ondan yedik.",
+    "Medine’ye dönünce bunu Peygamberimize anlattık.",
+    "O da, Yiyin; o, Allah’ın sizin için çıkardığı bir rızıktır.",
+    "Yanınızda varsa bize de verin buyurdu.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Denizden çıkan yiyecek de Allah’ın verdiği bir rızıktır.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Tatlı sudan da tuzlu sudan da taze rızık çıkar; ikisi de şükür ister.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "10-kudret",
+   "baslik": "Kudret helvası ve bıldırcın",
+   "tur": "Peygamber kıssalarında",
+   "parcalar": [
+    [
+     "Peygamber kıssalarında.",
+     0.8
+    ],
+    [
+     "Kudret helvası ve bıldırcın.",
+     0.7
+    ],
+    "Hazreti Mûsâ’nın kavmine indirilen yiyecekler.",
+    "Bakara ve Tâhâ surelerinden okuyacağız.",
+    [
+     "Bu, Hazreti Mûsâ kıssasıdır.",
+     0.7
+    ],
+    "Bakara Suresi, elli yedinci ayetin anlamı şöyledir.",
+    "Bulutla sizi gölgelendirdik, kudret helvası ve bıldırcın indirdik, Verdiğimiz rızıkların iyi ve güzel olanlarından yiyin dedik.",
+    [
+     "Onlar Bize değil, fakat kendilerine yazık ediyorlardı.",
+     0.7
+    ],
+    "Tâhâ Suresi, sekseninci ve seksen birinci ayetlerin anlamı şöyledir.",
+    "Ey İsrailoğulları!",
+    "Sizleri düşmanınızdan kurtardık, Tur'un sağ yanını size vadettik ve üzerinize kudret helvasıyla bıldırcın indirdik.",
+    "Size verdiğimiz rızıkların temizlerinden yiyin, bunda aşırı gitmeyin ki gazabımı haketmeyesiniz.",
+    [
+     "Gazabımı hakeden kimse muhakkak mahvolur.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Allah, Hazreti Mûsâ’nın kavmini bulutla gölgelendirdi, onlara kudret helvası ve bıldırcın indirdi.",
+    "Onlara, Verdiğimiz rızıkların iyi ve güzel olanlarından yiyin denildi.",
+    "Fakat onlar bu nimetin değerini bilmedi.",
+    "Ayet, onların Allah’a değil, kendilerine yazık ettiklerini bildirir.",
+    [
+     "Tâhâ suresi aynı nimeti hatırlatır; rızıkların temizinden yemeyi ve aşırı gitmemeyi emreder.",
+     0.7
+    ],
+    [
+     "Görüş farkı.",
+     0.4
+    ],
+    "Meal, ayetteki men kelimesini kudret helvası, selvâ kelimesini bıldırcın diye çevirir.",
+    "Kurtubî, menin ne olduğu konusunda farklı görüşler aktarır: bitkiden toplanan tatlı bir madde, tatlı bir zamk, bal ya da tatlı bir içecek.",
+    [
+     "İbn Kesîr’e göre ise men, Allah’ın onlara emek harcatmadan verdiği yiyecek ve içeceklerin hepsidir.",
+     0.7
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Nimetin değerini bilmeyen, en çok kendine yazık eder.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "11-sebze",
+   "baslik": "Soğan, sarımsak, mercimek ve hıyar",
+   "tur": "Peygamber kıssalarında",
+   "parcalar": [
+    [
+     "Soğan, sarımsak, mercimek ve hıyar.",
+     0.7
+    ],
+    "Hazreti Mûsâ’nın kavminin, tek çeşit yemekten bıkıp istediği ürünler.",
+    "Bakara suresinden okuyacağız.",
+    [
+     "Bu, Hazreti Mûsâ kıssasıdır.",
+     0.7
+    ],
+    "Bakara Suresi, altmış birinci ayetin anlamı şöyledir.",
+    "Ey Musa!",
+    "Bir çeşit yemeğe dayanamayacağız, bizim için Rabbine yalvar, bize, yerin bitirdiği sebze, hıyar, sarımsak, mercimek ve soğan yetiştirsin demiştiniz de, Hayırlı olanı daha düşük şeyle mi değiştirmek istiyorsunuz?",
+    "Bir şehre inin, şüphesiz orada istediğiniz vardır demişti.",
+    "Onlara yoksulluk ve düşkünlük damgası vuruldu, Allah'ın gazabına uğradılar.",
+    [
+     "Bu, Allah'ın ayetlerini inkar etmeleri ve haksız yere peygamberleri öldürmelerindendi; bu, karşı gelmeleri ve taşkınlık yapmalarındandı.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Hazreti Mûsâ’nın kavmi, Bir çeşit yemeğe dayanamayacağız dedi ve yerin bitirdiği sebze, hıyar, sarımsak, mercimek ve soğan istedi.",
+    "Hazreti Mûsâ onlara, Hayırlı olanı daha düşük şeyle mi değiştirmek istiyorsunuz? diye sordu ve istediklerini bir şehirde bulacaklarını söyledi.",
+    "Ayetin sonunda anılan cezanın sebebi bu yiyecekler değildir.",
+    [
+     "Ayet bunu Allah’ın ayetlerini inkâr etmelerine, haksız yere peygamberleri öldürmelerine ve taşkınlıklarına bağlar.",
+     0.7
+    ],
+    [
+     "Görüş farkı.",
+     0.4
+    ],
+    "Meal, ayetteki fûm kelimesini sarımsak diye çevirir.",
+    "İbn Abbâs’tan hem sarımsak hem buğday açıklaması aktarılmıştır.",
+    [
+     "Kurtubî, müfessirlerin çoğunun buğday dediğini yazar.",
+     0.7
+    ],
+    [
+     "Bir hadis.",
+     0.5
+    ],
+    "Peygamberimiz, Sarımsak ya da soğan yiyen, mescidimizden uzak dursun, evinde otursun buyurdu.",
+    "Bir gün kendisine, içinde kokulu sebzeler olan bir kap getirildi.",
+    "Onu yanındaki bir sahabiye verdirdi ve Sen ye; ben, senin konuşmadığın biriyle konuşuyorum buyurdu.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Bu yiyecekleri yemek yasak değildir; ama kokusuyla camide ve toplulukta kimseyi rahatsız etmemek gerekir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Hayırlı olanı daha düşük şeyle değiştirmemek gerekir.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "12-sofra",
+   "baslik": "Gökten inen sofra",
+   "tur": "Peygamber kıssalarında",
+   "parcalar": [
+    [
+     "Gökten inen sofra.",
+     0.7
+    ],
+    "Havarilerin Hazreti Îsâ’dan istediği sofra.",
+    "Mâide suresinden okuyacağız.",
+    [
+     "Bu, Hazreti Îsâ kıssasıdır.",
+     0.7
+    ],
+    "Mâide Suresi, yüz on ikinci ile yüz on beşinci ayetler arasının anlamı şöyledir.",
+    "Havariler, Ey Meryem oğlu İsa!",
+    "Rabbin bize gökten bir sofra indirebilir mi? demişlerdi de, İnanıyorsanız Allah'tan sakının demişti.",
+    "Ondan yemeyi, kalblerimizin kanmasını ve senin bize doğru söylediğini bilmeyi, ona şahid olmayı istiyoruz dediler.",
+    "Meryem oğlu İsa, Allahım!",
+    "Rabbimiz!",
+    "Bize ve bizden sonra geleceklere bayram ve Sen'den bir delil olarak gökten bir sofra indir, bizi rızıklandır, Sen rızık verenlerin en hayırlısısın dedi.",
+    [
+     "Allah, Ben onu size indireceğim; bundan sonra içinizden kim inkar ederse, dünyalarda kimseye azabetmiyeceğim şekilde ona azabedeceğim dedi.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Havariler Hazreti Îsâ’ya, Rabbin bize gökten bir sofra indirebilir mi? dediler.",
+    "O da, İnanıyorsanız Allah’tan sakının dedi.",
+    "Havariler o sofradan yemek, kalplerinin kanmasını ve Hazreti Îsâ’nın doğru söylediğini bilmek istediklerini anlattılar.",
+    "Hazreti Îsâ, kendilerine ve sonra geleceklere bir bayram ve bir delil olsun diye Allah’tan bir sofra istedi.",
+    "Allah sofrayı indireceğini, bundan sonra inkâr edenin ise ağır bir azap göreceğini bildirdi.",
+    "Mâide suresi adını bu ayetlerde geçen mâide, sofra, kelimesinden alır.",
+    [
+     "Sofrada hangi yiyeceklerin olduğunu ayet bildirmez.",
+     0.7
+    ],
+    [
+     "Görüş farkı.",
+     0.4
+    ],
+    "Müfessirlerin çoğuna göre sofra indirilmiştir; Taberî, Kurtubî ve İbn Kesîr de bu görüştedir.",
+    [
+     "Mücâhid ve Hasan-ı Basrî’den ise sofranın indirilmediği görüşü aktarılır.",
+     0.7
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Rızkı veren Allah’tır; Hazreti Îsâ da sofrayı O’ndan istedi.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "13-hardal",
+   "baslik": "Hardal tanesi",
+   "tur": "Örnek ve cennet nimetleri",
+   "parcalar": [
+    [
+     "Örnek ve cennet nimetleri.",
+     0.8
+    ],
+    [
+     "Hardal tanesi.",
+     0.7
+    ],
+    "Küçücük bir iş bile kaybolmaz diye örnek verilen tohum.",
+    [
+     "Lokmân ve Enbiyâ surelerinden okuyacağız.",
+     0.7
+    ],
+    "Lokmân Suresi, on altıncı ayetin anlamı şöyledir.",
+    "Lokman: Ey oğulcuğum!",
+    "İşlediğin şey, bir hardal tanesi ağırlığınca olsa da, bir kayanın içinde veya göklerde yahut yerin derinliklerinde bulunsa, Allah onu getirip meydana kor.",
+    [
+     "Doğrusu Allah Latif'tir, haberdardır.",
+     0.7
+    ],
+    "Enbiyâ Suresi, kırk yedinci ayetin anlamı şöyledir.",
+    "Kıyamet günü doğru teraziler kurarız; hiçbir kimse hiçbir haksızlığa uğratılmaz.",
+    "Hardal tanesi kadar olsa bile yapılanı ortaya koyarız.",
+    [
+     "Hesap gören olarak Biz yeteriz.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Lokmân suresinde Lokman oğluna öğüt verir: İşlediği şey bir hardal tanesi ağırlığınca olsa, bir kayanın içinde, göklerde ya da yerin derinliklerinde bulunsa bile Allah onu ortaya koyar.",
+    "Enbiyâ suresinde kıyamet günü doğru terazilerin kurulacağı ve hiç kimseye haksızlık edilmeyeceği bildirilir.",
+    [
+     "Yapılan iş hardal tanesi kadar olsa bile ortaya konur.",
+     0.7
+    ],
+    [
+     "Bir hadis.",
+     0.5
+    ],
+    "Peygamberimiz, cennetlikler cennete, cehennemlikler cehenneme girdikten sonra Allah’ın, Kalbinde hardal tanesi ağırlığınca iman olanı çıkarın buyuracağını haber verdi.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Kalpteki iman küçücük de olsa Allah katında değerlidir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Hardal tanesi kadar küçük bir iş bile Allah katında kaybolmaz.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "14-muz",
+   "baslik": "Muz",
+   "tur": "Örnek ve cennet nimetleri",
+   "parcalar": [
+    [
+     "Muz.",
+     0.7
+    ],
+    "Cennette salkımları sarkmış ağaçların meyvesi.",
+    [
+     "Vâkıa suresinden okuyacağız.",
+     0.7
+    ],
+    "Vâkıa Suresi, yirmi yedinci ile otuz dördüncü ayetler arasının anlamı şöyledir.",
+    [
+     "Onlar dikensiz sedir ağaçları, salkımları sarkmış muz ağaçları, uzamış gölge altında, çağlayarak akan sular kenarlarında; bitip tükenmeyen ve yasak da edilmeyen bol meyveler arasında; yüksek döşekler üzerindedirler.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "Vâkıa suresi, cennetteki bir topluluğun nimetlerini anlatır: dikensiz sedir ağaçları, salkımları sarkmış muz ağaçları, uzamış gölgeler ve akan sular.",
+    [
+     "Oradaki bol meyveler bitip tükenmez, kimseye yasak da edilmez.",
+     0.7
+    ],
+    [
+     "Görüş farkı.",
+     0.4
+    ],
+    "Ayetteki talh kelimesini İbn Abbâs ve müfessirlerin çoğu muz diye açıklar; meal de böyledir.",
+    [
+     "Hasan-ı Basrî bunun muz değil, serin gölgeli bir ağaç olduğunu; Ferrâ ve Ebû Ubeyde ise büyük, dikenli bir ağaç olduğunu söyler.",
+     0.7
+    ],
+    [
+     "Bir hadis.",
+     0.5
+    ],
+    "Peygamberimiz, Allah’ın şöyle buyurduğunu bildirdi: İyi kullarım için hiçbir gözün görmediği, hiçbir kulağın işitmediği ve hiçbir insanın aklına gelmeyen nimetler hazırladım.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Cennetin nimetleri, dünyada bildiklerimizle ölçülemeyecek kadar güzeldir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Dünyadaki meyve biter; cennetin meyvesi bitip tükenmez.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "15-zencefil",
+   "baslik": "Zencefil",
+   "tur": "Örnek ve cennet nimetleri",
+   "parcalar": [
+    [
+     "Zencefil.",
+     0.7
+    ],
+    "Cennette iyilere sunulan içeceğe katılan tat.",
+    [
+     "İnsân suresinden okuyacağız.",
+     0.7
+    ],
+    "İnsân Suresi, sekizinci ile onuncu ayetler arasının anlamı şöyledir.",
+    "Onlar içleri çektiği halde, yiyeceği yoksula, öksüze ve esire yedirirler.",
+    "Biz sizi ancak Allah rızası için doyuruyoruz, bir karşılık ve teşekkür beklemiyoruz.",
+    [
+     "Doğrusu biz çok asık suratların bulunacağı bir günde Rabbimizden korkarız derler.",
+     0.7
+    ],
+    "İnsân Suresi, on yedinci ve on sekizinci ayetlerin anlamı şöyledir.",
+    "Orada, zencefil karışık bir tasla içirilirler.",
+    [
+     "O pınara Selsebil denir.",
+     0.7
+    ],
+    [
+     "Ayet ne anlatıyor?",
+     0.5
+    ],
+    "İnsân suresi, yiyeceği kendi canları çektiği hâlde yoksula, öksüze ve esire yediren iyileri anlatır.",
+    "Onlar bunu yalnızca Allah rızası için yapar, karşılık ve teşekkür beklemezler.",
+    "Aynı surede onlara cennette zencefil karışık bir tasla içirileceği ve oradaki pınarın adının Selsebil olduğu bildirilir.",
+    "Kurtubî’ye göre Araplar, içine zencefil katılan içeceği güzel kokusu için severdi.",
+    [
+     "Zencefil, Kur’an’da yalnızca bu surede geçer.",
+     0.7
+    ],
+    [
+     "Görüş farkı.",
+     0.4
+    ],
+    [
+     "Mücâhid ve Katâde’ye göre buradaki zencebîl, cennetteki bir pınarın adıdır.",
+     0.7
+    ],
+    [
+     "Bir hadis.",
+     0.5
+    ],
+    "Peygamberimiz şöyle buyurdu: Aç olana yemek yedirin, hastayı ziyaret edin, esiri kurtarın.",
+    [
+     "Bu hadisi Buhârî rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Yemek yedirmek, Müslümanın en güzel işlerinden biridir.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Karşılık beklemeden yemek yedirmek, cennetle müjdelenen iyilerin bir özelliğidir.",
+     1
+    ]
+   ]
+  },
+  {
+   "dosya": "adab",
+   "baslik": "Sofra adabı",
+   "tur": "Ayet ve hadisler",
+   "parcalar": [
+    [
+     "Sofra adabı.",
+     0.8
+    ],
+    "Kur’an, helal ve temiz olandan yemeyi, israf etmemeyi ve şükretmeyi öğretir.",
+    [
+     "Peygamberimiz de sofrada nasıl davranacağımızı göstermiştir.",
+     0.8
+    ],
+    "Bakara Suresi, yüz altmış sekizinci ayetin anlamı şöyledir.",
+    "Ey İnsanlar!",
+    [
+     "Yeryüzündeki temiz ve helal şeylerden yiyin, şeytana ayak uydurmayın, zira o sizin için apaçık bir düşmandır.",
+     0.7
+    ],
+    "Arâf Suresi, otuz birinci ayetin anlamı şöyledir.",
+    "Ey Ademoğulları!",
+    [
+     "Her mescide güzel elbiselerinizi giyinerek gidin; yiyin için fakat israf etmeyin, çünkü Allah müsrifleri sevmez.",
+     0.7
+    ],
+    "Nahl Suresi, yüz on dördüncü ayetin anlamı şöyledir.",
+    [
+     "Yalnız Allah'a kulluk ediyorsanız, Allah'ın size helal ve temiz olarak verdiği rızıklardan yiyin, O'nun nimetine şükredin.",
+     0.7
+    ],
+    [
+     "Ayetler ne anlatıyor?",
+     0.5
+    ],
+    "Bakara suresi bütün insanlara seslenir ve yeryüzündeki temiz ve helal şeylerden yemelerini ister.",
+    "Arâf suresi Yiyin için fakat israf etmeyin der; Allah israf edenleri sevmez.",
+    [
+     "Nahl suresi, helal ve temiz rızıktan yiyip Allah’ın nimetine şükretmeyi emreder.",
+     0.8
+    ],
+    [
+     "Besmele, sağ el, önünden yemek.",
+     0.5
+    ],
+    "Ömer bin Ebû Seleme anlattı: Çocukken Peygamberimizin himayesindeydim.",
+    "Yemekte elim kabın her yanında dolaşırdı.",
+    "Peygamberimiz bana, Ey çocuk!",
+    "Allah’ın adını an, sağ elinle ye ve önünden ye buyurdu.",
+    "Ondan sonra hep böyle yedim.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Yemeğe besmeleyle başlanır, sağ elle ve önünden yenir.",
+     0.8
+    ],
+    [
+     "Yemeği kötülememek.",
+     0.5
+    ],
+    "Ebû Hüreyre şöyle dedi: Peygamberimiz hiçbir yemeği kötülemedi.",
+    "Canı isterse yer, istemezse bırakırdı.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Sevmediğimiz bir yemeği kötülemeyiz; yemesek de nimete saygı gösteririz.",
+     0.8
+    ],
+    [
+     "İki kişinin yemeği üç kişiye yeter.",
+     0.5
+    ],
+    "Peygamberimiz şöyle buyurdu: İki kişinin yemeği üç kişiye, üç kişinin yemeği dört kişiye yeter.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Paylaşılan yemek bereketlenir; sofrada bir kişiye daha yer vardır.",
+     0.8
+    ],
+    [
+     "Düşen lokma.",
+     0.5
+    ],
+    "Peygamberimiz şöyle buyurdu: Birinizin lokması düşerse onu alsın, üzerindekini temizleyip yesin, şeytana bırakmasın.",
+    "Çünkü bereketin, yemeğin neresinde olduğunu bilmez.",
+    [
+     "Bu hadisi Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Bir lokma bile değerlidir; yiyecek ziyan edilmez.",
+     0.8
+    ],
+    [
+     "Aç olanı doyurmak.",
+     0.5
+    ],
+    "Peygamberimiz şöyle buyurdu: Aç olana yemek yedirin, hastayı ziyaret edin, esiri kurtarın.",
+    [
+     "Bu hadisi Buhârî rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Yemek yedirmek, Müslümanın en güzel işlerinden biridir.",
+     0.8
+    ],
+    [
+     "Yarım hurma da olsa.",
+     0.5
+    ],
+    "Peygamberimiz şöyle buyurdu: Yarım hurma vererek de olsa kendinizi ateşten koruyun.",
+    [
+     "Bu hadisi Buhârî ve Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Paylaşılan şey az da olsa Allah katında değerlidir.",
+     0.8
+    ],
+    [
+     "Yiyince ve içince hamd etmek.",
+     0.5
+    ],
+    "Peygamberimiz şöyle buyurdu: Allah, bir şey yiyince ondan dolayı kendisine hamd eden, bir şey içince ondan dolayı kendisine hamd eden kulundan razı olur.",
+    [
+     "Bu hadisi Müslim rivayet etmiştir.",
+     0.5
+    ],
+    [
+     "Yemekten sonra Elhamdülillah demek, Allah’ın hoşnut olduğu bir şükürdür.",
+     0.8
+    ],
+    [
+     "Akılda kalsın.",
+     0.5
+    ],
+    [
+     "Helal ve temiz olandan ye, israf etme, paylaş ve şükret.",
+     1
+    ]
+   ]
+  }
+ ]
+}

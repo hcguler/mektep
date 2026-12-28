@@ -362,6 +362,32 @@ window.HCG_APPS = [
         }
     },
     {
+        id: 'yiyecekler',
+        short: 'Yiyecekler',
+        href: 'yiyecekler/',
+        iconSvg: '<svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 28c-14-9-27 2-25 17 2 12 12 21 25 19 13 2 23-7 25-19 2-15-11-26-25-17Z"/><path d="M40 28c0-7 3-11 8-14"/><path d="M39 23c-6 1-10-2-12-8 7-1 11 2 12 8Z"/></svg>',
+        iconBg: '#0c1814',
+        iconColor: '#dab56d',
+        colors: ['#7c2f3a', '#240d12'],
+        langs: ['TR'],
+        name: {
+            tr: "Kur'an'da Yiyecekler",
+            en: "Kur'an'da Yiyecekler"
+        },
+        tagline: {
+            tr: "Ayetlerde geçen nimetler",
+            en: "Foods mentioned in the Qur'an"
+        },
+        description: {
+            tr: "Kur'an'da geçen yiyecekler ve anlattıkları dersler: Hz. Meryem'in hurmasından bal ve süte, nar ve zeytinden Hz. Îsâ'nın istediği sofraya. Sofra adabı, çizimler ve oyunla, ayetleriyle.",
+            en: "The foods of the Qur'an and their lessons: from Mary's fresh dates to honey and milk, from pomegranate and olive to the table Jesus asked for. With table manners, drawings, a game and the verses."
+        },
+        features: {
+            tr: ['15 yiyecek, ayetleriyle', 'Renkli çizimler', 'Sofra adabı: ayetler ve sahih hadisler', 'Hangi surede? oyunu', 'Peygamberler ve Sureler bağlantıları', 'Sesli anlatım', 'Çocuk ve yetişkin teması'],
+            en: ['15 foods with their verses', 'Colourful drawings', 'Table manners: verses and authentic hadith', 'Which surah? game', 'Links to Prophets and Surahs', 'Audio narration', 'Kids and adult themes']
+        }
+    },
+    {
         id: 'sureler',
         short: 'Sureler',
         href: 'sureler/',

@@ -1,0 +1,98 @@
+{
+ "_aciklama": "yiyecekler sesli anlatım kayıtları, yetiskin profili (erkek sesi). tools/tts/seslendir.py ile bu bilgisayarda, yerel modelle üretildi; elle düzenlemeyin. sure: saniye; imza: metin ve ses ayarlarının özeti.",
+ "profil": "yetiskin",
+ "ses": "erkek",
+ "motor": "yazgi-male-01",
+ "kayitlar": {
+  "tam": {
+   "baslik": "Kur’an’da Yiyecekler: tam anlatım",
+   "sure": 1624.26,
+   "imza": "645b9f5eadbbb7fd"
+  },
+  "giris": {
+   "baslik": "Kur’an’da Yiyecekler",
+   "sure": 43.15,
+   "imza": "38d132e0851729f6"
+  },
+  "01-hurma": {
+   "baslik": "Hurma",
+   "sure": 105.72,
+   "imza": "b6941e5cc8533b01"
+  },
+  "02-uzum": {
+   "baslik": "Üzüm",
+   "sure": 51.02,
+   "imza": "53e6a3f9cac5938a"
+  },
+  "03-zeytin": {
+   "baslik": "Zeytin",
+   "sure": 86.27,
+   "imza": "d8a0e58777f89cb8"
+  },
+  "04-incir": {
+   "baslik": "İncir",
+   "sure": 61.93,
+   "imza": "88c22bc8d9b31b2f"
+  },
+  "05-nar": {
+   "baslik": "Nar",
+   "sure": 89.84,
+   "imza": "b02bf1d5c8d376d9"
+  },
+  "06-tahil": {
+   "baslik": "Tahıl",
+   "sure": 97.55,
+   "imza": "d6b319b767fab203"
+  },
+  "07-sut": {
+   "baslik": "Süt",
+   "sure": 61.29,
+   "imza": "ddfc8d2eee877ae5"
+  },
+  "08-bal": {
+   "baslik": "Bal",
+   "sure": 119.04,
+   "imza": "1c429a9e3f25a37d"
+  },
+  "09-balik": {
+   "baslik": "Balık",
+   "sure": 101.35,
+   "imza": "019657ff0ab1fcb1"
+  },
+  "10-kudret": {
+   "baslik": "Kudret helvası ve bıldırcın",
+   "sure": 101.92,
+   "imza": "1a926e508d2c280b"
+  },
+  "11-sebze": {
+   "baslik": "Soğan, sarımsak, mercimek ve hıyar",
+   "sure": 122.15,
+   "imza": "7656e2ceb5daacaf"
+  },
+  "12-sofra": {
+   "baslik": "Gökten inen sofra",
+   "sure": 108.2,
+   "imza": "a369239ca5727926"
+  },
+  "13-hardal": {
+   "baslik": "Hardal tanesi",
+   "sure": 91.37,
+   "imza": "4549f81df64ad7c4"
+  },
+  "14-muz": {
+   "baslik": "Muz",
+   "sure": 84.19,
+   "imza": "3b1c4f3cac4691a6"
+  },
+  "15-zencefil": {
+   "baslik": "Zencefil",
+   "sure": 93.4,
+   "imza": "bbdd9e6c8ae68fa1"
+  },
+  "adab": {
+   "baslik": "Sofra adabı",
+   "sure": 197.88,
+   "imza": "a2cd305a1fe4291f"
+  }
+ }
+}

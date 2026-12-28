@@ -12,7 +12,7 @@
 //   · Google Fonts: önbellekte kalıcı.
 //   · Ses kayıtları (Range istekleri) ve diğer siteler: doğrudan ağ, önbelleğe alınmaz.
 // ============================================
-const SURUM = '2026.12.06-c861a897';
+const SURUM = '2026.12.28-c9120aee';
 const CEKIRDEK = 'apps-' + SURUM;
 const FONTLAR = 'apps-fontlar';
 
@@ -111,6 +111,13 @@ const ONBELLEK = [
     'hayvanlar/ayetler.js',
     'hayvanlar/adlar.js',
     'hayvanlar/cizimler.js',
+    'yiyecekler/',
+    'yiyecekler/yiyecekler.css',
+    'yiyecekler/yiyecekler.js',
+    'yiyecekler/data.js',
+    'yiyecekler/ayetler.js',
+    'yiyecekler/adlar.js',
+    'yiyecekler/cizimler.js',
     'mucizeler/',
     'mucizeler/mucizeler.css',
     'mucizeler/mucizeler.js',
