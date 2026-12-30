@@ -12440,5 +12440,50 @@
  },
  "N:حُطام": {
   "anlam": "çer çöp, kuruyup ufalanmış ot"
+ },
+ "V:يَحْتَسِبُ": {
+  "anlam": "hesaplamak, hesaba katmak; ummak",
+  "akraba": [
+   "hesap",
+   "muhasebe",
+   "mahsup"
+  ]
+ },
+ "N:خَزَنَت": {
+  "anlam": "bekçiler",
+  "akraba": [
+   "hazine",
+   "mahzen"
+  ],
+  "not": "Hâzin kelimesinin çoğuludur."
+ },
+ "V:طابَ": {
+  "anlam": "hoş ve temiz olmak; hoşa gitmek"
+ },
+ "N:صُورَة": {
+  "anlam": "şekil, biçim",
+  "akraba": [
+   "suret",
+   "tasvir",
+   "tasavvur"
+  ]
+ },
+ "N:سِلْسِلَة": {
+  "anlam": "zincir",
+  "akraba": [
+   "silsile",
+   "teselsül"
+  ],
+  "not": "Çoğulu selâsil kelimesidir."
+ },
+ "N:مَمْنُون": {
+  "anlam": "kesintili, kesilen",
+  "not": "Ğayr kelimesiyle birlikte kesintisiz anlamını verir."
+ },
+ "N:صَرْصَر": {
+  "anlam": "dondurucu, uğultulu (rüzgar)"
+ },
+ "V:يَسْأَمُ": {
+  "anlam": "usanmak, bıkmak"
  }
 }
