@@ -11884,5 +11884,169 @@
  },
  "N:ثُبُور": {
   "anlam": "yok oluş, helak"
+ },
+ "V:يَشَّقَّقُ": {
+  "anlam": "yarılmak, parçalanmak",
+  "akraba": [
+   "şık",
+   "meşakkat",
+   "inşikak"
+  ]
+ },
+ "N:بَلْدَة": {
+  "anlam": "belde, yer, şehir",
+  "akraba": [
+   "belde",
+   "belediye"
+  ]
+ },
+ "N:نَوْم": {
+  "anlam": "uyku"
+ },
+ "N:بُشْر": {
+  "anlam": "müjdeci; müjde",
+  "akraba": [
+   "beşaret",
+   "tebşir",
+   "mübeşşir"
+  ]
+ },
+ "N:فُرات": {
+  "anlam": "tatlı, susuzluğu gideren (su)"
+ },
+ "N:أُجاج": {
+  "anlam": "acı, çok tuzlu (su)"
+ },
+ "N:سِراج": {
+  "anlam": "kandil, ışık kaynağı",
+  "simge": "isik",
+  "not": "Ayette güneş için kullanılmıştır."
+ },
+ "N:مُقام": {
+  "anlam": "kalınacak yer, durak",
+  "akraba": [
+   "makam",
+   "ikamet",
+   "kıyam"
+  ]
+ },
+ "V:لَقَّى": {
+  "anlam": "karşılamak; ulaştırmak, vermek",
+  "akraba": [
+   "mülakat",
+   "telakki",
+   "ilka"
+  ]
+ },
+ "N:غُرْفَة": {
+  "anlam": "yüksek köşk, yüksek derece; oda"
+ },
+ "N:قُرَّة": {
+  "anlam": "aydınlık, sevinç",
+  "not": "Gözün aydınlığı sözüyle sevinç ve mutluluk anlatılır."
+ },
+ "V:فَرَّتْ": {
+  "anlam": "kaçmak",
+  "akraba": [
+   "firar",
+   "firari"
+  ]
+ },
+ "N:ثَمّ": {
+  "anlam": "orada, oraya",
+  "not": "Sonra anlamındaki sümme kelimesinden ilk harfinin harekesiyle ayrılır."
+ },
+ "V:أُزْلِفَتْ": {
+  "anlam": "yaklaştırmak",
+  "akraba": [
+   "Müzdelife"
+  ]
+ },
+ "V:انتَصَرَ": {
+  "anlam": "kendini savunmak, hakkını almak; yardım görmek",
+  "akraba": [
+   "nusret",
+   "ensar",
+   "mansur"
+  ]
+ },
+ "N:مَشْحُون": {
+  "anlam": "dolu, yüklü"
+ },
+ "N:طَلْع": {
+  "anlam": "tomurcuk, hurma salkımı",
+  "akraba": [
+   "tulu",
+   "matla"
+  ]
+ },
+ "N:مُعَذَّب": {
+  "anlam": "azaba uğratılan",
+  "akraba": [
+   "azap",
+   "tazip"
+  ]
+ },
+ "N:شِرْب": {
+  "anlam": "su içme hakkı, su payı",
+  "akraba": [
+   "şerbet",
+   "şurup",
+   "meşrubat"
+  ]
+ },
+ "V:يُوزَعُ": {
+  "anlam": "düzen içinde sevk etmek, toplu tutmak",
+  "akraba": [
+   "tevzi"
+  ]
+ },
+ "N:أَذِلَّة": {
+  "anlam": "alçalmış, aşağı görülen kimseler",
+  "akraba": [
+   "zelil",
+   "zillet",
+   "mezellet"
+  ],
+  "not": "Zelil kelimesinin çoğuludur."
+ },
+ "N:قِبَل": {
+  "anlam": "güç, karşı koyma gücü; yön, taraf",
+  "akraba": [
+   "mukabele",
+   "kıble"
+  ]
+ },
+ "N:صَرْح": {
+  "anlam": "köşk, yüksek yapı; salon",
+  "akraba": [
+   "sarih",
+   "sarahat"
+  ],
+  "simge": "ev"
+ },
+ "N:ساق": {
+  "anlam": "bacak, baldır",
+  "akraba": [
+   "sevk"
+  ]
+ },
+ "N:مُسْتَقِرّ": {
+  "anlam": "yerleşmiş, sabit duran",
+  "akraba": [
+   "karar",
+   "istikrar"
+  ]
+ },
+ "N:قَوارِيرا": {
+  "anlam": "cam, cam kaplar",
+  "not": "Şişe anlamındaki kârûre kelimesinin çoğuludur."
+ },
+ "V:اطَّيَّرْ": {
+  "anlam": "uğursuz saymak, uğursuzluğa yormak",
+  "akraba": [
+   "tayyare"
+  ],
+  "not": "Kuş anlamındaki tayr kelimesiyle aynı köktendir."
  }
 }
