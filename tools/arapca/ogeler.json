@@ -14499,6 +14499,522 @@
    "aciklama": "Hadîd 'demir' demektir ve sure adını bu kelimeden alır. Be's sertlik ve güç, şedîd ise çok kuvvetli anlamındadır; şiddet kelimesi aynı köktendir. Menâfi', fayda anlamındaki menfaat kelimesinin çoğuludur ve sonuna tenvin almaz. Fîhi 'onda' demektir: onda büyük bir sertlik ve insanlar için faydalar vardır.",
    "akilda": "Hadîd: demir; menâfi': faydalar.",
    "kaynak": "gramer"
+  },
+  {
+   "id": "d-semia-kavl",
+   "tur": "deyim",
+   "ornek": "58:1",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "kad semi'a'llâhu kavle'lletî tücâdilük",
+   "ar": "قَدْ سَمِعَ اللَّهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا",
+   "okunus": "kad semi'a'llâhu kavle'lletî tücâdilüke fî zevcihâ",
+   "anlam": "Kocası hakkında seninle tartışan … kadının sözünü Allah işitmiştir",
+   "aciklama": "Semi'a 'işitti' demektir; başındaki kad, işin kesinlikle gerçekleştiğini bildirir. Kavl söz demektir; Türkçedeki kavil bu kelimedir. Elletî, dişil tekil ilgi zamiridir: o kadın ki. Tücâdilü, III. kalıptan 'tartışır' demektir ve karşılıklı konuşmayı anlatır; mücadele ve cedel aynı köktendir. Fî edatı burada '-de' değil, 'hakkında' anlamındadır: kocası hakkında.",
+   "akilda": "Tücâdilü: tartışır; fî burada: hakkında.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-sira-sayi",
+   "tur": "dilbilgisi",
+   "ornek": "58:7",
+   "kelimeler": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "ad": "Sıra sayıları: râbi', sâdis",
+   "ar": "مَا يَكُونُ مِنْ نَجْوَىٰ ثَلَاثَةٍ إِلَّا هُوَ رَابِعُهُمْ",
+   "okunus": "mâ yekûnü min necvâ selâsetin illâ hüve râbi'uhüm",
+   "anlam": "Üç kişinin gizli bulunduğu yerde dördüncü mutlaka O'dur",
+   "aciklama": "Arapçada ikinciden onuncuya kadar sıra sayıları fâil kalıbında gelir: sânî ikinci, sâlis üçüncü, râbi' dördüncü, hâmis beşinci, sâdis altıncı. Kök çoğunlukla sayının kendisinden gelir: erba'a dört, râbi' dördüncü. Râbi'uhüm 'onların dördüncüsü' demektir; aynı ayette geçen sâdisühüm de 'onların altıncısı' anlamındadır. Türkçedeki saniye ve salise, 'ikinci' ve 'üçüncü' anlamındaki sıra sayılarının dişil biçimleridir.",
+   "akilda": "Sıra sayısı fâil kalıbındadır: râbi' dördüncü, sâdis altıncı.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-derecat-ilim",
+   "tur": "deyim",
+   "ornek": "58:11",
+   "kelimeler": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "ad": "ve'llezîne ûtü'l-ilme derecât",
+   "ar": "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنْكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ",
+   "okunus": "yerfe'i'llâhu'llezîne âmenû minküm ve'llezîne ûtü'l-ilme derecât",
+   "anlam": "Allah, içinizden inanmış olanları ve kendilerine ilim verilenleri derecelerle yükseltsin",
+   "aciklama": "Yerfe' 'yükseltir' demektir; ref, terfi ve irtifa aynı köktendir. Fiil, önündeki 'kalkın' emrinin karşılığı olduğu için meczûmdur; ardından Allah ismi gelince okumayı kolaylaştırmak için sonu esreyle bağlanır. Ûtû edilgendir: verildiler. İlm ilimdir ve 'neyin verildiğini' gösteren nesnedir. Derecât, derecenin çoğuludur ve yükseltmenin nasıl olduğunu söyler.",
+   "akilda": "Yerfe': yükseltir; derecât: dereceler.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-le-aglibenne",
+   "tur": "deyim",
+   "ornek": "58:21",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "le-ağlibenne ene ve rusülî",
+   "ar": "كَتَبَ اللَّهُ لَأَغْلِبَنَّ أَنَا وَرُسُلِي",
+   "okunus": "ketebe'llâhu le-ağlibenne ene ve rusülî",
+   "anlam": "Allah, \"And olsun ki Ben ve peygamberlerim üstün geleceğiz\" diye yazmıştır",
+   "aciklama": "Ketebe 'yazdı' demektir; burada kesin hüküm vermeyi anlatır. Le-ağlibenne, başındaki le- ve sonundaki şeddeli nun ile iki kez pekiştirilmiştir: elbette üstün geleceğim. Galip, galibiyet ve mağlup aynı köktendir. Fiil 'ben' biçimindedir; ene zamiri özneyi açıkça söyler, peygamberler de ve ile ona bağlanır. Rusül, resûlün çoğuludur; sondaki î 'benim' demektir.",
+   "akilda": "Le-ağlibenne: elbette üstün geleceğim; rusülî: peygamberlerim.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-fatebiru",
+   "tur": "deyim",
+   "ornek": "59:2",
+   "kelimeler": [
+    38,
+    39,
+    40
+   ],
+   "ad": "fa'tebirû yâ üli'l-ebsâr",
+   "ar": "فَاعْتَبِرُوا يَا أُولِي الْأَبْصَارِ",
+   "okunus": "fa'tebirû yâ üli'l-ebsâr",
+   "anlam": "Ey akıl sahipleri! Ders alın",
+   "aciklama": "İ'tebirû, VIII. kalıptan emirdir: ders alın, ibret alın. Kökünde bir yandan öbür yana geçmek anlamı vardır; ibret de görülenden, onun öğrettiği anlama geçmektir. Türkçedeki ibret, itibar, tabir ve ibare bu köktendir. Ebsâr, 'görme' anlamındaki basar kelimesinin çoğuludur; burada gördüğünden anlam çıkarmayı anlatır, meal bu yüzden 'akıl sahipleri' der. Basiret aynı köktendir.",
+   "akilda": "İ'tebirû: ibret alın; ebsâr: görüşler, basiret.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-duleten",
+   "tur": "deyim",
+   "ornek": "59:7",
+   "kelimeler": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "ad": "dûleten beyne'l-ağniyâi minküm",
+   "ar": "كَيْ لَا يَكُونَ دُولَةً بَيْنَ الْأَغْنِيَاءِ مِنْكُمْ",
+   "okunus": "key lâ yekûne dûleten beyne'l-ağniyâi minküm",
+   "anlam": "ta ki içinizdeki zenginler arasında elden ele dolaşan bir devlet olmasın",
+   "aciklama": "Key amaç bildirir ve ardından gelen fiilin sonunu üstün yapar: yekûne. Lâ ile birlikte 'olmasın diye' anlamı çıkar. Dûle, elden ele dolaşan şey demektir; tedavül ve devlet kelimeleri bu köktendir. Beyne 'arasında' anlamında bir zarftır. Ağniyâ, 'zengin' anlamındaki ğanî kelimesinin çoğuludur. Minküm 'sizden' demektir: içinizdeki zenginler.",
+   "akilda": "Dûle: elden ele dolaşan; ağniyâ: zenginler.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-isar",
+   "tur": "deyim",
+   "ornek": "59:9",
+   "kelimeler": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "ad": "ve yü'sirûne alâ enfüsihim",
+   "ar": "وَيُؤْثِرُونَ عَلَىٰ أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ",
+   "okunus": "ve yü'sirûne alâ enfüsihim ve lev kâne bihim hasâsah",
+   "anlam": "kendileri zaruret içinde bulunsalar bile onları kendilerinden önde tutarlar",
+   "aciklama": "Yü'sirûne, IV. kalıptan 'tercih ederler, önde tutarlar' demektir. Bu fiilin masdarı olan îsâr, dilimizde başkasını kendinden önde tutmak anlamında kullanılır. Alâ enfüsihim 'kendilerine karşı' demektir: tercih, kendi nefislerine karşı yapılır. Enfüs, nefsin çoğuludur. Ve lev 'olsa bile' anlamını verir. Hasâsa ihtiyaç ve darlık demektir.",
+   "akilda": "Îsâr: kendisi muhtaçken bile başkasını önde tutmak.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-kulub-setta",
+   "tur": "deyim",
+   "ornek": "59:14",
+   "kelimeler": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "ad": "cemî'an ve kulûbühüm şettâ",
+   "ar": "تَحْسَبُهُمْ جَمِيعًا وَقُلُوبُهُمْ شَتَّىٰ",
+   "okunus": "tahsebühüm cemî'an ve kulûbühüm şettâ",
+   "anlam": "onları birlik sanırsın, oysa kalbleri birbirinden ayrıdır",
+   "aciklama": "Tahsebü 'sanırsın' demektir ve iki nesne alır: kimi ve ne olarak. Cemî'an 'toplu, hep birlikte' anlamındadır; cemaat, cemiyet ve cami aynı köktendir. Kulûb kalbin çoğuludur. Şettâ 'dağınık, ayrı ayrı' demektir; uzun â ile bittiği için sonundaki hareke görünmez. Ve bağlacı burada 'oysa' anlamını verir: görünüş birdir, kalpler ayrıdır.",
+   "akilda": "Cemî'an: toplu; şettâ: ayrı ayrı.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-kaddemet-ligad",
+   "tur": "deyim",
+   "ornek": "59:18",
+   "kelimeler": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ad": "mâ kaddemet li-ğad",
+   "ar": "وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ",
+   "okunus": "veltenzur nefsün mâ kaddemet li-ğad",
+   "anlam": "herkes yarına ne hazırladığına baksın",
+   "aciklama": "Tenzur 'bakar' demektir; önündeki li- onu üçüncü şahsa emir yapar: baksın. Ve gelince bu lam sükûnla okunur: veltenzur. Nazar ve manzara aynı köktendir. Nefs burada 'kişi' demektir ve dişil sayıldığı için fiiller te ile gelir. Kaddemet, II. kalıptan 'önceden gönderdi' demektir; takdim ve mukaddime bu köktendir. Ğad 'yarın' anlamındadır.",
+   "akilda": "Kaddemet: önceden gönderdi; ğad: yarın.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-bari-musavvir",
+   "tur": "deyim",
+   "ornek": "59:24",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "el-hâliku'l-bâriü'l-musavvir",
+   "ar": "هُوَ اللَّهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ",
+   "okunus": "hüve'llâhu'l-hâliku'l-bâriü'l-musavvir",
+   "anlam": "O, vareden, güzel yaratan, yarattıklarına şekil veren … Allah'tır",
+   "aciklama": "Üç ad da yapan kalıbındadır. Hâlik yaratan, var eden demektir; mahluk ve hilkat aynı köktendir. Bâri' de yaratma anlamı taşır; meal onu 'güzel yaratan' diye karşılar. Musavvir, II. kalıptan 'şekil veren' demektir; suret, tasvir ve tasavvur aynı köktendir. Hepsi el- takısı alır ve sonları aynı harekededir, çünkü hepsi Allah ismini niteler.",
+   "akilda": "Hâlik var eden, bâri' güzel yaratan, musavvir şekil veren.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-iyya",
+   "tur": "dilbilgisi",
+   "ornek": "60:1",
+   "kelimeler": [
+    18,
+    19,
+    20
+   ],
+   "ad": "Ayrı yazılan nesne zamiri: iyyâküm",
+   "ar": "يُخْرِجُونَ الرَّسُولَ وَإِيَّاكُمْ",
+   "okunus": "yuhricûne'r-resûle ve iyyâküm",
+   "anlam": "sizi ve Peygamberi yurdunuzdan çıkarıyorlar",
+   "aciklama": "Nesne olan zamir çoğunlukla fiile bitişir: yuhricûneküm, sizi çıkarıyorlar. Bitişemeyeceği yerde ise iyyâ ile ayrı yazılır. Burada araya resûl kelimesi ve bağlaç girdiği için 'sizi' anlamı iyyâküm ile verilmiştir. Zamir fiilden öne alınınca da bu biçim kullanılır; Fâtiha'daki iyyâke na'büdü, 'yalnız Sana kulluk ederiz' böyledir. Sondaki ek kişiyi gösterir: iyyâke seni, iyyâküm sizi, iyyâhüm onları.",
+   "akilda": "Fiile bitişemeyen nesne zamiri iyyâ ile yazılır: iyyâküm, sizi.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ileyke-enebna",
+   "tur": "deyim",
+   "ornek": "60:4",
+   "kelimeler": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+   ],
+   "ad": "aleyke tevekkelnâ ve ileyke enebnâ",
+   "ar": "رَبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ",
+   "okunus": "rabbenâ aleyke tevekkelnâ ve ileyke enebnâ ve ileyke'l-masîr",
+   "anlam": "Rabbimiz! Sana güvendik, Sana yöneldik; dönüş Sanadır",
+   "aciklama": "Tevekkelnâ, V. kalıptan 'güvendik, dayandık' demektir; tevekkül ve vekil aynı köktendir. Enebnâ, IV. kalıptan 'yöneldik, gönülden döndük' anlamındadır; masdarı inâbedir. Aleyke ve ileyke fiillerden önce geldiği için 'yalnız Sana' vurgusunu verir. Son cümlede fiil yoktur: ileyke haberdir ve öne alınmıştır, masîr ise 'varış, dönüş' demektir.",
+   "akilda": "Tevekkelnâ: güvendik; enebnâ: yöneldik.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-teberruhum",
+   "tur": "deyim",
+   "ornek": "60:8",
+   "kelimeler": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "ad": "en teberrûhüm ve tuksitû ileyhim",
+   "ar": "أَنْ تَبَرُّوهُمْ وَتُقْسِطُوا إِلَيْهِمْ إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ",
+   "okunus": "en teberrûhüm ve tuksitû ileyhim, inna'llâhe yühibbü'l-muksitîn",
+   "anlam": "iyilik yapmanızı ve onlara karşı adil davranmanızı … doğrusu Allah adil olanları sever",
+   "aciklama": "Teberrû 'iyilik edersiniz' demektir; iyilik anlamındaki birr aynı köktendir. Tuksitû, IV. kalıptan 'adil davranırsınız' anlamındadır; kıst adalet, muksit ise adil davranan kimsedir. En edatı iki fiilin de sonundaki nunu düşürür ve onları 'iyilik yapmanız, adil davranmanız' diye isimleştirir. Muksitîn çoğuldur ve sevme fiilinin nesnesidir.",
+   "akilda": "Birr: iyilik; kıst: adalet; muksit: adil davranan.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-lime-tekulune",
+   "tur": "deyim",
+   "ornek": "61:2",
+   "kelimeler": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "lime tekûlûne mâ lâ tef'alûn",
+   "ar": "لِمَ تَقُولُونَ مَا لَا تَفْعَلُونَ",
+   "okunus": "lime tekûlûne mâ lâ tef'alûn",
+   "anlam": "Yapmayacağınız şeyi niçin söylersiniz",
+   "aciklama": "Lime 'niçin' demektir; soru burada bilgi almak için değil, uyarmak içindir. Tekûlûne 'söylersiniz' demektir; söz anlamındaki kavl aynı köktendir. Mâ 'şey' anlamında ilgi zamiridir ve söylenen şeyi gösterir. Lâ tef'alûn 'yapmazsınız' demektir; Türkçedeki fiil, faal ve faaliyet bu köktendir. İki fiil karşı karşıyadır: söylemek ve yapmak.",
+   "akilda": "Kavl: söz; fi'l: iş. Söylenen, yapılanla bir olmalıdır.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-nasr-fethun-karib",
+   "tur": "deyim",
+   "ornek": "61:13",
+   "kelimeler": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ad": "nasrun mina'llâhi ve fethun karîb",
+   "ar": "نَصْرٌ مِنَ اللَّهِ وَفَتْحٌ قَرِيبٌ",
+   "okunus": "nasrun mina'llâhi ve fethun karîb",
+   "anlam": "Allah katından bir yardım ve yakın bir zafer",
+   "aciklama": "Nasr yardım demektir; ensar, nusret ve mansur aynı köktendir. Mina'llâhi, yardımın kimden geldiğini bildirir. Feth asıl anlamıyla açmaktır; bir yeri almak ve zafer için de kullanılır. Fetih, fatih ve miftah bu köktendir. Karîb 'yakın' demektir; akraba ve kurban aynı köktendir. Karîb sıfattır ve nitelediği fethe uyar: ikisi de belirsizdir ve sonları aynı harekededir.",
+   "akilda": "Nasr: yardım; feth: açma, zafer; karîb: yakın.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-yahmilu-esfara",
+   "tur": "deyim",
+   "ornek": "62:5",
+   "kelimeler": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "ad": "yahmilü esfârâ",
+   "ar": "كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا",
+   "okunus": "ke-meseli'l-himâri yahmilü esfârâ",
+   "anlam": "sırtına kitap yüklenmiş merkebin durumu gibidir",
+   "aciklama": "Ke 'gibi', mesel 'durum' demektir. Himâr merkeptir. Yahmilü 'taşır' anlamındadır; hamal, hamile ve tahammül aynı köktendir. Esfâr, 'kitap' anlamındaki sifr kelimesinin çoğuludur. Ayette, kendilerine Tevrat verilenler için kullanılan hummilû 'kendilerine yükletildi' ve lem yahmilûhâ 'onu taşımadılar' fiilleri de aynı köktendir; benzetme bu taşıma anlamı üzerine kurulur.",
+   "akilda": "Yahmilü: taşır; esfâr: kitaplar.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-yevmul-cumua",
+   "tur": "deyim",
+   "ornek": "62:9",
+   "kelimeler": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "ad": "nûdiye li's-salâti min yevmi'l-cumu'ah",
+   "ar": "إِذَا نُودِيَ لِلصَّلَاةِ مِنْ يَوْمِ الْجُمُعَةِ فَاسْعَوْا إِلَىٰ ذِكْرِ اللَّهِ",
+   "okunus": "izâ nûdiye li's-salâti min yevmi'l-cumu'ati fe's'av ilâ zikri'llâh",
+   "anlam": "Cuma günü namaz için ezan okunduğu zaman Allah'ı anmaya koşun",
+   "aciklama": "Nûdiye, III. kalıptan edilgen bir fiildir: çağrı yapıldı, yani ezan okundu. Nida ve münadi aynı köktendir. Cumu'a, toplanma anlamındaki kökten gelir; cemaat, cami ve cemiyet de bu köktendir. Fe's'av 'koşun, yönelin' emridir; çalışıp çabalamak anlamındaki sa'y ile mesai aynı köktendir. Min edatı burada '-de' anlamını verir: cuma gününde. Zikr, anmaktır.",
+   "akilda": "Nûdiye: çağrı yapıldı; fe's'av: koşun, yönelin.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-la-tulhikum",
+   "tur": "deyim",
+   "ornek": "63:9",
+   "kelimeler": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ad": "lâ tülhiküm emvâlüküm ve lâ evlâdüküm",
+   "ar": "لَا تُلْهِكُمْ أَمْوَالُكُمْ وَلَا أَوْلَادُكُمْ عَنْ ذِكْرِ اللَّهِ",
+   "okunus": "lâ tülhiküm emvâlüküm ve lâ evlâdüküm an zikri'llâh",
+   "anlam": "Sizi, mallarınız ve çocuklarınız Allah'ı anmaktan alıkoymasın",
+   "aciklama": "Tülhî, IV. kalıptan 'oyalar, alıkoyar' demektir; eğlence anlamındaki lehv aynı köktendir. Lâ burada yasak bildirir, bu yüzden fiilin sonundaki î düşer: lâ tülhi. Yasak üçüncü şahsadır: sizi oyalamasın. Emvâl malın, evlâd ise çocuk anlamındaki veledin çoğuludur. Özne kırık çoğul olduğu için fiil dişil tekil biçimdedir. An edatı '-den' anlamını verir.",
+   "akilda": "Tülhî: oyalar, alıkoyar; lehv: oyalanma.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-yevmut-tegabun",
+   "tur": "deyim",
+   "ornek": "64:9",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ad": "zâlike yevmü't-teğâbün",
+   "ar": "يَوْمَ يَجْمَعُكُمْ لِيَوْمِ الْجَمْعِ ذَٰلِكَ يَوْمُ التَّغَابُنِ",
+   "okunus": "yevme yecme'uküm li-yevmi'l-cem'i zâlike yevmü't-teğâbün",
+   "anlam": "Toplanma günü için, sizi bir araya getirdiği zaman, işte o, kimin aldandığının ortaya çıkacağı gündür",
+   "aciklama": "Cem' toplamak demektir; yevmü'l-cem' toplanma günüdür ve 'sizi toplar' anlamındaki yecme'uküm ile aynı köktendir. Teğâbün, VI. kalıptan bir masdardır; ğabn alışverişte aldanmak demektir ve Türkçeye gabin biçiminde geçmiştir. Meal bu kelimeyi 'kimin aldandığının ortaya çıkması' diye açıklar. Sure de adını bu kelimeden alır.",
+   "akilda": "Cem': toplama; teğâbün: aldanışın ortaya çıkması.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-mestetatum",
+   "tur": "deyim",
+   "ornek": "64:16",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "fe'tteku'llâhe me'steta'tüm",
+   "ar": "فَاتَّقُوا اللَّهَ مَا اسْتَطَعْتُمْ",
+   "okunus": "fe'tteku'llâhe me'steta'tüm",
+   "anlam": "Allah'a karşı gelmekten gücünüzün yettiği kadar sakının",
+   "aciklama": "İttekû 'sakının' emridir; takva ve muttaki aynı köktendir. Baştaki fe 'öyleyse' anlamını verir. İsteta'tüm, X. kalıptan 'gücünüz yetti' demektir; itaat aynı köktendir. Fiilin önündeki mâ burada 'şey' değildir, süre ve ölçü bildirir: gücünüz yettiği sürece, gücünüzün yettiği kadar. Mâ ile fiil birleşince uzun â okunmaz, doğrudan sîn harfine geçilir.",
+   "akilda": "Me'steta'tüm: gücünüzün yettiği kadar.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-sart-iki-cezm",
+   "tur": "dilbilgisi",
+   "ornek": "65:2",
+   "kelimeler": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "ad": "Şartın iki fiili: yettekı, yec'al",
+   "ar": "وَمَنْ يَتَّقِ اللَّهَ يَجْعَلْ لَهُ مَخْرَجًا",
+   "okunus": "ve men yettekı'llâhe yec'al lehû mahracâ",
+   "anlam": "Allah, kendisine karşı gelmekten sakınan kimseye kurtuluş yolu sağlar",
+   "aciklama": "Şart cümlesi iki parçadır: şart ve cevabı. İkisi de muzâri fiilse çoğunlukla ikisi de meczûm olur ve araya fe girmez. Burada şart fiili yettekî, sonundaki î düşerek yettekı olur; cevap fiili yec'alü ise sükûnla biter: yec'al. Cevap isim cümlesi olunca başına fe gelir; sonraki ayetteki fe-hüve hasbüh, 'O ona yeter' böyledir. Mahrac çıkış yeri demektir; ihraç ve hariç aynı köktendir.",
+   "akilda": "Burada şart da cevabı da meczûmdur: yettekı, yec'al.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-zu-seatin",
+   "tur": "deyim",
+   "ornek": "65:7",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "li-yünfik zû se'atin",
+   "ar": "لِيُنْفِقْ ذُو سَعَةٍ مِنْ سَعَتِهِ",
+   "okunus": "li-yünfik zû se'atin min se'atih",
+   "anlam": "Varlıklı olan kimse, nafakayı varlığına göre versin",
+   "aciklama": "Yünfik 'harcar, nafaka verir' demektir; başındaki li- onu üçüncü şahsa emir yapar ve sonunu sükûnlu kılar: versin. Nafaka ve infak aynı köktendir. Zû 'sahip' demektir ve ardından gelen isimle tamlama kurar: zû se'a, varlık sahibi. Se'a genişlik ve bolluk anlamındadır; vüsat ve tevsi aynı köktendir. Min edatı harcamanın neye göre yapılacağını gösterir: kendi varlığından.",
+   "akilda": "Li-yünfik: nafaka versin; zû se'a: varlık sahibi.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-kalpler-cogul",
+   "tur": "dilbilgisi",
+   "ornek": "66:4",
+   "kelimeler": [
+    5,
+    6,
+    7
+   ],
+   "ad": "İki kişinin kalpleri: kulûbükümâ",
+   "ar": "فَقَدْ صَغَتْ قُلُوبُكُمَا",
+   "okunus": "fe-kad sağat kulûbükümâ",
+   "anlam": "kaymış olan kalpleriniz",
+   "aciklama": "Sondaki kümâ ikil zamirdir: ikinizin. İki kişinin iki kalbi olduğu hâlde isim ikil değil, çoğul gelmiştir: kulûb. Arapçada her kişide bir tane bulunan bir uzuv iki kişiye eklendiğinde çoğul kullanmak yaygındır; böylece iki ikil eki art arda gelmez. Türkçeye 'ikinizin kalpleri' diye çevrilir. Sağat 'kaydı, eğildi' demektir; özne kırık çoğul olduğu için fiil dişil tekildir.",
+   "akilda": "İkil zamir, çoğul isim: kulûbükümâ, ikinizin kalpleri.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-tek-harf-emir",
+   "tur": "dilbilgisi",
+   "ornek": "66:6",
+   "kelimeler": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "ad": "Tek harfe inen emir: kı, kû",
+   "ar": "قُوا أَنْفُسَكُمْ وَأَهْلِيكُمْ نَارًا",
+   "okunus": "kû enfüseküm ve ehlîküm nârâ",
+   "anlam": "Kendinizi ve çoluk çocuğunuzu cehennem ateşinden koruyun",
+   "aciklama": "Vekâ 'korudu' fiilinin kökü vav, kaf ve ye harfleridir. Muzârisi yekîdir; baştaki vav düşmüştür. Emir yapılırken sondaki ye de düşer ve geriye tek harf kalır: kı, koru. Çoğulu kûdur: koruyun. Namazda okunan kınâ azâbe'n-nâr duasında da bu emir vardır. Takva ve muttaki aynı köktendir. Fiil iki nesne alır: kimi ve neden; bu yüzden nâr kelimesinin sonu da üstünlüdür.",
+   "akilda": "Kı: koru; kû: koruyun.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-tevbeten-nasuha",
+   "tur": "deyim",
+   "ornek": "66:8",
+   "kelimeler": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "tevbeten nasûhâ",
+   "ar": "تُوبُوا إِلَى اللَّهِ تَوْبَةً نَصُوحًا",
+   "okunus": "tûbû ila'llâhi tevbeten nasûhâ",
+   "anlam": "Yürekten tevbe ederek Allah'a dönün",
+   "aciklama": "Tûbû 'dönün, tevbe edin' emridir. Tevbeten aynı kökten gelen masdardır; fiili pekiştirir ve ardından gelen sıfatla dönüşün nasıl olduğunu söyler. Nasûh 'içten, katıksız' demektir; nasihat aynı köktendir. Bu kalıptaki sıfat eril ve dişil isimle aynı biçimde kullanılabilir; bu yüzden dişil olan tevbenin yanında dişillik eki almaz. Nasuh tövbesi sözü buradan gelir.",
+   "akilda": "Tevbeten nasûhâ: içten, yürekten tevbe.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ibni-li",
+   "tur": "deyim",
+   "ornek": "66:11",
+   "kelimeler": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "ad": "rabbi'bni lî indeke beyten",
+   "ar": "رَبِّ ابْنِ لِي عِنْدَكَ بَيْتًا فِي الْجَنَّةِ",
+   "okunus": "rabbi'bni lî indeke beyten fi'l-cenneh",
+   "anlam": "Rabbim! Katından bana cennette bir ev yap",
+   "aciklama": "Rabbi 'Rabbim' demektir; seslenme edatı ve sondaki î söylenmemiştir. İbni 'yap, kur' emridir ve sonundaki î düşmüştür; bina, bani ve bünye aynı köktendir. 'Oğul' anlamındaki ibn kelimesine benzer, ama burada fiildir. Lî 'bana', indeke 'katında' demektir. Beyt evdir ve yapılacak şeyi bildiren nesnedir. Fi'l-cenneh, evin nerede istendiğini söyler.",
+   "akilda": "İbni lî: bana yap; indeke: katında.",
+   "kaynak": "gramer"
   }
  ]
 }

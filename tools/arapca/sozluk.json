@@ -12790,5 +12790,74 @@
   "akraba": [
    "fevt"
   ]
+ },
+ "V:كُبِتَ": {
+  "anlam": "alçaltılmak, hor ve perişan edilmek"
+ },
+ "N:إِطْعام": {
+  "anlam": "yemek yedirme, doyurma",
+  "akraba": [
+   "taam"
+  ]
+ },
+ "V:حَيَّ": {
+  "anlam": "selamlamak, selam vermek",
+  "akraba": [
+   "tahiyyat",
+   "hayat",
+   "ihya"
+  ],
+  "not": "Namazda okunan Tahiyyat duasının adı da bu köktendir."
+ },
+ "V:تَناجَيْ": {
+  "anlam": "gizlice konuşmak, fısıldaşmak",
+  "akraba": [
+   "münacat"
+  ]
+ },
+ "N:بارِئ": {
+  "anlam": "yaratan, güzel yaratan",
+  "not": "Allah'ın güzel adlarındandır."
+ },
+ "V:انفَضُّ": {
+  "anlam": "dağılmak, dağılıp gitmek"
+ },
+ "V:اسْتَغْنَى": {
+  "anlam": "muhtaç olmamak, ihtiyaç duymamak",
+  "akraba": [
+   "müstağni",
+   "istiğna",
+   "gani"
+  ]
+ },
+ "N:مَحِيض": {
+  "anlam": "ay hali, âdet görme",
+  "akraba": [
+   "hayız"
+  ]
+ },
+ "V:يُضارَّ": {
+  "anlam": "zarar vermek; edilgen biçimde: zarara uğratılmak",
+  "akraba": [
+   "zarar",
+   "muzır"
+  ]
+ },
+ "V:حاسَبْ": {
+  "anlam": "hesaba çekmek, hesap sormak",
+  "akraba": [
+   "hesap",
+   "muhasebe",
+   "muhasip"
+  ]
+ },
+ "N:وَقُود": {
+  "anlam": "yakıt, yakacak"
+ },
+ "V:أَنۢبَأَ": {
+  "anlam": "haber vermek, bildirmek",
+  "akraba": [
+   "nebi"
+  ]
  }
 }
