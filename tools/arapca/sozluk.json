@@ -8937,5 +8937,343 @@
    "mahzun",
    "hazin"
   ]
+ },
+ "N:سَوْء": {
+  "anlam": "kötülük; kötü",
+  "akraba": [
+   "suistimal",
+   "suikast",
+   "suizan"
+  ]
+ },
+ "N:دائِرَة": {
+  "anlam": "dönüp gelen bela, felaket; çember",
+  "akraba": [
+   "daire",
+   "devir",
+   "devre"
+  ],
+  "not": "Asıl anlamı dönen şey, çemberdir; ayette insanın başına dönüp gelen beladır."
+ },
+ "N:أَخْبار": {
+  "anlam": "haberler",
+  "akraba": [
+   "haber",
+   "muhabir",
+   "ihbar"
+  ],
+  "not": "Haber kelimesinin çoğuludur."
+ },
+ "N:مَغْرَم": {
+  "anlam": "angarya, zorla ödenen şey; ağır borç"
+ },
+ "N:سابِق": {
+  "anlam": "öne geçen, önde giden",
+  "akraba": [
+   "sabık",
+   "sabıka",
+   "müsabaka"
+  ]
+ },
+ "N:سَيِّئ": {
+  "anlam": "kötü, çirkin",
+  "akraba": [
+   "seyyie",
+   "suistimal"
+  ]
+ },
+ "N:سَكَن": {
+  "anlam": "güven ve huzur veren şey; barınak",
+  "akraba": [
+   "sükûnet",
+   "mesken",
+   "sakin"
+  ]
+ },
+ "V:اعْتَرَفُ": {
+  "anlam": "itiraf etmek, suçunu kabul etmek",
+  "akraba": [
+   "itiraf",
+   "irfan",
+   "maruf"
+  ]
+ },
+ "V:بَنَى": {
+  "anlam": "yapmak, bina kurmak",
+  "akraba": [
+   "bina"
+  ]
+ },
+ "N:بُنْيان": {
+  "anlam": "yapı, bina",
+  "akraba": [
+   "bina",
+   "bünye"
+  ]
+ },
+ "V:بايَعْ": {
+  "anlam": "alışveriş yapmak, sözleşmek; biat etmek",
+  "akraba": [
+   "biat",
+   "bayi"
+  ]
+ },
+ "V:أَسَّسَ": {
+  "anlam": "temelini atmak, kurmak",
+  "akraba": [
+   "esas",
+   "tesis",
+   "müessese"
+  ]
+ },
+ "N:حافِظ": {
+  "anlam": "koruyan, gözeten",
+  "akraba": [
+   "hafız",
+   "muhafaza",
+   "muhafız"
+  ]
+ },
+ "N:عابِد": {
+  "anlam": "ibadet eden, kulluk eden",
+  "akraba": [
+   "ibadet",
+   "mabet",
+   "abid"
+  ]
+ },
+ "V:زاغَ": {
+  "anlam": "kaymak, doğrudan sapmak"
+ },
+ "V:تَبَرَّأَ": {
+  "anlam": "uzak durmak, ilişiğini kesmek",
+  "akraba": [
+   "beri",
+   "beraat",
+   "ibra"
+  ]
+ },
+ "N:نَصَب": {
+  "anlam": "yorgunluk"
+ },
+ "V:يَطَأُ": {
+  "anlam": "ayak basmak, çiğnemek"
+ },
+ "V:يَغِيظُ": {
+  "anlam": "kızdırmak, öfkelendirmek",
+  "akraba": [
+   "gayz"
+  ]
+ },
+ "V:عَنِ": {
+  "anlam": "sıkıntıya düşmek, zorluk çekmek"
+ },
+ "V:أُعِيدُ": {
+  "anlam": "tekrarlamak; geri döndürmek",
+  "akraba": [
+   "iade",
+   "avdet",
+   "âdet"
+  ]
+ },
+ "V:قَدَّرَ": {
+  "anlam": "ölçüp düzenlemek, takdir etmek",
+  "akraba": [
+   "takdir",
+   "kader",
+   "miktar"
+  ]
+ },
+ "N:عَدَد": {
+  "anlam": "sayı",
+  "akraba": [
+   "adet",
+   "müteaddit"
+  ]
+ },
+ "N:عَجَب": {
+  "anlam": "şaşılacak şey, tuhaf",
+  "akraba": [
+   "acayip",
+   "acep",
+   "taaccüp"
+  ]
+ },
+ "V:يُدَبِّرُ": {
+  "anlam": "düzenlemek, yönetmek",
+  "akraba": [
+   "tedbir",
+   "müdebbir"
+  ]
+ },
+ "N:ضِياء": {
+  "anlam": "ışık, aydınlık",
+  "akraba": [
+   "ziya"
+  ],
+  "simge": "isik"
+ },
+ "V:عَجَّلَ": {
+  "anlam": "çabuklaştırmak, hemen vermek",
+  "akraba": [
+   "acele",
+   "acil",
+   "tacil"
+  ]
+ },
+ "V:أَدْرَى": {
+  "anlam": "bildirmek, haberdar etmek",
+  "akraba": [
+   "dirayet"
+  ]
+ },
+ "N:عُمُر": {
+  "anlam": "ömür, yaşanan süre",
+  "akraba": [
+   "ömür",
+   "imar",
+   "mamur"
+  ]
+ },
+ "N:مَوْج": {
+  "anlam": "dalga, dalgalar"
+ },
+ "V:سُيِّرَتْ": {
+  "anlam": "yürütmek, yol aldırmak",
+  "akraba": [
+   "seyir",
+   "seyyar"
+  ]
+ },
+ "N:حَصِيد": {
+  "anlam": "biçilmiş ekin",
+  "akraba": [
+   "hasat"
+  ],
+  "simge": "ekin"
+ },
+ "N:أَمْس": {
+  "anlam": "dün, bir gün önce"
+ },
+ "V:يَرْهَقُ": {
+  "anlam": "bürümek, kaplamak"
+ },
+ "N:عاصِم": {
+  "anlam": "koruyan, savunan",
+  "akraba": [
+   "masum",
+   "ismet"
+  ]
+ },
+ "N:مَتَى": {
+  "anlam": "ne zaman?"
+ },
+ "N:خُلْد": {
+  "anlam": "sonsuzluk, sürekli kalma"
+ },
+ "N:شِفاء": {
+  "anlam": "şifa, iyileşme",
+  "akraba": [
+   "şifa"
+  ]
+ },
+ "N:شَأْن": {
+  "anlam": "iş, durum, hâl",
+  "akraba": [
+   "şan"
+  ]
+ },
+ "N:تَبْدِيل": {
+  "anlam": "değiştirme, değişme",
+  "akraba": [
+   "tebdil",
+   "bedel",
+   "mübadele"
+  ]
+ },
+ "N:مُبْصِر": {
+  "anlam": "aydınlık, gösteren; gören",
+  "akraba": [
+   "basiret"
+  ]
+ },
+ "N:مُنذَر": {
+  "anlam": "uyarılan"
+ },
+ "V:أَجْمَعُ": {
+  "anlam": "birlikte karar vermek, elbirliği etmek",
+  "akraba": [
+   "icma",
+   "cemaat",
+   "cuma"
+  ]
+ },
+ "N:قِبْلَة": {
+  "anlam": "kıble, yönelinen yer; namazgâh",
+  "akraba": [
+   "kıble",
+   "mukabil",
+   "istikbal"
+  ]
+ },
+ "V:شَدَدْ": {
+  "anlam": "sıkmak, bağlamak; güçlendirmek",
+  "akraba": [
+   "şiddet",
+   "şedit"
+  ]
+ },
+ "V:يَتَبَوَّأُ": {
+  "anlam": "hazırlamak, yer edinmek, yerleşmek"
+ },
+ "N:مُلْقي": {
+  "anlam": "atan, ortaya koyan",
+  "akraba": [
+   "ilka"
+  ]
+ },
+ "N:دَعْوَة": {
+  "anlam": "dua, yalvarış; çağrı",
+  "akraba": [
+   "dua",
+   "davet",
+   "dava"
+  ]
+ },
+ "V:جاوَزَ": {
+  "anlam": "geçmek; geçirmek",
+  "akraba": [
+   "tecavüz",
+   "mütecaviz",
+   "caiz"
+  ]
+ },
+ "V:أُكْرِهَ": {
+  "anlam": "zorlamak",
+  "akraba": [
+   "ikrah",
+   "mekruh",
+   "kerih"
+  ]
+ },
+ "V:أَعْلَن": {
+  "anlam": "açığa vurmak, açıkça yapmak",
+  "akraba": [
+   "ilan",
+   "alenî"
+  ]
+ },
+ "N:ثِياب": {
+  "anlam": "elbiseler, giysiler",
+  "simge": "elbise",
+  "not": "Sevb (elbise) kelimesinin çoğuludur."
+ },
+ "N:رادّ": {
+  "anlam": "geri çeviren, engelleyen",
+  "akraba": [
+   "ret",
+   "reddiye",
+   "mürtet"
+  ]
  }
 }

@@ -4,7 +4,7 @@ Kur'an'ı mushaf sırasıyla, sayfa sayfa okurken Arapça öğreten uygulama. He
 geçen kelimeler, ekler, kalıplar, deyimler ve dil bilgisi konuları öğretilir; ardından aralıklı tekrar.
 Yayın adresi: https://hcguler.github.io/mektep/arapca/ · Plan: `docs/planlar/ayet-ayet-arapca.md`
 
-Yayında: başlangıç dersi, **1. cüz** (21 sayfa, Fâtiha ve Bakara 1–141) **2. cüz** (20 sayfa, Bakara 142–252) **3. cüz** (21 sayfa, Bakara 253 – Âl-i İmrân 100; 62. sayfa 3:92 ile başladığı için tamamı bu cüzdedir), **4. cüz** (19 sayfa, Âl-i İmrân 101 – Nisâ 23), **5. cüz** (20 sayfa, Nisâ 24–147) **6. cüz** (20 sayfa, Nisâ 148 – Mâide 83; 121. sayfa 5:78 ile başladığı için 5:82–83 de bu cüzdedir), **7. cüz** (20 sayfa, Mâide 84 – En'âm 110), **8. cüz** (20 sayfa, En'âm 111 – A'râf 87), **9. cüz** (20 sayfa, A‘râf 88 – Enfâl 40), **10. cüz** (20 sayfa, Enfâl 41 – Tevbe 93). Öteki cüzler "Hazırlanıyor".
+Yayında: başlangıç dersi, **1. cüz** (21 sayfa, Fâtiha ve Bakara 1–141) **2. cüz** (20 sayfa, Bakara 142–252) **3. cüz** (21 sayfa, Bakara 253 – Âl-i İmrân 100; 62. sayfa 3:92 ile başladığı için tamamı bu cüzdedir), **4. cüz** (19 sayfa, Âl-i İmrân 101 – Nisâ 23), **5. cüz** (20 sayfa, Nisâ 24–147) **6. cüz** (20 sayfa, Nisâ 148 – Mâide 83; 121. sayfa 5:78 ile başladığı için 5:82–83 de bu cüzdedir), **7. cüz** (20 sayfa, Mâide 84 – En'âm 110), **8. cüz** (20 sayfa, En'âm 111 – A'râf 87), **9. cüz** (20 sayfa, A‘râf 88 – Enfâl 40), **10. cüz** (20 sayfa, Enfâl 41 – Tevbe 93), **11. cüz** (20 sayfa, Tevbe 94 – Hûd 5). Öteki cüzler "Hazırlanıyor".
 
 ## Dosyalar
 
@@ -13,7 +13,7 @@ Yayında: başlangıç dersi, **1. cüz** (21 sayfa, Fâtiha ve Bakara 1–141) 
 | `index.html`, `arapca.css`, `arapca.js` | Uygulama (ekranlar, kıraat oynatıcısı, aralıklı tekrar, alıştırmalar). Derleme adımı yoktur. |
 | `simgeler.js` | Somut kelimeler için elle çizilmiş çizgi simgeler. |
 | `veri/indeks.json` | Bütün mushafın dizini: 604 sayfa → ilk/son ayet ve cüz, 30 cüz, sure adları. **Üretilir.** |
-| `veri/c01.json` … `veri/c10.json` | Cüz başına ders paketi: sayfalar, ayetler (metin, okunuş, meal, kelimeler, kelime zamanlaması), sözlük, ögeler. **Üretilir.** |
+| `veri/c01.json` … `veri/c11.json` | Cüz başına ders paketi: sayfalar, ayetler (metin, okunuş, meal, kelimeler, kelime zamanlaması), sözlük, ögeler. **Üretilir.** |
 
 Depo kökündeki `tools/` klasöründe:
 
@@ -39,7 +39,7 @@ Veri değişince: `node tools/arapca-uret.mjs`, ardından `node tools/arapca-anl
   (QUL kaynak 99). Kelime mealinin 1. cüzdeki 2.522 kelimesinden 656'sı bu uygulamada düzeltildi
   (`tools/arapca/duzeltmeler.json`); düzeltilen kelime, kelime panelinde belirtilir.
 - Kıraat ve kelime zamanlaması: Suûd eş-Şüreym, quran.com tilavet 10 (QUL kaynak 107). Ses dosyaları
-  `verses.quran.com` adresinden çalınır, önbelleğe alınmaz. 1. cüzün 148 ayetinin hepsinde, 2. cüzün 111 ayetinin 110, 3. cüzün 134 ayetinin 132, 4. cüzün 123 ayetinin 122, 5. cüzün 124 ayetinin 123, 6. cüzün 112 ayetinin 112, 7. cüzün 147 ayetinin 146, 8. cüzün 142 ayetinin 141, 9. cüzün 159 ayetinin 158, 10. cüzün 128 ayetinin 127 tanesinde zamanlama var.
+  `verses.quran.com` adresinden çalınır, önbelleğe alınmaz. 1. cüzün 148 ayetinin hepsinde, 2. cüzün 111 ayetinin 110, 3. cüzün 134 ayetinin 132, 4. cüzün 123 ayetinin 122, 5. cüzün 124 ayetinin 123, 6. cüzün 112 ayetinin 112, 7. cüzün 147 ayetinin 146, 8. cüzün 142 ayetinin 141, 9. cüzün 159 ayetinin 158, 10. cüzün 128 ayetinin 127, 11. cüzün 150 ayetinin 146 tanesinde zamanlama var.
 - Okunuş: transliterasyondan kural tabanlı Türkçe harflere çevrilir; yaklaşıktır.
 - Kelime anlamları: Râgıb el-İsfahânî, el-Müfredât; E. W. Lane, An Arabic-English Lexicon (anlam
   ayetteki Diyanet mealiyle karşılaştırılır).
@@ -68,8 +68,8 @@ Veri değişince: `node tools/arapca-uret.mjs`, ardından `node tools/arapca-anl
 
 ## Bilinen eksikler
 
-- 11–30. cüzler hazırlanmadı.
-- 2:240, 2:270, 2:286, 3:124, 4:37, 6:57, 6:145, 8:29 ve 8:61 ayetlerinde kelime zamanlaması yok (kaynakta eksik ya da kelime sayısı tutmuyor); o ayette kelime vurgusu ve kelime sesi gösterilmez.
+- 12–30. cüzler hazırlanmadı.
+- 2:240, 2:270, 2:286, 3:124, 4:37, 6:57, 6:145, 8:29, 8:61, 10:30, 10:41, 10:49 ve 10:59 ayetlerinde kelime zamanlaması yok (kaynakta eksik ya da kelime sayısı tutmuyor); o ayette kelime vurgusu ve kelime sesi gösterilmez.
 - Okunuş kural tabanlıdır; ses uyumu ve hemze yer yer eksiktir.
 - Kelime mealinin düzeltilmeyen kısmı QUL verisidir; yazarı ve telif bilgisi kaynakta belirtilmemiştir.
 - Gramer ve sözlük açıklamaları anılan klasik kaynakların yerleşik bilgisine dayanılarak yazıldı; satır
