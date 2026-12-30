@@ -8450,5 +8450,492 @@
   "akraba": [
    "mazi"
   ]
+ },
+ "V:فَشِلْ": {
+  "anlam": "yılmak, gevşemek; başarısızlığa düşmek"
+ },
+ "N:مَنام": {
+  "anlam": "uyku; rüya"
+ },
+ "N:قَوِيّ": {
+  "anlam": "güçlü, kuvvetli",
+  "akraba": [
+   "kuvvet",
+   "kavi",
+   "takviye"
+  ]
+ },
+ "N:دَأْب": {
+  "anlam": "gidiş, âdet, alışılmış tutum"
+ },
+ "N:رِئاء": {
+  "anlam": "gösteriş, başkaları görsün diye yapma",
+  "akraba": [
+   "riya",
+   "rüya",
+   "rey"
+  ]
+ },
+ "N:جار": {
+  "anlam": "yardımcı, koruyan; komşu",
+  "akraba": [
+   "civar",
+   "mücavir"
+  ]
+ },
+ "V:عاهَدَ": {
+  "anlam": "anlaşma yapmak, söz vermek",
+  "akraba": [
+   "ahit",
+   "muahede",
+   "taahhüt"
+  ]
+ },
+ "V:نَقَضَتْ": {
+  "anlam": "bozmak (sözü, anlaşmayı); çözmek",
+  "akraba": [
+   "nakız",
+   "tenakuz"
+  ],
+  "not": "Asıl anlamı örülmüş ya da bağlanmış bir şeyi çözmektir."
+ },
+ "N:خَيْل": {
+  "anlam": "atlar, at sürüsü; atlılar",
+  "not": "Topluluk adıdır; tek bir ata feres denir."
+ },
+ "V:يُعْجِزَ": {
+  "anlam": "aciz bırakmak; elinden kurtulmak",
+  "akraba": [
+   "aciz",
+   "acz",
+   "mucize"
+  ]
+ },
+ "N:خائِن": {
+  "anlam": "hain, güveni kötüye kullanan",
+  "akraba": [
+   "hain",
+   "hıyanet"
+  ]
+ },
+ "N:مِائَة": {
+  "anlam": "yüz (sayı)",
+  "not": "İkil biçimi mi'eteyn, iki yüz demektir."
+ },
+ "V:أَلَّفَ": {
+  "anlam": "uzlaştırmak, kaynaştırmak, ısındırmak",
+  "akraba": [
+   "ülfet",
+   "telif",
+   "müellif"
+  ]
+ },
+ "N:أَسِير": {
+  "anlam": "esir, tutsak",
+  "akraba": [
+   "esir",
+   "esaret"
+  ],
+  "not": "Ayette çoğul biçimi olan esrâ geçer."
+ },
+ "N:ضَعْف": {
+  "anlam": "zayıflık, güçsüzlük",
+  "akraba": [
+   "zaaf",
+   "zayıf",
+   "zafiyet"
+  ]
+ },
+ "N:حَجّ": {
+  "anlam": "hac, belirli günlerde Kâbe'yi ziyaret ibadeti",
+  "akraba": [
+   "hac",
+   "hacı"
+  ],
+  "not": "Asıl anlamı bir yere gitmeye niyet edip yönelmektir."
+ },
+ "V:يُنقَصُ": {
+  "anlam": "eksiltmek, eksik bırakmak",
+  "akraba": [
+   "noksan",
+   "nakıs",
+   "nakısa"
+  ]
+ },
+ "V:ظاهَرُ": {
+  "anlam": "arka çıkmak, birine karşı yardım etmek",
+  "akraba": [
+   "müzaheret",
+   "zahir"
+  ]
+ },
+ "V:يُجِيرُ": {
+  "anlam": "güven altına almak, korumak",
+  "akraba": [
+   "civar",
+   "mücavir"
+  ]
+ },
+ "N:إِمام": {
+  "anlam": "önder, kendisine uyulan",
+  "akraba": [
+   "imam",
+   "imamet",
+   "ümmet"
+  ],
+  "not": "Ayette çoğul biçimi olan eimme geçer."
+ },
+ "V:اسْتَقامُ": {
+  "anlam": "doğru davranmak, dosdoğru olmak",
+  "akraba": [
+   "istikamet",
+   "müstakim",
+   "kıyam"
+  ]
+ },
+ "N:إِخْراج": {
+  "anlam": "çıkarma, sürme",
+  "akraba": [
+   "ihraç",
+   "hariç",
+   "huruç"
+  ]
+ },
+ "V:يَرْقُبُ": {
+  "anlam": "gözetmek, saymak; beklemek",
+  "akraba": [
+   "rakip",
+   "murakabe",
+   "murakıp"
+  ]
+ },
+ "V:يُرْضُ": {
+  "anlam": "hoşnut etmek, razı etmek",
+  "akraba": [
+   "razı",
+   "rıza",
+   "tarziye"
+  ]
+ },
+ "V:عَمَرُ": {
+  "anlam": "onarmak, imar etmek, bayındır kılmak",
+  "akraba": [
+   "imar",
+   "tamir",
+   "mimar"
+  ]
+ },
+ "N:فائِز": {
+  "anlam": "kurtuluşa eren, kazanan"
+ },
+ "N:أَعْظَم": {
+  "anlam": "daha büyük, en büyük",
+  "akraba": [
+   "azamet",
+   "azami",
+   "muazzam"
+  ]
+ },
+ "N:مَسْكَن": {
+  "anlam": "ev, oturulan yer",
+  "akraba": [
+   "mesken",
+   "sakin",
+   "iskân"
+  ],
+  "simge": "ev",
+  "not": "Ayette çoğul biçimi olan mesâkin geçer."
+ },
+ "N:مُدْبِر": {
+  "anlam": "arkasını dönüp giden"
+ },
+ "V:ضاقَ": {
+  "anlam": "dar gelmek, daralmak",
+  "akraba": [
+   "tazyik",
+   "müzayaka"
+  ]
+ },
+ "N:سَكِينَة": {
+  "anlam": "güven, iç huzuru, gönül rahatlığı",
+  "akraba": [
+   "sükûnet",
+   "sakin",
+   "teskin"
+  ]
+ },
+ "V:اسْتَحَبُّ": {
+  "anlam": "tercih etmek, üstün tutmak; sevmek",
+  "akraba": [
+   "müstehap",
+   "muhabbet",
+   "habip"
+  ]
+ },
+ "N:جِهاد": {
+  "anlam": "cihat, Allah yolunda çaba harcama ve savaşma",
+  "akraba": [
+   "cihat",
+   "mücahit",
+   "cehit"
+  ]
+ },
+ "N:عَشِيرَت": {
+  "anlam": "akraba, yakın çevre, oymak",
+  "akraba": [
+   "aşiret",
+   "muaşeret"
+  ]
+ },
+ "N:أَحَبّ": {
+  "anlam": "daha sevgili, en sevgili",
+  "akraba": [
+   "muhabbet",
+   "habip",
+   "mahbup"
+  ]
+ },
+ "N:عام": {
+  "anlam": "yıl, sene"
+ },
+ "V:أَعْطَى": {
+  "anlam": "vermek",
+  "akraba": [
+   "ita",
+   "atıyye"
+  ]
+ },
+ "N:عِدَّة": {
+  "anlam": "sayı, belirli sayı",
+  "akraba": [
+   "adet",
+   "iddet",
+   "müteaddit"
+  ]
+ },
+ "V:أَظْهَرَ": {
+  "anlam": "üstün kılmak; açığa çıkarmak",
+  "akraba": [
+   "izhar",
+   "zahir",
+   "tezahür"
+  ]
+ },
+ "N:فِضَّة": {
+  "anlam": "gümüş"
+ },
+ "N:كافَّة": {
+  "anlam": "topyekûn, hep birden, bütünüyle",
+  "akraba": [
+   "kâffe"
+  ]
+ },
+ "N:قَيِّم": {
+  "anlam": "dosdoğru, eğriliği olmayan",
+  "akraba": [
+   "kayyım",
+   "istikamet",
+   "kıyam"
+  ]
+ },
+ "N:عَشَر": {
+  "anlam": "on (bileşik sayılarda)",
+  "akraba": [
+   "öşür",
+   "aşar",
+   "aşure"
+  ],
+  "not": "On iki sayısının ikinci parçasıdır."
+ },
+ "V:كَنَزْ": {
+  "anlam": "biriktirmek, yığıp saklamak"
+ },
+ "V:يَسْتَبْدِلْ": {
+  "anlam": "yerine başkasını getirmek, değiştirmek",
+  "akraba": [
+   "bedel",
+   "tebdil",
+   "mübadele"
+  ]
+ },
+ "N:عُلْيا": {
+  "anlam": "en yüce, en yüksek",
+  "akraba": [
+   "âli",
+   "ulvi",
+   "alâ"
+  ],
+  "not": "A'lâ kelimesinin dişil biçimidir."
+ },
+ "V:اسْتَأْذَنَ": {
+  "anlam": "izin istemek",
+  "akraba": [
+   "izin",
+   "mezun",
+   "istizan"
+  ]
+ },
+ "N:خِلال": {
+  "anlam": "ara, aralık",
+  "akraba": [
+   "halel",
+   "ihlal"
+  ]
+ },
+ "N:خُرُوج": {
+  "anlam": "çıkma, çıkış",
+  "akraba": [
+   "huruç",
+   "hariç",
+   "ihraç"
+  ]
+ },
+ "N:طَوْع": {
+  "anlam": "gönüllülük, isteyerek yapma",
+  "akraba": [
+   "itaat",
+   "muti"
+  ]
+ },
+ "N:نَفَقَة": {
+  "anlam": "harcanan şey, harcama",
+  "akraba": [
+   "nafaka",
+   "infak"
+  ]
+ },
+ "N:مُتَرَبِّص": {
+  "anlam": "bekleyen, gözleyen"
+ },
+ "V:زَهَقَ": {
+  "anlam": "çıkmak (can için); yok olup gitmek"
+ },
+ "N:مَلْجَإ": {
+  "anlam": "sığınak, sığınılacak yer",
+  "akraba": [
+   "melce",
+   "iltica",
+   "mülteci"
+  ]
+ },
+ "V:يَلْمِزُ": {
+  "anlam": "dil uzatmak, ayıplamak"
+ },
+ "N:راغِب": {
+  "anlam": "gönül bağlayan, isteyen",
+  "akraba": [
+   "rağbet"
+  ]
+ },
+ "N:سُورَة": {
+  "anlam": "sure, Kur'an'ın bölümlerinden her biri",
+  "akraba": [
+   "sure"
+  ]
+ },
+ "V:قَبَضْ": {
+  "anlam": "sıkı tutmak, kısmak; avuçlamak",
+  "akraba": [
+   "kabız",
+   "kabza",
+   "inkıbaz"
+  ]
+ },
+ "V:يَعْتَذِرُ": {
+  "anlam": "özür beyan etmek",
+  "akraba": [
+   "özür",
+   "mazeret",
+   "itizar"
+  ]
+ },
+ "N:مُنافِقَة": {
+  "anlam": "münafık kadın, ikiyüzlü kadın",
+  "akraba": [
+   "münafık",
+   "nifak"
+  ]
+ },
+ "N:مُخْرِج": {
+  "anlam": "çıkaran, ortaya koyan",
+  "akraba": [
+   "ihraç",
+   "hariç",
+   "huruç"
+  ]
+ },
+ "N:خَلاق": {
+  "anlam": "pay, hisse, nasip"
+ },
+ "N:مُؤْتَفِكَة": {
+  "anlam": "altüst olmuş şehir",
+  "not": "Ayette çoğul biçimi geçer."
+ },
+ "N:إِسْلام": {
+  "anlam": "müslüman olma, Allah'a teslim olma; İslam",
+  "akraba": [
+   "İslam",
+   "müslüman",
+   "teslim"
+  ]
+ },
+ "N:نِفاق": {
+  "anlam": "ikiyüzlülük, nifak",
+  "akraba": [
+   "nifak",
+   "münafık"
+  ]
+ },
+ "V:ضَحِكَتْ": {
+  "anlam": "gülmek",
+  "akraba": [
+   "mudhik"
+  ]
+ },
+ "N:قَبْر": {
+  "anlam": "kabir, mezar",
+  "akraba": [
+   "kabir",
+   "makber",
+   "kabristan"
+  ]
+ },
+ "V:بَكَتْ": {
+  "anlam": "ağlamak"
+ },
+ "N:مَقْعَد": {
+  "anlam": "oturma, oturup kalma; oturulan yer",
+  "akraba": [
+   "kaide",
+   "tekaüt"
+  ]
+ },
+ "N:مُخَلَّف": {
+  "anlam": "geri bırakılan, geride kalan",
+  "akraba": [
+   "halef",
+   "halife",
+   "muhalefet"
+  ]
+ },
+ "N:حَرّ": {
+  "anlam": "sıcak, sıcaklık",
+  "akraba": [
+   "hararet"
+  ]
+ },
+ "N:أَعْراب": {
+  "anlam": "bedeviler, çölde yaşayan Araplar",
+  "akraba": [
+   "Arap"
+  ]
+ },
+ "N:حَزَن": {
+  "anlam": "üzüntü, keder",
+  "akraba": [
+   "hüzün",
+   "mahzun",
+   "hazin"
+  ]
  }
 }
