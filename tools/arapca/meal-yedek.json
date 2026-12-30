@@ -12,10 +12,16 @@
   "12:81": "kayma: 12:83'ün meali yazılmış",
   "12:82": "kayma: 12:84'ün meali yazılmış",
   "12:83": "kayma: 12:84'ün meali yazılmış",
+  "13:11": "yazım hatası anlamı bozuyor: 'hami de' yerine 'hamide'",
   "20:115": "kayma: 20:116'nın meali yazılmış",
   "20:116": "kayma: 20:117–119'un meali yazılmış",
   "35:7": "eksik: ikinci yarısı yok",
   "42:29": "eksik: ikinci yarısı yok"
  },
- "duzelt": { "12:83": ["altadıp", "aldatıp"] }
+ "duzelt": {
+  "12:83": [
+   "altadıp",
+   "aldatıp"
+  ]
+ }
 }
