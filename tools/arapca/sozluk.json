@@ -10623,5 +10623,464 @@
    "akıbet",
    "takip"
   ]
+ },
+ "N:كَرَّة": {
+  "anlam": "yeniden galip gelme sırası; dönüş, tekrar",
+  "akraba": [
+   "tekrar",
+   "kere",
+   "mükerrer"
+  ]
+ },
+ "V:عَلا": {
+  "anlam": "büyüklenmek, kibirlenmek; yükselmek, üstün gelmek",
+  "akraba": [
+   "âli",
+   "ulvi",
+   "teali"
+  ]
+ },
+ "V:أَساءَ": {
+  "anlam": "kötülük etmek, kötü davranmak",
+  "akraba": [
+   "suistimal",
+   "suizan"
+  ]
+ },
+ "N:عُلُوّ": {
+  "anlam": "kibirlenme, büyüklenme; yücelik, yükseklik",
+  "akraba": [
+   "âli",
+   "ulvi",
+   "teali"
+  ]
+ },
+ "N:أَقْصا": {
+  "anlam": "en uzak",
+  "not": "Mescid-i Aksa adındaki kelimedir."
+ },
+ "N:مُتْرَف": {
+  "anlam": "bolluk içinde şımarmış, varlıklı kimse"
+ },
+ "N:أَقْوَم": {
+  "anlam": "en doğru, en düzgün",
+  "akraba": [
+   "kıyam",
+   "istikamet",
+   "müstakim"
+  ]
+ },
+ "N:مُبْصِرَة": {
+  "anlam": "aydınlık, gösteren; gözle görülen, apaçık",
+  "akraba": [
+   "basar",
+   "basiret"
+  ]
+ },
+ "N:سَعْي": {
+  "anlam": "çalışma, çaba; koşma",
+  "akraba": [
+   "mesai"
+  ],
+  "not": "Hacda Safa ile Merve arasındaki yürüyüşe de sa'y denir."
+ },
+ "N:أَوّاب": {
+  "anlam": "Allah'a çok yönelen, çok başvuran; tövbe eden"
+ },
+ "N:صَغِير": {
+  "anlam": "küçük, küçük yaşta olan",
+  "akraba": [
+   "asgari"
+  ]
+ },
+ "N:مَدْحُور": {
+  "anlam": "kovulmuş, uzaklaştırılmış"
+ },
+ "N:عاجِلَة": {
+  "anlam": "dünya hayatı; çabuk geçen, hemen gelen",
+  "akraba": [
+   "acele",
+   "acil"
+  ],
+  "not": "Ahiretin karşıtı olarak dünya hayatı için kullanılır."
+ },
+ "N:مَذْمُوم": {
+  "anlam": "yerilmiş, kınanmış",
+  "akraba": [
+   "zem"
+  ]
+ },
+ "N:أُفّ": {
+  "anlam": "öf",
+  "not": "Bıkkınlık ve hoşnutsuzluk bildiren sözdür."
+ },
+ "N:ذُلّ": {
+  "anlam": "alçak gönüllülük, boyun eğme; düşkünlük, aşağılanma",
+  "akraba": [
+   "zelil",
+   "zillet"
+  ]
+ },
+ "N:مَلُوم": {
+  "anlam": "kınanmış, ayıplanmış",
+  "akraba": [
+   "melamet"
+  ]
+ },
+ "N:مَسْئُول": {
+  "anlam": "sorumlu, sorulan",
+  "akraba": [
+   "mesul",
+   "sual",
+   "mesele"
+  ]
+ },
+ "V:خَرَقَ": {
+  "anlam": "delmek, yırtmak",
+  "akraba": [
+   "harika",
+   "harikulade"
+  ]
+ },
+ "V:وَزَنُ": {
+  "anlam": "tartmak",
+  "akraba": [
+   "vezin",
+   "mizan",
+   "muvazene"
+  ]
+ },
+ "N:عِظام": {
+  "anlam": "kemikler",
+  "not": "Kemik anlamındaki azm kelimesinin çoğuludur."
+ },
+ "N:نُفُور": {
+  "anlam": "nefret, ürküp uzaklaşma",
+  "akraba": [
+   "nefret"
+  ]
+ },
+ "N:حَدِيد": {
+  "anlam": "demir; keskin",
+  "akraba": [
+   "hiddet",
+   "had",
+   "hudut"
+  ]
+ },
+ "N:تَحْوِيل": {
+  "anlam": "değiştirme, başka yere çevirme",
+  "akraba": [
+   "tahvil",
+   "havale",
+   "tahavvül"
+  ]
+ },
+ "N:مَسْطُور": {
+  "anlam": "yazılmış, yazılı",
+  "akraba": [
+   "satır"
+  ]
+ },
+ "N:صَوْت": {
+  "anlam": "ses"
+ },
+ "V:يَسْتَفِزَّ": {
+  "anlam": "yerinden oynatmak, tedirgin etmek; sürüp çıkarmak"
+ },
+ "N:جانِب": {
+  "anlam": "yan, taraf",
+  "akraba": [
+   "canip",
+   "ecnebi"
+  ]
+ },
+ "N:حاصِب": {
+  "anlam": "taş savuran şiddetli rüzgar"
+ },
+ "N:فَتِيل": {
+  "anlam": "kıl kadar, en küçük miktar; ince lif",
+  "akraba": [
+   "fitil"
+  ],
+  "not": "Hurma çekirdeğinin yarığındaki ince liftir; en küçük miktarı anlatmak için söylenir."
+ },
+ "N:فَجْر": {
+  "anlam": "tan vakti, sabah",
+  "akraba": [
+   "fecir"
+  ]
+ },
+ "N:مُدْخَل": {
+  "anlam": "girdirme, giriş; girilecek yer",
+  "akraba": [
+   "dahil",
+   "methal",
+   "duhul"
+  ]
+ },
+ "N:خَسار": {
+  "anlam": "kayıp, ziyan",
+  "akraba": [
+   "hasar",
+   "hüsran"
+  ]
+ },
+ "N:ظَهِير": {
+  "anlam": "yardımcı, arka çıkan",
+  "akraba": [
+   "müzaheret"
+  ],
+  "not": "Sırt, arka anlamındaki zahr ile aynı köktendir."
+ },
+ "V:فُجِّرَتْ": {
+  "anlam": "fışkırtmak, yarıp akıtmak",
+  "akraba": [
+   "fecir"
+  ]
+ },
+ "N:كِسَف": {
+  "anlam": "parçalar",
+  "akraba": [
+   "küsuf"
+  ]
+ },
+ "N:كُفُور": {
+  "anlam": "nankörlük, inkâr",
+  "akraba": [
+   "küfür",
+   "kâfir",
+   "küfran"
+  ]
+ },
+ "V:تُسْقِطَ": {
+  "anlam": "düşürmek",
+  "akraba": [
+   "sukut",
+   "ıskat"
+  ]
+ },
+ "N:تِسْع": {
+  "anlam": "dokuz"
+ },
+ "N:مُهْتَد": {
+  "anlam": "doğru yolu bulan",
+  "akraba": [
+   "hidayet",
+   "mühtedi",
+   "hadi"
+  ]
+ },
+ "N:تَنزِيل": {
+  "anlam": "azar azar indirme; indirilen",
+  "akraba": [
+   "tenzil",
+   "nüzul",
+   "menzil"
+  ]
+ },
+ "V:نَزَلَ": {
+  "anlam": "inmek",
+  "akraba": [
+   "nüzul",
+   "menzil",
+   "tenzilat"
+  ]
+ },
+ "V:كَبِّرْ": {
+  "anlam": "büyüklemek, yüceltmek",
+  "akraba": [
+   "tekbir",
+   "kebir",
+   "kibir"
+  ]
+ },
+ "N:أَذْقان": {
+  "anlam": "çeneler",
+  "not": "Çene anlamındaki zekan kelimesinin çoğuludur."
+ },
+ "N:جاعِل": {
+  "anlam": "kılan, yapan"
+ },
+ "N:كَهْف": {
+  "anlam": "mağara",
+  "not": "Kehf suresi adını bu kelimeden alır."
+ },
+ "N:رَشَد": {
+  "anlam": "doğru olan, doğru yol",
+  "akraba": [
+   "rüşt",
+   "reşit",
+   "irşat"
+  ]
+ },
+ "N:أَمَد": {
+  "anlam": "süre, zaman aralığı"
+ },
+ "N:شِمال": {
+  "anlam": "sol, sol taraf",
+  "akraba": [
+   "şimal"
+  ]
+ },
+ "N:أَزْكَى": {
+  "anlam": "daha temiz, en temiz",
+  "akraba": [
+   "zekât",
+   "tezkiye"
+  ]
+ },
+ "N:فِرار": {
+  "anlam": "kaçma, kaçış",
+  "akraba": [
+   "firar",
+   "firari"
+  ]
+ },
+ "V:نُشِرَتْ": {
+  "anlam": "yaymak, açmak",
+  "akraba": [
+   "neşir",
+   "neşriyat",
+   "intişar"
+  ]
+ },
+ "N:خَمْسَة": {
+  "anlam": "beş",
+  "akraba": [
+   "hamse",
+   "humus"
+  ]
+ },
+ "N:مُبَدِّل": {
+  "anlam": "değiştiren",
+  "akraba": [
+   "bedel",
+   "tebdil",
+   "mübadele"
+  ]
+ },
+ "N:مُتَّكِئ": {
+  "anlam": "yaslanan"
+ },
+ "N:أَساوِر": {
+  "anlam": "bilezikler"
+ },
+ "N:أَرائِك": {
+  "anlam": "tahtlar, süslü divanlar",
+  "not": "Tekili erîke kelimesidir."
+ },
+ "V:حُلُّ": {
+  "anlam": "takı takmak, süslemek",
+  "akraba": [
+   "hilye"
+  ]
+ },
+ "N:إِسْتَبْرَق": {
+  "anlam": "kalın ipek kumaş"
+ },
+ "N:مُهْل": {
+  "anlam": "erimiş maden; yağ tortusu"
+ },
+ "N:سُندُس": {
+  "anlam": "ince ipek kumaş"
+ },
+ "N:نَفَر": {
+  "anlam": "adamlar, topluluk",
+  "akraba": [
+   "nefer"
+  ]
+ },
+ "N:خاوِيَة": {
+  "anlam": "çökmüş, altüst olmuş; bomboş"
+ },
+ "N:مُنتَصِر": {
+  "anlam": "kendini kurtaran, kendini savunan; galip gelen",
+  "akraba": [
+   "nusret",
+   "ensar"
+  ]
+ },
+ "N:مُقْتَدِر": {
+  "anlam": "gücü yeten, kudret sahibi",
+  "akraba": [
+   "muktedir",
+   "kudret",
+   "iktidar"
+  ]
+ },
+ "N:حُسْبان": {
+  "anlam": "gökten gelen felaket; hesap, ölçü",
+  "akraba": [
+   "hesap",
+   "muhasebe"
+  ]
+ },
+ "N:مُشْفِق": {
+  "anlam": "korkan, çekinen",
+  "akraba": [
+   "müşfik",
+   "şefkat"
+  ]
+ },
+ "N:صَفّ": {
+  "anlam": "sıra, dizi",
+  "akraba": [
+   "saf"
+  ]
+ },
+ "N:باقِيَة": {
+  "anlam": "kalıcı olan, geriye kalan",
+  "akraba": [
+   "baki",
+   "beka",
+   "bakiye"
+  ]
+ },
+ "N:مُضِلّ": {
+  "anlam": "saptıran, yoldan çıkaran",
+  "akraba": [
+   "dalalet"
+  ]
+ },
+ "N:فَتَى": {
+  "anlam": "genç, delikanlı",
+  "akraba": [
+   "fütüvvet"
+  ]
+ },
+ "V:انطَلَقَ": {
+  "anlam": "yola koyulmak, kalkıp gitmek",
+  "akraba": [
+   "mutlak",
+   "talak"
+  ]
+ },
+ "N:عُسْر": {
+  "anlam": "güçlük, zorluk"
+ },
+ "N:سَفِينَة": {
+  "anlam": "gemi",
+  "akraba": [
+   "sefine"
+  ]
+ },
+ "V:يُحْدِثُ": {
+  "anlam": "söz açmak, anlatmak; ortaya koymak",
+  "akraba": [
+   "hadis",
+   "hadise",
+   "ihdas"
+  ]
+ },
+ "V:يُرْهِقَ": {
+  "anlam": "gücünü aşan bir şey yüklemek, zorlamak; bürümek"
+ },
+ "N:نُكْر": {
+  "anlam": "pek kötü, yadırganan",
+  "akraba": [
+   "münker",
+   "inkâr"
+  ]
  }
 }
