@@ -15476,6 +15476,477 @@
    "aciklama": "Eyy 'hangi' diye sorar. Bi- edatı, inanılan şeyi gösterir: hangi söze? Hadîs burada 'söz' demektir; hadise kelimesi aynı köktendir. Ba'dehû kelime olarak 'ondan sonra' anlamına gelir; meal onu 'Kur'an'dan başka' diye verir. Yü'minûn, iman kökünden muzâri bir fiildir: inanırlar, inanacaklar.",
    "akilda": "Hadîs: söz; ba'dehû: ondan sonra.",
    "kaynak": "gramer"
+  },
+  {
+   "id": "g-amme",
+   "tur": "dilbilgisi",
+   "ornek": "78:1",
+   "kelimeler": [
+    1,
+    2
+   ],
+   "ad": "Neyi sorusu: an ve mâ birleşince amme",
+   "ar": "عَمَّ يَتَسَاءَلُونَ",
+   "okunus": "amme yetesâelûn",
+   "anlam": "Neyi soruşturuyorlar",
+   "aciklama": "Amme, iki kelimenin birleşmesidir: an edatı 'hakkında, -den', mâ ise 'ne' demektir. An'ın nûn harfi mîm harfine katılır; soru bildiren mâ, başına edat geldiği için sonundaki elifi düşürür. Böylece 'ne hakkında, neyi?' anlamı çıkar. Yetesâelûn, VI. kalıptandır ve karşılıklı olmayı bildirir: birbirlerine soruyorlar. Türkçedeki sual, mesele ve mesul aynı köktendir. Bu cüz, ilk kelimesinden dolayı Amme cüzü diye de anılır.",
+   "akilda": "Amme: ne hakkında, neyi? An ve mâ birleşmiştir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-kale-savaba",
+   "tur": "deyim",
+   "ornek": "78:38",
+   "kelimeler": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ad": "ezine lehü'r-rahmânü ve kâle savâbâ",
+   "ar": "إِلَّا مَنْ أَذِنَ لَهُ الرَّحْمَٰنُ وَقَالَ صَوَابًا",
+   "okunus": "illâ men ezine lehü'r-rahmânü ve kâle savâbâ",
+   "anlam": "Rahman olan Allah'ın izni olmadan … Konuştuğu zaman da doğruyu söyleyecektir",
+   "aciklama": "İllâ men, 'ancak o kimse ki' demektir ve önceki konuşamazlar sözünden bir istisna yapar. Ezine 'izin verdi' anlamındadır; Türkçedeki izin ve mezun kelimeleri bu köktendir. İzin verilen kişinin başına li- gelir: lehû, ona. Er-Rahmân izin verendir ve öznedir. Kâle 'söyledi', savâb 'doğru söz' demektir; isabet kelimesi aynı köktendir. İyiliğin karşılığı olan sevap ise başka bir köktendir.",
+   "akilda": "Ezine lehû: ona izin verdi; savâb: doğru.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-neha-nefs",
+   "tur": "deyim",
+   "ornek": "79:40",
+   "kelimeler": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "neha'n-nefse ani'l-hevâ",
+   "ar": "خَافَ مَقَامَ رَبِّهِ وَنَهَى النَّفْسَ عَنِ الْهَوَىٰ",
+   "okunus": "hâfe makâme rabbihî ve neha'n-nefse ani'l-hevâ",
+   "anlam": "Rabbinin azametinden korkup da kendini kötülükten alıkoymuşsa",
+   "aciklama": "Hâfe 'korktu', nehâ 'alıkoydu' demektir; Türkçedeki nehiy ikinci fiilin masdarıdır. Alıkonulan şeyin başına an gelir: hevâdan. Hevâ, nefsin isteği ve hevesidir; meal burada 'kötülük' der. Nefs ise kişinin kendisidir. Makâm, kıyam kökünden 'durulan yer' demektir; meal onu Rabbin azameti olarak verir. Makâm ve nefs nesne oldukları için üstünlüdür.",
+   "akilda": "Nehâ an: bir şeyden alıkoydu; hevâ: nefsin isteği.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-yefirru",
+   "tur": "deyim",
+   "ornek": "80:34",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "yevme yefirru'l-mer'ü",
+   "ar": "يَوْمَ يَفِرُّ الْمَرْءُ مِنْ أَخِيهِ",
+   "okunus": "yevme yefirru'l-mer'ü min ahîh",
+   "anlam": "O gün, kişi kardeşinden … kaçar",
+   "aciklama": "Yefirru 'kaçar' demektir; Türkçedeki firar ve firari bu köktendir. Kaçılan kişinin başına min gelir: kardeşinden. Eh 'kardeş' demektir ve beş isimden biridir; min edatından sonra yâ ile söylenir: ahî. Sondaki zamir 'onun' anlamını verir. Ayetin devamında anne, baba, eş ve oğullar da aynı zamirle sayılır. Mer' ise 'kişi' demektir.",
+   "akilda": "Yefirru min: birinden kaçar; firar bu köktendir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-iza-dizi",
+   "tur": "dilbilgisi",
+   "ornek": "81:1",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "İzâ dizisi: öne geçen isim, sona kalan cevap",
+   "ar": "إِذَا الشَّمْسُ كُوِّرَتْ",
+   "okunus": "ize'ş-şemsü küvvirat",
+   "anlam": "Güneş dürülüp ışığı kalmadığı zaman",
+   "aciklama": "İzâ, 'zaman' anlamında bir şart edatıdır. Burada hemen ardından isim gelmiş, fiil sona kalmıştır: güneş, dürüldüğü zaman. Böylece söz sırayla güneşe, yıldızlara, dağlara ve denizlere çevrilir. Fiillerin çoğu edilgendir: küvvirat 'dürüldü', süyyirat 'yürütüldü' demektir. Geçmiş zaman kipi, gelecekte olacağı kesin olan işleri anlatır. Bu cümlelerin ortak cevabı en sonda gelir: alimet nefsün, yani her can bilir.",
+   "akilda": "Art arda gelen izâ cümlelerinin cevabı en sonda söylenir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-infial",
+   "tur": "dilbilgisi",
+   "ornek": "82:1",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "VII. kalıp: infe'ale",
+   "ar": "إِذَا السَّمَاءُ انْفَطَرَتْ",
+   "okunus": "ize's-semâü'nfetarat",
+   "anlam": "Gök yarıldığı zaman",
+   "aciklama": "VII. kalıpta kökün başına in- eklenir: infe'ale. Bu kalıp nesne almaz; işin bir şeyin kendisinde gerçekleştiğini, onun bu işten etkilendiğini anlatır. Fatara 'yardı, yoktan yarattı', infetara ise 'yarıldı' demektir; Türkçedeki fıtrat aynı köktendir. Önceki sayfada yıldızlar için söylenen inkederat da bu kalıptandır. Sondaki -t, semâ kelimesi dişil sayıldığı için gelir. İnfitâr bu fiilin masdarıdır ve surenin adıdır.",
+   "akilda": "Fatara: yardı; infetara: yarıldı.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-rane",
+   "tur": "deyim",
+   "ornek": "83:14",
+   "kelimeler": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "râne alâ kulûbihim",
+   "ar": "رَانَ عَلَىٰ قُلُوبِهِمْ مَا كَانُوا يَكْسِبُونَ",
+   "okunus": "râne alâ kulûbihim mâ kânû yeksibûn",
+   "anlam": "onların kazandıkları kalplerini paslandırıp körletmiştir",
+   "aciklama": "Râne, 'pas gibi kapladı' demektir ve alâ ile kullanılır: kalplerinin üzerini kapladı. Kulûb, kalp kelimesinin çoğuludur. Yeksibûn 'kazanıyorlar' demektir; Türkçedeki kesp ve müktesep bu köktendir. Kânû ile birlikte sürekliliği anlatır: kazanıp durdukları. Cümlenin öznesi sonda gelen mâ sözüdür: kalpleri paslandıran, onların kazandıklarıdır.",
+   "akilda": "Râne: pas gibi kapladı; mâ kânû yeksibûn: kazanıp durdukları.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-kadih",
+   "tur": "deyim",
+   "ornek": "84:6",
+   "kelimeler": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "inneke kâdihun ilâ rabbik",
+   "ar": "إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَاقِيهِ",
+   "okunus": "inneke kâdihun ilâ rabbike kedhan fe-mülâkîh",
+   "anlam": "Sen Rabbine kavuşuncaya kadar çalışıp çabalarsın, sonunda O'na kavuşacaksın",
+   "aciklama": "Kâdih, 'çalışıp çabalayan' demektir ve yapan kalıbındadır. Kedhan aynı kökün masdarıdır; ardından gelerek anlamı güçlendirir: çok çabalarsın. Mülâkî, III. kalıptan 'kavuşan' demektir; Türkçedeki mülakat bu köktendir. Sonundaki zamir Rabbi gösterir: O'na kavuşan. Baştaki fe ise işin sonucunu bildirir: sonunda. İnneke 'şüphesiz sen' demektir ve söz ayetin başındaki insana yöneliktir.",
+   "akilda": "Kâdih: çabalayan; mülâkîh: O'na kavuşan.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-levh-mahfuz",
+   "tur": "deyim",
+   "ornek": "85:22",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "fî levhin mahfûz",
+   "ar": "فِي لَوْحٍ مَحْفُوظٍ",
+   "okunus": "fî levhin mahfûz",
+   "anlam": "Levhi Mahfuz'da bulunan",
+   "aciklama": "Levh, üzerine yazı yazılan düz yüzeydir; Türkçedeki levha aynı köktendir. Mahfûz, hıfz kökünden yapılan kalıbıdır: korunmuş. Hafız, hafıza ve muhafaza kelimeleri de bu köktendir. Fî 'içinde, -de' demektir. Önceki ayette anılan şanlı Kur'an'ın bulunduğu yer böyle bildirilir. Bu iki kelime Türkçede Levh-i Mahfuz tamlaması olarak kullanılır.",
+   "akilda": "Levh: levha; mahfûz: korunmuş.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-kavl-fasl",
+   "tur": "deyim",
+   "ornek": "86:13",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "innehû le-kavlün fasl",
+   "ar": "إِنَّهُ لَقَوْلٌ فَصْلٌ",
+   "okunus": "innehû le-kavlün fasl",
+   "anlam": "Doğrusu bu Kuran kesin bir sözdür",
+   "aciklama": "Kavl, 'söz' demektir; Türkçede kavil diye yaşar. Fasl ise ayırmaktır; burada 'hakkı batıldan ayıran, kesin' anlamıyla sözü niteler. Fasıl, fasıla ve mufassal kelimeleri aynı köktendir. Cümle hem inne hem de le- ile iki kez pekiştirilmiştir. Hemen ardından gelen hezl ise 'eğlence, şaka' demektir ve bunun karşıtı olarak söylenir: bu söz şaka değildir.",
+   "akilda": "Kavlün fasl: ayırt eden, kesin söz.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-muzekkir",
+   "tur": "deyim",
+   "ornek": "88:21",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "fe-zekkir innemâ ente müzekkir",
+   "ar": "فَذَكِّرْ إِنَّمَا أَنْتَ مُذَكِّرٌ",
+   "okunus": "fe-zekkir innemâ ente müzekkir",
+   "anlam": "Sen öğüt ver! Esasen sen sadece bir öğütçüsün",
+   "aciklama": "Zekkir, zikir kökünün II. kalıbından emirdir: hatırlat, öğüt ver. Müzekkir aynı kalıbın yapanıdır: hatırlatan, öğüt veren. Türkçedeki zikir, tezkere ve müzakere de bu köktendir. İnnemâ sözü sınırlar: sen yalnızca bir öğütçüsün. Sonraki ayet bunu tamamlar ve onlara zor kullanacak biri olmadığını söyler. Baştaki fe, 'öyleyse' anlamıyla önceki sözlere bağlar.",
+   "akilda": "Zekkir: öğüt ver; müzekkir: öğüt veren.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-mirsad",
+   "tur": "deyim",
+   "ornek": "89:14",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "inne rabbeke le-bi'l-mirsâd",
+   "ar": "إِنَّ رَبَّكَ لَبِالْمِرْصَادِ",
+   "okunus": "inne rabbeke le-bi'l-mirsâd",
+   "anlam": "Doğrusu Rabbin hep gözetlemektedir",
+   "aciklama": "Mirsâd, 'gözetleme yeri' demektir; rasat, rasathane ve tarassut kelimeleri aynı köktendir. Başındaki bi- burada '-de' anlamı verir. Meal bu sözü 'hep gözetlemektedir' diye açıklar: Rabbin hiçbir şeyi gözden kaçırmaz. İnne ve le- birlikte cümleyi iki kez pekiştirir. Rabbeke 'senin Rabbin' demektir ve inne'den sonra geldiği için üstünlüdür.",
+   "akilda": "Mirsâd: gözetleme yeri; rasat aynı köktendir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-radiye-merdiyye",
+   "tur": "deyim",
+   "ornek": "89:28",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "râdıyeten merdıyyeh",
+   "ar": "ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَرْضِيَّةً",
+   "okunus": "irci'î ilâ rabbiki râdıyeten merdıyyeh",
+   "anlam": "O, senden, sen de O'ndan hoşnut olarak Rabbine dön",
+   "aciklama": "İrci'î, rücu kökünden 'dön' demektir; sonundaki î, emrin dişil bir kelimeye, önceki ayetteki nefs kelimesine söylendiğini gösterir. Râdıye 'hoşnut olan', merdıyye 'kendisinden hoşnut olunan' demektir; biri yapan, öteki yapılan kalıbındadır. İki kelime aynı köktendir ve dönüşün nasıl olduğunu bildiren hâldir. Türkçedeki rıza ve razı kelimeleri de buradan gelir.",
+   "akilda": "Râdıye: hoşnut olan; merdıyye: hoşnut olunan.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-yemin-dizisi",
+   "tur": "dilbilgisi",
+   "ornek": "91:1",
+   "kelimeler": [
+    1,
+    2
+   ],
+   "ad": "Yemin dizisi ve yeminin cevabı",
+   "ar": "وَالشَّمْسِ وَضُحَاهَا",
+   "okunus": "ve'ş-şemsi ve duhâhâ",
+   "anlam": "Güneşe ve onun ışığına",
+   "aciklama": "Baştaki vav yemin harfidir ve ardından gelen ismi esreli yapar: ve'ş-şemsi, güneşe and olsun. Sonra ay, gündüz, gece, gök, yer ve kişi sayılır. İlkinden sonraki vavları yemin harfi sayan da, önceki yemine bağlayan 've' sayan da vardır; meal değişmez. Yeminin ardından asıl bildirilmek istenen söz gelir ve buna yeminin cevabı denir. Yaygın açıklamaya göre buradaki cevap kad efleha ile başlar: kendini arıtan saadete ermiştir.",
+   "akilda": "Yemin dikkat çeker; asıl söz, yeminin cevabıdır.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-elhemeha",
+   "tur": "deyim",
+   "ornek": "91:8",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "fe-elhemehâ fücûrahâ ve takvâhâ",
+   "ar": "فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَاهَا",
+   "okunus": "fe-elhemehâ fücûrahâ ve takvâhâ",
+   "anlam": "Sonra da ona iyilik ve kötülük kabiliyeti verene",
+   "aciklama": "Elheme, IV. kalıptan 'ilham etti' demektir; Türkçedeki ilham bu fiilin masdarıdır. Fücûr, sınırı aşıp kötülüğe dalmaktır; aynı kökten gelen fâcir Türkçede de kullanılır. Takvâ ise kötülükten sakınmaktır; burada fücurun karşıtıdır. Üç kelimenin sonundaki hâ, önceki ayetteki nefs kelimesini gösterir. Nefs dişil sayıldığı için zamir de dişildir.",
+   "akilda": "Elheme: ilham etti; fücûr: kötülük, takvâ: sakınma.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ma-veddeake",
+   "tur": "deyim",
+   "ornek": "93:3",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "mâ vedde'ake rabbük",
+   "ar": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+   "okunus": "mâ vedde'ake rabbüke ve mâ kalâ",
+   "anlam": "Rabbin seni ne bıraktı ve ne de sana darıldı",
+   "aciklama": "Vedde'a, II. kalıptan 'bırakıp ayrıldı' demektir; Türkçedeki veda bu köktendir. Sonundaki ke 'seni' anlamındadır. Kalâ 'darıldı, hoşlanmadı' demektir; 'sana' sözü ayrıca söylenmemiştir, önceki ke zamirinden anlaşılır. İki mâ da geçmiş zamanı olumsuz yapar: ne bıraktı, ne darıldı. Rabbüke cümlenin öznesidir ve bu yüzden ötrelidir.",
+   "akilda": "Mâ vedde'ake: seni bırakmadı; veda aynı köktendir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-usr-yusr",
+   "tur": "deyim",
+   "ornek": "94:6",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "inne me'a'l-usri yüsrâ",
+   "ar": "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+   "okunus": "inne me'a'l-usri yüsrâ",
+   "anlam": "Gerçekten, güçlükle beraber bir kolaylık vardır",
+   "aciklama": "Usr 'güçlük', yüsr 'kolaylık' demektir; karşıt anlamlı iki kelime aynı kalıptadır. Mea 'beraber' anlamındadır: kolaylığın güçlükle birlikte olduğu söylenir. Usr el- takısı almış, yüsr ise tenvinle gelmiştir: bir kolaylık. Yüsr sonda söylense de inne'nin ismidir ve bu yüzden üstünlüdür. Türkçedeki müyesser kelimesi aynı köktendir. Bu söz, bir önceki ayetin tekrarıdır.",
+   "akilda": "Usr: güçlük; yüsr: kolaylık; mea: beraber.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ahsen-takvim",
+   "tur": "deyim",
+   "ornek": "95:4",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ad": "fî ahseni takvîm",
+   "ar": "لَقَدْ خَلَقْنَا الْإِنْسَانَ فِي أَحْسَنِ تَقْوِيمٍ",
+   "okunus": "lekad halakne'l-insâne fî ahseni takvîm",
+   "anlam": "Biz insanı en güzel şekilde yarattık",
+   "aciklama": "Ahsen 'en güzel' demektir; hüsn kökünün üstünlük kalıbıdır. Takvîm, II. kalıbın masdarıdır: doğrultmak, düzgün biçim vermek. Türkçedeki takvim, kıvam ve istikamet kelimeleri aynı köktendir. Ahsen tamlanan, takvîm tamlayandır; bu yüzden takvîm esrelidir. Lekad sözü pekiştirir: and olsun ki. İfade Türkçede ahsen-i takvim diye kullanılır.",
+   "akilda": "Ahseni takvîm: en güzel biçim.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ikra",
+   "tur": "deyim",
+   "ornek": "96:1",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "ikra' bi'smi rabbik",
+   "ar": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+   "okunus": "ikra' bi'smi rabbike'llezî halak",
+   "anlam": "Yaratan Rabbinin adıyla oku",
+   "aciklama": "İkra' 'oku' demektir ve emirdir; Türkçedeki kıraat ve kâri kelimeleri bu köktendir. Bi'smi, 'adıyla' demektir: bi- ile ism birleşmiştir. Ellezî, Rabbi niteler: yaratan Rabbin. Halaka 'yarattı' demektir; burada neyi yarattığı söylenmez, hemen ardından insanın yaratılışı anılır. Aynı emir bu sayfada bir kez daha gelir: ikra' ve rabbüke'l-ekrem.",
+   "akilda": "İkra': oku; bi'smi: adıyla.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-leyletul-kadr",
+   "tur": "deyim",
+   "ornek": "97:3",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ad": "leyletü'l-kadri hayrun min elfi şehr",
+   "ar": "لَيْلَةُ الْقَدْرِ خَيْرٌ مِنْ أَلْفِ شَهْرٍ",
+   "okunus": "leyletü'l-kadri hayrun min elfi şehr",
+   "anlam": "Kadir gecesi bin aydan hayırlıdır",
+   "aciklama": "Leyle 'gece' demektir. Kadr; değer, ölçü ve takdir anlamlarına gelir; kader, takdir ve miktar kelimeleri aynı köktendir. Hayrun min karşılaştırma bildirir: ondan daha hayırlı. Elf 'bin', şehr 'ay' demektir; bin sayısından sonra gelen isim tekil ve esrelidir: elfi şehrin. Şehr, takvimdeki aydır; gökteki aya ise kamer denir. Leyletü'l-kadr tamlaması cümlenin öznesidir.",
+   "akilda": "Elfi şehr: bin ay; kadr: değer, takdir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-hayrul-beriyye",
+   "tur": "deyim",
+   "ornek": "98:7",
+   "kelimeler": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "hüm hayru'l-beriyyeh",
+   "ar": "أُولَٰئِكَ هُمْ خَيْرُ الْبَرِيَّةِ",
+   "okunus": "ülâike hüm hayru'l-beriyyeh",
+   "anlam": "işte onlar da, yaratıkların en iyileridirler",
+   "aciklama": "Beriyye, 'yaratılmışlar' demektir. Hayr burada 'en iyi' anlamındadır; hayr ve şerr kelimeleri üstünlük kalıbının ölçüsünde olmasa da bu anlamı taşıyabilir. Önceki ayette aynı kuruluşla şerru'l-beriyye, 'yaratılmışların en kötüsü' geçer; iki söz karşı karşıya konmuştur. Ülâike 'işte onlar' demektir; araya giren hüm ise anlamı pekiştirir: tam da onlar.",
+   "akilda": "Hayru'l-beriyye: yaratılmışların en iyisi.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-elhakum",
+   "tur": "deyim",
+   "ornek": "102:1",
+   "kelimeler": [
+    1,
+    2
+   ],
+   "ad": "elhâkümü't-tekâsür",
+   "ar": "أَلْهَاكُمُ التَّكَاثُرُ",
+   "okunus": "elhâkümü't-tekâsür",
+   "anlam": "Çoğunluk olmak iddianız sizi o kadar meşgul etti",
+   "aciklama": "Elhâ, lehv kökünün IV. kalıbındandır: oyaladı, meşgul etti. Sondaki küm 'sizi' demektir. Tekâsür, VI. kalıbın masdarıdır ve karşılıklı olmayı bildirir: çoklukta birbiriyle yarışmak. Türkçedeki kesret ve ekseriyet kelimeleri bu köktendir. Tekâsür cümlenin öznesidir ve bu yüzden ötrelidir: sizi oyalayan odur. Sure adını bu kelimeden alır.",
+   "akilda": "Elhâküm: sizi oyaladı; tekâsür: çokluk yarışı.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-tevasav",
+   "tur": "deyim",
+   "ornek": "103:3",
+   "kelimeler": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "ve tevâsav bi'l-hakkı ve tevâsav bi's-sabr",
+   "ar": "وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+   "okunus": "ve tevâsav bi'l-hakkı ve tevâsav bi's-sabr",
+   "anlam": "birbirlerine gerçeği tavsiye edenler ve sabırlı olmayı tavsiye edenler",
+   "aciklama": "Tevâsav, VI. kalıptandır ve karşılıklı olmayı bildirir: birbirlerine tavsiye ettiler. Türkçedeki tavsiye ve vasiyet kelimeleri aynı köktendir. Tavsiye edilen şey bi- ile gelir: bi'l-hak 'gerçeği', bi's-sabr 'sabrı' demektir. Fiil iki kez söylenerek sabır ayrıca öne çıkarılmıştır. Ayetin başındaki illâ, bu kimselerin hüsranın dışında olduğunu bildirir.",
+   "akilda": "Tevâsav: birbirlerine tavsiye ettiler.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-salli-venhar",
+   "tur": "deyim",
+   "ornek": "108:2",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "fe-salli li-rabbike ve'nhar",
+   "ar": "فَصَلِّ لِرَبِّكَ وَانْحَرْ",
+   "okunus": "fe-salli li-rabbike ve'nhar",
+   "anlam": "Öyleyse Rabbin için namaz kıl, kurban kes",
+   "aciklama": "Salli, salât kökünün II. kalıbından emirdir: namaz kıl. Emir olduğu için sonundaki yâ düşmüştür. Li-rabbike 'Rabbin için' demektir. İnhar 'kurban kes' anlamında emirdir; aynı kökten gelen nahr, kurban kesmenin adıdır. Baştaki fe, 'öyleyse' anlamıyla önceki ayete bağlar: pek çok nimet verildi, öyleyse namaz kıl. İki emir ve ile birleştirilmiştir.",
+   "akilda": "Salli: namaz kıl; inhar: kurban kes.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-lekum-dinukum",
+   "tur": "deyim",
+   "ornek": "109:6",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "leküm dînüküm ve liye dîn",
+   "ar": "لَكُمْ دِينُكُمْ وَلِيَ دِينِ",
+   "okunus": "leküm dînüküm ve liye dîn",
+   "anlam": "Sizin dininiz size, benim dinim banadır",
+   "aciklama": "Leküm 'size', liye 'bana' demektir; ikisinin başındaki li- aitlik bildirir. Dînüküm 'sizin dininiz' anlamındadır. Sondaki dîn kelimesinin aslı dînî, yani 'benim dinim'dir; sondaki î düşmüş, yerini esre göstermiştir. Leküm ve liye öne alınarak söz sınırlanmıştır: sizinki yalnız size, benimki yalnız bana. Ayet durağında bu esre de okunmaz.",
+   "akilda": "Liye dîn: benim dinim bana; sondaki esre, düşen î'yi gösterir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-samed",
+   "tur": "deyim",
+   "ornek": "112:2",
+   "kelimeler": [
+    1,
+    2
+   ],
+   "ad": "Allâhü's-samed",
+   "ar": "اللَّهُ الصَّمَدُ",
+   "okunus": "Allâhü's-samed",
+   "anlam": "Allah her şeyden müstağni ve her şey O'na muhtaçtır",
+   "aciklama": "Samed, her ihtiyaçta kendisine yönelinen demektir ve Allah'ın güzel isimlerindendir. Meal bu tek kelimeyi iki yönüyle açıklar: O hiçbir şeye muhtaç değildir, her şey O'na muhtaçtır. Cümlenin haberi olan samed el- takısı almıştır; bu, niteliğin yalnız O'na ait olduğunu anlatır. Abdüssamed adı 'Samed'in kulu' demektir. Önceki ayetteki ehad ise 'bir tek' anlamındadır.",
+   "akilda": "Samed: her şeyin kendisine muhtaç olduğu.",
+   "kaynak": "gramer"
   }
  ]
 }

@@ -12945,5 +12945,25 @@
    "iltihap"
   ],
   "simge": "ates"
+ },
+ "N:أَشْقَى": {
+  "anlam": "en bedbaht, en azgın olan",
+  "akraba": [
+   "şaki",
+   "şekavet",
+   "eşkıya"
+  ],
+  "not": "Bedbaht anlamındaki şakî kelimesinin üstünlük biçimidir."
+ },
+ "N:دَكّ": {
+  "anlam": "parçalayıp dümdüz etme, ezip ufalama"
+ },
+ "V:تُحَدِّثُ": {
+  "anlam": "anlatmak, haber vermek, söz etmek",
+  "akraba": [
+   "hadis",
+   "hadise",
+   "muhaddis"
+  ]
  }
 }
