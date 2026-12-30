@@ -20,15 +20,15 @@
 
     // ---------- Veri ----------
     let IDX = null;
-    const PK = {};                 // cüz no -> paket
-    const AY = {}, SOZ = {}, OGE = {}, SAYFA = {};
+    const PK = {}, PKS = {};       // cüz no -> paket / süren yükleme
+    const AY = {}, SOZ = {}, OGE = {}, SAYFA = {}, AY_SAYFA = {};
     const LEM_YER = {};            // lemma id -> ["s:a:w", ...] (yüklü paketlerde)
     let KAYNAK = {}, KARI = { ad: 'Suûd eş-Şüreym', kok: 'https://verses.quran.com/' }, BASLANGIC = null;
     const cuzAdi = (n) => `c${String(n).padStart(2, '0')}`;
     const sayfaKaydi = (p) => `${cuzAdi(sayfaCuz(p))}/s${String(p).padStart(3, '0')}`;
     function sayfaCuz(p) { return p === 0 ? 1 : IDX.sayfalar[p - 1][2]; }
-    async function paketYukle(c) {
-        if (PK[c]) return PK[c];
+    const paketYukle = (c) => PKS[c] ||= paketAl(c).catch((e) => { delete PKS[c]; throw e; });
+    async function paketAl(c) {
         const r = await fetch(`veri/${cuzAdi(c)}.json`);
         if (!r.ok) throw new Error('paket');
         const pk = await r.json();
@@ -36,7 +36,7 @@
         Object.assign(AY, pk.ayetler); Object.assign(OGE, pk.ogeler);
         // Aynı kelime birden çok pakette bulunur; öğretildiği paketin kaydı (anlamı olan) korunur.
         for (const [id, l] of Object.entries(pk.sozluk)) if (!SOZ[id] || (l.anlam && !SOZ[id].anlam)) SOZ[id] = l;
-        for (const s of pk.sayfalar) SAYFA[s.no] = s;
+        for (const s of pk.sayfalar) { SAYFA[s.no] = s; for (const k of s.ayetler) AY_SAYFA[k] = s.no; }
         for (const [k, a] of Object.entries(pk.ayetler)) a.k.forEach((w, i) => { if (w.l) (LEM_YER[w.l] ||= []).push(`${k}:${i + 1}`); });
         if (pk.kaynaklar) KAYNAK = pk.kaynaklar;
         if (pk.kari) KARI = pk.kari;
@@ -89,6 +89,17 @@
         if (!state.tamam[0] && BASLANGIC) return 0;
         for (const c of yayinda()) for (let p = c.sayfa[0]; p <= c.sayfa[1]; p++) if (!state.tamam[p]) return p;
         return null;
+    }
+
+    // Bir ders için o cüze kadar olan paketler gerekir: kelimenin anlamı ilk öğretildiği cüzün paketindedir.
+    function eksikPaket(h) {
+        const ms = h.match(/^s\/(\d+)/), mc = h.match(/^c\/(\d+)$/), mk = h.match(/^k\/([\w-]+)$/);
+        const cuz = (p) => sayfaCuz(Math.max(0, Math.min(TOPLAM_SAYFA, p)));
+        let n = cuz(Math.max(0, ...Object.keys(state.tamam).map(Number)) + 1);
+        if (ms) n = Math.max(n, cuz(+ms[1]));
+        else if (mc) n = Math.max(n, +mc[1]);
+        else if (mk ? !(OGE[mk[1]] || (SOZ[mk[1]] || {}).anlam) : /^(kok\/|a\/|dilbilgisi)/.test(h)) n = IDX.cuzler.length;
+        return yayinda().filter((c) => c.no <= n && !PK[c.no]);
     }
 
     // ---------- Metinler ----------
@@ -766,7 +777,7 @@
         document.title = `${baslik} | Ayet Ayet Arapça`;
         return id[0] === 'l' ? 'sozluk' : 'dilbilgisi';
     }
-    function SAYFA_OF(yer) { const [s, a] = yer.split(':'); const k = `${s}:${a}`; for (const sf of Object.values(SAYFA)) if (sf.ayetler.includes(k)) return sf.no; return 0; }
+    function SAYFA_OF(yer) { const [s, a] = yer.split(':'); return AY_SAYFA[`${s}:${a}`] || 0; }
     function viewKok(kok) {
         const liste = Object.entries(SOZ).filter(([, l]) => l.kok === kok).sort((x, y) => x[1].ilkSayfa - y[1].ilkSayfa);
         const sinir = enUzak();
@@ -954,8 +965,8 @@
     // #/ · #/ders · #/c/<cüz> · #/s/<sayfa>[/<adım>] · #/a/<sure>/<ayet> · #/k/<öge> · #/kok/<kök> · #/tekrar · #/sozluk · #/dilbilgisi
     let lastHash = null;
     function render(animate) {
-        if (!IDX) return;
         const h = location.hash.replace(/^#\/?/, '');
+        if (!IDX || eksikPaket(h).length) return;
         const ms = h.match(/^s\/(\d+)(?:\/(\d))?$/), mc = h.match(/^c\/(\d+)$/), mk = h.match(/^k\/([\w-]+)$/), mr = h.match(/^kok\/(.+)$/), ma = h.match(/^a\/(\d+)\/(\d+)$/);
         let active;
         if (h === 'ders') { const p = siradakiSayfa(); location.replace(p === null ? '#/' : `#/s/${p}`); return; }
@@ -980,12 +991,21 @@
         render(true);
         if (changed) { window.scrollTo(0, 0); app.focus({ preventScroll: true }); }
     }
-    window.addEventListener('hashchange', route);
+    let bekleme = 0;
+    function yol() {
+        const b = ++bekleme, eksik = eksikPaket(location.hash.replace(/^#\/?/, ''));
+        if (!eksik.length) { route(); return Promise.resolve(); }
+        yukleniyor();
+        return Promise.all(eksik.map((c) => paketYukle(c.no))).then(() => (b === bekleme ? yol() : null), () => { if (b === bekleme) yuklenemedi(); });
+    }
+    window.addEventListener('hashchange', () => { if (IDX) yol(); });
 
     // ---------- Başlangıç ----------
-    app.innerHTML = '<div class="page"><section class="sc"><p class="lead">Ders paketleri yükleniyor…</p></section></div>';
+    const yukleniyor = () => { app.innerHTML = '<div class="page"><section class="sc"><p class="lead" role="status">Ders paketleri yükleniyor…</p></section></div>'; };
+    const yuklenemedi = () => { app.innerHTML = '<div class="page"><section class="sc"><div class="kick">Bağlantı</div><p class="lead">Ders paketleri yüklenemedi. İnternet bağlantını kontrol edip sayfayı yenile.</p><div class="btns"><button type="button" class="btn" onclick="location.reload()">Yenile</button></div></section></div>'; };
+    yukleniyor();
     fetch('veri/indeks.json').then((r) => { if (!r.ok) throw new Error(); return r.json(); })
-        .then((j) => { IDX = j; return Promise.all(yayinda().map((c) => paketYukle(c.no))); })
-        .then(() => { route(); paint(); })
-        .catch(() => { app.innerHTML = '<div class="page"><section class="sc"><div class="kick">Bağlantı</div><p class="lead">Ders paketleri yüklenemedi. İnternet bağlantını kontrol edip sayfayı yenile.</p><div class="btns"><button type="button" class="btn" onclick="location.reload()">Yenile</button></div></section></div>'; });
+        .then((j) => { IDX = j; return yol(); })
+        .then(async () => { paint(); for (const c of yayinda()) await paketYukle(c.no).catch(() => null); })   // kalanlar arka planda
+        .catch(yuklenemedi);
 })();

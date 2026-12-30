@@ -12,7 +12,7 @@
 //   · Google Fonts: önbellekte kalıcı.
 //   · Ses kayıtları (Range istekleri) ve diğer siteler: doğrudan ağ, önbelleğe alınmaz.
 // ============================================
-const SURUM = '2026.12.30-588f45dd';
+const SURUM = '2026.12.30-18efa98c';
 const CEKIRDEK = 'apps-' + SURUM;
 const FONTLAR = 'apps-fontlar';
 

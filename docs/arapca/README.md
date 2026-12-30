@@ -13,7 +13,7 @@ Yayında: başlangıç dersi, **1. cüz** (21 sayfa, Fâtiha ve Bakara 1–141) 
 | `index.html`, `arapca.css`, `arapca.js` | Uygulama (ekranlar, kıraat oynatıcısı, aralıklı tekrar, alıştırmalar). Derleme adımı yoktur. |
 | `simgeler.js` | Somut kelimeler için elle çizilmiş çizgi simgeler. |
 | `veri/indeks.json` | Bütün mushafın dizini: 604 sayfa → ilk/son ayet ve cüz, 30 cüz, sure adları. **Üretilir.** |
-| `veri/c01.json` … `veri/c30.json` | Cüz başına ders paketi: sayfalar, ayetler (metin, okunuş, meal, kelimeler, kelime zamanlaması), sözlük, ögeler. **Üretilir.** |
+| `veri/c01.json` … `veri/c30.json` | Cüz başına ders paketi: sayfalar, ayetler (metin, okunuş, meal, kelimeler, kelime zamanlaması), sözlük, ögeler. **Üretilir.** Açılışta yalnızca gereken cüze kadar olanlar yüklenir (kelimenin anlamı ilk öğretildiği cüzün paketindedir), kalanlar arka planda iner. |
 
 Depo kökündeki `tools/` klasöründe:
 

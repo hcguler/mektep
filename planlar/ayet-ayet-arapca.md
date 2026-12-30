@@ -3,9 +3,8 @@
 Bu dosya uygulama yapılmadan önce okunacak çalışma talimatıdır. Önce `planlar/README.md`
 (ortak yöntem) ve `CLAUDE.md` okunur; buradaki kurallar onlara eklenir, onları gevşetmez.
 
-> **Durum (2026-12-30): 1–30. cüz hazır** (`docs/arapca/`, başlangıç dersi + 604 sayfa). Sonraki cüzler
-> aşağıdaki "Dalgalar hâlinde üretim" ile, her biri ayrı yayın olarak hazırlanır. Uygulamanın dosyaları,
-> üreticileri ve kaynakları: `docs/arapca/README.md`.
+> **Durum (2026-12-30): 1–30. cüz hazır** (`docs/arapca/`, başlangıç dersi + 604 sayfa). Metin tamamlandı.
+> Uygulamanın dosyaları, üreticileri ve kaynakları: `docs/arapca/README.md`.
 
 ## Kararlar (2026-11-16)
 
