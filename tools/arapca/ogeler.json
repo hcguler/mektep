@@ -10529,6 +10529,522 @@
    "aciklama": "Testağfirûn, X. kalıptandır: bağışlanma dilersiniz. İstiğfar bu fiilin masdarıdır; mağfiret ve gafur aynı köktendir. Bu kalıp çoğu kez istemeyi bildirir. Levlâ, şimdiki zaman fiilinden önce teşvik eder: dileseniz olmaz mı? Türhamûn edilgendir ve rahmet kökündendir: size merhamet edilir. Lealle ise umut bildirir.",
    "akilda": "Testağfirûn: bağışlanma dilersiniz.",
    "kaynak": "gramer"
+  },
+  {
+   "id": "g-emmen",
+   "tur": "dilbilgisi",
+   "ornek": "27:60",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "Yoksa kim: emmen",
+   "ar": "أَمَّنْ خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ",
+   "okunus": "emmen haleka's-semâvâti ve'l-ard",
+   "anlam": "Yoksa gökleri ve yeri yaratan … mi?",
+   "aciklama": "Emmen iki kelimeden oluşur: em ve men. Em 'yoksa', men ise 'kim, o kimse' demektir. İki mîm harfi kaynaştığı için kelime şeddeli okunur ve bitişik yazılır. Önceki ayetin sonundaki emmâ da aynı yolla em ile mâ kelimelerinden oluşur. Bu sayfada art arda gelen ayetler emmen ile başlar. Sorunun cevabı bellidir: gökleri ve yeri yaratan Allah'tır.",
+   "akilda": "Emmen: yoksa o kimse mi?",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-muztar",
+   "tur": "deyim",
+   "ornek": "27:62",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ad": "yücîbü'l-mudtarr",
+   "ar": "أَمَّنْ يُجِيبُ الْمُضْطَرَّ إِذَا دَعَاهُ وَيَكْشِفُ السُّوءَ",
+   "okunus": "emmen yücîbü'l-mudtarra izâ de'âhu ve yekşifü's-sû'",
+   "anlam": "Yoksa, darda kalana, kendisine yakardığı zaman karşılık veren, başındaki sıkıntıyı gideren … mi?",
+   "aciklama": "Mudtarr, 'darda kalmış, çaresiz' demektir; zarar anlamındaki kökün VIII. kalıbından gelir. Zaruret ve zarar kelimeleri aynı köktendir. Yücîbü 'karşılık verir' demektir; cevap ve icabet onunla akrabadır. De'âhu 'O'na yakardı' anlamındadır, dua kelimesi bu köktendir. Yekşifü 'kaldırır, giderir' demektir; Türkçedeki keşif aynı köktendir.",
+   "akilda": "Mudtarr: darda kalmış; yücîbü: karşılık verir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-hatu-burhan",
+   "tur": "deyim",
+   "ornek": "27:64",
+   "kelimeler": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "ad": "hâtû bürhâneküm",
+   "ar": "هَاتُوا بُرْهَانَكُمْ إِنْ كُنْتُمْ صَادِقِينَ",
+   "okunus": "hâtû bürhâneküm in küntüm sâdıkîn",
+   "anlam": "Eğer doğru sözlülerden iseniz, açık delilinizi getirin",
+   "aciklama": "Hâtû, 'getirin' demektir ve çoğula söylenir. Bürhân, kesin ve açık delildir; Türkçedeki burhan bu kelimedir. Sonundaki küm 'sizin' anlamını verir. Sâdıkîn doğruluk anlamındaki sıdk kökündendir; sadık, sadakat ve tasdik aynı köktendir. İn küntüm 'eğer iseniz' diye şart bildirir. Ayet, Allah'ın yanında başka bir tanrı olduğunu ileri sürenlerden delil ister.",
+   "akilda": "Bürhân: kesin ve açık delil.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-sunallah",
+   "tur": "deyim",
+   "ornek": "27:88",
+   "kelimeler": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ad": "sun'a'llâhi'llezî etkane",
+   "ar": "صُنْعَ اللَّهِ الَّذِي أَتْقَنَ كُلَّ شَيْءٍ",
+   "okunus": "sun'a'llâhi'llezî etkane külle şey'",
+   "anlam": "Bu her şeyi sağlam tutan Allah'ın işidir",
+   "aciklama": "Sun', 'yapma, iş' demektir; sanat ve sanayi kelimeleri bu köktendir. Etkane IV. kalıptan bir fiildir: bir işi sağlam ve düzgün yaptı. Masdarı olan itkan, işi sağlam yapmaktır. Külle şey'in 'her şeyi' demektir; Türkçedeki eşya, şey' kelimesinin çoğuludur. Ayette, yerinde donmuş gibi görünen dağların bulutlar gibi geçtiği söylenir ve ardından bu söz gelir.",
+   "akilda": "Etkane: sağlam yaptı; sun': iş, yapma.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-nemunne",
+   "tur": "deyim",
+   "ornek": "28:5",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ad": "en nemünne ale'llezîne'stud'ifû",
+   "ar": "وَنُرِيدُ أَنْ نَمُنَّ عَلَى الَّذِينَ اسْتُضْعِفُوا",
+   "okunus": "ve nürîdü en nemünne ale'llezîne'stud'ifû",
+   "anlam": "Biz … güçsüz sayılanlara iyilikte bulunmak … istiyorduk",
+   "aciklama": "Nürîdü irade kökündendir ve 'isteriz' demektir; olay geçmişte anlatıldığı için meal 'istiyorduk' der. Nemünne 'iyilikte bulunuruz' anlamındadır; minnet kelimesi bu köktendir. Ustud'ifû, zayıflık bildiren kökün X. kalıbından edilgen bir fiildir: güçsüz sayıldılar. Zayıf ve zaaf aynı köktendir. Önündeki ellezîne ile birlikte 'güçsüz sayılanlar' anlamı doğar.",
+   "akilda": "Ustud'ifû: güçsüz sayıldılar; zayıf ile aynı kökten.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-disil-emir",
+   "tur": "dilbilgisi",
+   "ornek": "28:7",
+   "kelimeler": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "ad": "Bir kadına söylenen emir ve yasak",
+   "ar": "أَرْضِعِيهِ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِي الْيَمِّ وَلَا تَخَافِي وَلَا تَحْزَنِي",
+   "okunus": "erdı'îhi fe-izâ hıfti aleyhi fe-elkîhi fi'l-yemmi ve lâ tehâfî ve lâ tahzenî",
+   "anlam": "Çocuğu emzir, başına gelecekten korktuğun zaman onu suya bırak; korkma, üzülme",
+   "aciklama": "Bir kadına emir verilirken fiilin sonuna uzun î gelir. Burada Musa'nın annesine erdı'î 'emzir' ve elkî 'bırak' denir; sonlarındaki hi 'onu' demektir. Yasakta da aynı î görülür: lâ tehâfî 'korkma', lâ tahzenî 'üzülme'. Bu iki fiilin aslı tehâfîne ve tahzenînedir; yasak bildiren lâ sondaki nûn harfini düşürür. Hıfti 'korktun' demektir; sonundaki ti de sözün bir kadına söylendiğini gösterir.",
+   "akilda": "Sondaki uzun î: emir ve yasak bir kadına söyleniyor.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-neccini",
+   "tur": "deyim",
+   "ornek": "28:21",
+   "kelimeler": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ad": "rabbi neccinî",
+   "ar": "رَبِّ نَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ",
+   "okunus": "rabbi neccinî mine'l-kavmi'z-zâlimîn",
+   "anlam": "Rabbim! Beni zalim milletten kurtar",
+   "aciklama": "Bu, Musa'nın korku içinde şehirden çıkarken ettiği duadır. Necci, kurtuluş anlamındaki necât kökünün II. kalıbından emirdir; Allah'a söylenince dua olur: kurtar. Sonundaki nî 'beni' demektir. Rabbi 'Rabbim' anlamındadır; sondaki uzun î düşmüş, yerinde esre kalmıştır. Zâlimîn kavm kelimesinin sıfatıdır ve zulüm ile aynı köktendir. Türkçedeki necat da bu fiille akrabadır.",
+   "akilda": "Neccinî: beni kurtar; necat ile aynı kökten.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-hayra-fakir",
+   "tur": "deyim",
+   "ornek": "28:24",
+   "kelimeler": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ad": "innî limâ enzelte ileyye",
+   "ar": "رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+   "okunus": "rabbi innî limâ enzelte ileyye min hayrin fakîr",
+   "anlam": "Rabbim! Doğrusu bana indireceğin hayra muhtacım",
+   "aciklama": "Fakîr burada 'muhtaç' demektir; Türkçedeki fakir bu kelimedir. Neye muhtaç olunduğunu limâ bildirir: 'şeye'. Enzelte 'indirdin' demektir, geçmiş zaman biçimindedir; meal onu 'indireceğin' diye verir. Min hayrin, o şeyin ne olduğunu açıklar: hayırdan, iyilikten. Musa bu sözü, iki kadının davarlarını suladıktan sonra gölgeye çekilince söyler.",
+   "akilda": "Fakîr: muhtaç; min hayrin: hayırdan, iyilikten.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-eyyema",
+   "tur": "dilbilgisi",
+   "ornek": "28:28",
+   "kelimeler": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ad": "Hangisi olursa: eyyemâ",
+   "ar": "أَيَّمَا الْأَجَلَيْنِ قَضَيْتُ فَلَا عُدْوَانَ عَلَيَّ",
+   "okunus": "eyyeme'l-eceleyni kadaytü felâ udvâne aleyy",
+   "anlam": "Bu iki süreden hangisini doldurursam doldurayım bir kötülüğe uğramayacağım",
+   "aciklama": "Eyy 'hangi' demektir; sonuna mâ gelince 'hangisi olursa olsun' anlamı pekişir. Eyyemâ burada şart ismidir: hangisini doldurursam. Şartın cevabı fe ile başlar: felâ udvâne. Eyy, kendinden sonraki isimle tamlama kurar; el-eceleyni bu yüzden -eyni ile biter ve 'iki süre' demektir. Ecel, belirlenmiş süredir. Udvân haksızlık, saldırı anlamındadır; adavet ile aynı köktendir.",
+   "akilda": "Eyyemâ: hangisi olursa olsun.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-isaret-ikil",
+   "tur": "dilbilgisi",
+   "ornek": "28:32",
+   "kelimeler": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "ad": "İki şeyi gösteren işaret: zânike",
+   "ar": "فَذَانِكَ بُرْهَانَانِ مِنْ رَبِّكَ",
+   "okunus": "fe-zânike bürhânâni min rabbik",
+   "anlam": "Bu ikisi … Rabbinin iki delilidir",
+   "aciklama": "Arapçada iki şeyi gösteren ayrı işaret isimleri vardır. Zânike 'işte bu ikisi' demektir; tekili zâlike'dir. Musa'nın değneğini ve elini gösterir. Bürhânâni de ikildir: iki delil. İkisinde de görülen â sesi, ismin merfû olduğunu bildirir. Önceki sayfada geçen hâteyni ise dişil içindir ve mecrûrdur: bu iki kızım. Orada â yerine ey sesi vardır.",
+   "akilda": "Zânike: işte bu ikisi; tekili zâlike.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-adud",
+   "tur": "deyim",
+   "ornek": "28:35",
+   "kelimeler": [
+    2,
+    3,
+    4
+   ],
+   "ad": "seneşüddü adudeke",
+   "ar": "سَنَشُدُّ عَضُدَكَ بِأَخِيكَ",
+   "okunus": "seneşüddü adudeke bi-ehîk",
+   "anlam": "Seni kardeşinle destekleyeceğiz",
+   "aciklama": "Adud pazudur; adudeke 'senin pazunu' demektir. Neşüddü 'sıkı bağlarız, kuvvetlendiririz' anlamındadır; şiddet kelimesi bu köktendir. Başındaki se- işin gelecekte olacağını gösterir. Sözün kelime karşılığı 'pazunu kardeşinle kuvvetlendireceğiz' olur; meal bunu 'destekleyeceğiz' diye verir. Ehîke 'kardeşin' demektir; bi- edatından sonra geldiği için î ile okunur. Söz Musa'yadır, kardeşi Harun'dur.",
+   "akilda": "Adud: pazu; pazuyu kuvvetlendirmek, desteklemektir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-basair",
+   "tur": "deyim",
+   "ornek": "28:43",
+   "kelimeler": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "ad": "basâira li'n-nâs",
+   "ar": "بَصَائِرَ لِلنَّاسِ وَهُدًى وَرَحْمَةً",
+   "okunus": "basâira li'n-nâsi ve hüden ve rahmeh",
+   "anlam": "açık belgeler, doğruluk rehberi ve rahmet olarak",
+   "aciklama": "Basâir, basîret kelimesinin çoğuludur ve burada gerçeği gösteren açık belgeler demektir. Görmek bildiren basar ile aynı köktendir; basiret Türkçede de kullanılır. Hüden doğruluk rehberidir, hidayet ile aynı köktendir. Rahmet ise merhamet ile akrabadır. Üçü de Musa'ya verilen Kitap'ın ne olarak verildiğini bildirir ve üstün hâldedir. Basâira tenvin almaz; bu çoğul kalıbı tenvinsizdir.",
+   "akilda": "Basâir: açık belgeler; basiret kelimesinin çoğulu.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-rahmeten-tunzir",
+   "tur": "deyim",
+   "ornek": "28:46",
+   "kelimeler": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ad": "rahmeten min rabbik",
+   "ar": "وَلَٰكِنْ رَحْمَةً مِنْ رَبِّكَ لِتُنْذِرَ قَوْمًا",
+   "okunus": "ve lâkin rahmeten min rabbike li-tünzira kavmâ",
+   "anlam": "bir toplumu uyarman için, Rabbinden bir rahmet olarak gönderildin",
+   "aciklama": "Rahmeten 'bir rahmet olarak' demektir. Üstün tenvinle biter, çünkü önünde söylenmemiş bir fiil düşünülür; meal onu 'gönderildin' diye tamamlar. Tünzira 'uyarırsın' demektir. Başındaki li- amaç bildirir ve fiilin sonunu üstün yapar: uyarasın diye. Uyarıcı anlamındaki nezîr de aynı köktendir ve ayetin devamında geçer. Lâkin, Türkçedeki lakin kelimesidir.",
+   "akilda": "Li-tünzira: uyarasın diye; nezîr: uyarıcı.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-men-ahbebte",
+   "tur": "deyim",
+   "ornek": "28:56",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "lâ tehdî men ahbebt",
+   "ar": "إِنَّكَ لَا تَهْدِي مَنْ أَحْبَبْتَ",
+   "okunus": "inneke lâ tehdî men ahbebt",
+   "anlam": "Sen, sevdiğini doğru yola eriştiremezsin",
+   "aciklama": "Tehdî 'doğru yola eriştirirsin' demektir; hidayet kelimesi bu köktendir. Başındaki lâ anlamı olumsuz yapar: eriştiremezsin. Ahbebte 'sevdin' demektir; muhabbet, habip ve ahbap aynı köktendir. Men 'kimse' anlamındadır; men ahbebte 'sevdiğin kimse' olur. Ayetin devamında aynı fiil Allah için söylenir: dilediğini doğru yola eriştiren O'dur.",
+   "akilda": "Doğru yola eriştiren Allah'tır.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-yahluku-yahtar",
+   "tur": "deyim",
+   "ornek": "28:68",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "yahluku mâ yeşâü ve yahtâr",
+   "ar": "وَرَبُّكَ يَخْلُقُ مَا يَشَاءُ وَيَخْتَارُ",
+   "okunus": "ve rabbüke yahluku mâ yeşâü ve yahtâr",
+   "anlam": "Rabbin dilediğini yaratır ve seçer",
+   "aciklama": "Yahluku 'yaratır' demektir; hâlık ve mahluk kelimeleri bu köktendir. Yahtâru 'seçer' demektir; hayr kökünün VIII. kalıbındandır. Bu fiilin masdarı olan ihtiyâr 'seçme' anlamındadır; muhtar da 'seçilmiş' demektir. Ayetin devamında geçen hıyera, yani seçim hakkı da aynı köktendir. Mâ yeşâü 'dilediği şey' demektir.",
+   "akilda": "Yahtâr: seçer; muhtar ile aynı kökten.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-nasib-dunya",
+   "tur": "deyim",
+   "ornek": "28:77",
+   "kelimeler": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ad": "ve lâ tense nasîbek",
+   "ar": "وَلَا تَنْسَ نَصِيبَكَ مِنَ الدُّنْيَا",
+   "okunus": "ve lâ tense nasîbeke mine'd-dünyâ",
+   "anlam": "dünyadaki payını da unutma",
+   "aciklama": "Tense 'unutursun' demektir; başındaki lâ ile yasak olur: unutma. Fiilin sonundaki uzun â bu yasaktan dolayı düşmüştür. Unutma anlamındaki nisyan aynı köktendir. Nasîb pay, hisse demektir; Türkçedeki nasip bu kelimedir. Sonundaki ke 'senin' anlamını verir. Bu öğüdü Karun'a milleti verir; hemen öncesinde ahiret yurdunu gözetmesi söylenir.",
+   "akilda": "Nasîb: pay; ahiret gözetilir, dünyadaki pay da unutulmaz.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ahsin-kema",
+   "tur": "deyim",
+   "ornek": "28:77",
+   "kelimeler": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "ad": "ve ahsin kemâ ahsena'llâh",
+   "ar": "وَأَحْسِنْ كَمَا أَحْسَنَ اللَّهُ إِلَيْكَ",
+   "okunus": "ve ahsin kemâ ahsena'llâhu ileyk",
+   "anlam": "Allah'ın sana yaptığı iyilik gibi, sen de iyilik yap",
+   "aciklama": "Ahsin 'iyilik yap', ahsene 'iyilik yaptı' demektir. İkisi de IV. kalıptandır; biri emir, öteki geçmiş zamandır. Güzellik anlamındaki hüsn kökünden gelirler. İhsan bu fiilin masdarıdır, muhsin ise iyilik yapandır. Kemâ 'gibi' demektir; ke ile mâ harflerinden oluşur ve iki işi birbirine benzetir. İleyke 'sana' anlamındadır.",
+   "akilda": "Ahsin: iyilik yap; ihsan bu fiilin masdarıdır.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-uluvv-fesad",
+   "tur": "deyim",
+   "ornek": "28:83",
+   "kelimeler": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ad": "lâ yürîdûne ulüvven",
+   "ar": "نَجْعَلُهَا لِلَّذِينَ لَا يُرِيدُونَ عُلُوًّا فِي الْأَرْضِ وَلَا فَسَادًا",
+   "okunus": "nec'alühâ li'llezîne lâ yürîdûne ulüvven fi'l-ardı ve lâ fesâdâ",
+   "anlam": "yeryüzünde böbürlenmeyi ve bozgunculuğu istemeyen kimselere veririz",
+   "aciklama": "Nec'alühâ burada 'onu veririz' demektir; sondaki hâ ahiret yurdunu gösterir. Lâ yürîdûne irade kökündendir: istemezler. Ulüvv yükselme, büyüklenme anlamındadır; ulvi ve âli kelimeleri aynı köktendir. Kasas suresinin başında Firavun için söylenen alâ fiili de bu köktendir. Fesâd bozgunculuktur; Türkçedeki fesat ve ifsat onunla akrabadır.",
+   "akilda": "Ulüvv: büyüklenme; fesâd: bozgunculuk.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-kullu-halik",
+   "tur": "deyim",
+   "ornek": "28:88",
+   "kelimeler": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ad": "küllü şey'in hâlik",
+   "ar": "كُلُّ شَيْءٍ هَالِكٌ إِلَّا وَجْهَهُ",
+   "okunus": "küllü şey'in hâlikün illâ vecheh",
+   "anlam": "O'ndan başka her şey yok olacaktır",
+   "aciklama": "Hâlik, 'yok olan, yok olacak' demektir; helak kelimesi bu köktendir. Yaratan anlamındaki hâlık ise başka harflerle yazılır ve başka bir köktendir. Küllü şey'in 'her şey' demektir. İllâ 'dışında' anlamı verir; ondan sonraki isim burada üstün okunur. Vech kelimesinin sözlük anlamı yüzdür; meal bu ifadeyi 'O'ndan başka' diye verir.",
+   "akilda": "Hâlik: yok olacak; helak ile aynı kökten.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-yutraku",
+   "tur": "deyim",
+   "ornek": "29:2",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "ad": "e-hasibe'n-nâsü en yütrakû",
+   "ar": "أَحَسِبَ النَّاسُ أَنْ يُتْرَكُوا أَنْ يَقُولُوا آمَنَّا وَهُمْ لَا يُفْتَنُونَ",
+   "okunus": "e-hasibe'n-nâsü en yütrakû en yekûlû âmennâ ve hüm lâ yüftenûn",
+   "anlam": "insanlar, \"İnandık\" deyince, denenmeden bırakılacaklarını mı sanırlar?",
+   "aciklama": "Baştaki e- soru bildirir; hasibe 'sandı' demektir. Yütrakû edilgendir: bırakılırlar. Terk kelimesi aynı köktendir. Önündeki en, fiile 'bırakılmak' anlamı verir ve sondaki nûn harfini düşürür. Yüftenûn da edilgendir: denenirler. Fitne kelimesi bu köktendir ve deneme, sınama anlamı taşır. Ve hüm lâ yüftenûn, 'denenmedikleri hâlde' demektir; meal bunu 'denenmeden' diye verir.",
+   "akilda": "Yüftenûn: denenirler; fitne ile aynı kökten.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-bin-elli",
+   "tur": "deyim",
+   "ornek": "29:14",
+   "kelimeler": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ad": "elfe senetin illâ hamsîne âmâ",
+   "ar": "أَلْفَ سَنَةٍ إِلَّا خَمْسِينَ عَامًا",
+   "okunus": "elfe senetin illâ hamsîne âmâ",
+   "anlam": "bin seneden elli yıl eksik",
+   "aciklama": "Elf bin, hamsîn elli demektir. İllâ burada 'hariç, eksik' anlamındadır: elli yıl eksiğiyle bin sene. Sene ve âm kelimelerinin ikisi de yıl demektir. Binden sonra sayılan şey tekil ve esreli gelir: senetin. Elliden sonra ise tekil ve üstün tenvinli gelir: âmen. Bu söz, Nuh'un milletinin arasında kaldığı süreyi bildirir.",
+   "akilda": "Bin sene, elli yıl eksik.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-bedeel-halk",
+   "tur": "deyim",
+   "ornek": "29:20",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "sîrû fi'l-ardı fe'nzurû",
+   "ar": "قُلْ سِيرُوا فِي الْأَرْضِ فَانْظُرُوا كَيْفَ بَدَأَ الْخَلْقَ",
+   "okunus": "kul sîrû fi'l-ardı fe'nzurû keyfe bede'e'l-halk",
+   "anlam": "De ki: \"Yeryüzünde dolaşın; Allah'ın yaratmaya nasıl başladığını bir görün\"",
+   "aciklama": "Sîrû 'gezin, dolaşın' demektir; seyir ve seyyar kelimeleri bu köktendir. Unzurû 'bakın' anlamındadır; nazar ve manzara aynı köktendir. İkisi de çoğula söylenen emirdir. Keyfe 'nasıl' demektir, keyfiyet ondan gelir. Bede'e 'başladı' demektir; iptida ve bidayet bu köktendir. Halk ise burada 'yaratma' anlamındadır.",
+   "akilda": "Sîrû: gezin; unzurû: bakın.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-muhacir",
+   "tur": "deyim",
+   "ornek": "29:26",
+   "kelimeler": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "innî mühâcirun ilâ rabbî",
+   "ar": "إِنِّي مُهَاجِرٌ إِلَىٰ رَبِّي",
+   "okunus": "innî mühâcirun ilâ rabbî",
+   "anlam": "Doğrusu ben Rabbimin dilediği yere hicret ediyorum",
+   "aciklama": "Mühâcir 'hicret eden' demektir; III. kalıpta işi yapanı bildirir. Hicret ve muhacir Türkçede de kullanılır; kökün asıl anlamı bırakıp ayrılmaktır. İlâ rabbî kelime kelime 'Rabbime' demektir; meal bunu 'Rabbimin dilediği yere' diye verir. İnnî 'doğrusu ben' anlamındadır ve sözü pekiştirir. Meale göre bu sözü İbrahim söyler.",
+   "akilda": "Mühâcir: hicret eden, bırakıp ayrılan.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ercu-ahir",
+   "tur": "deyim",
+   "ornek": "29:36",
+   "kelimeler": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ad": "ve'rcü'l-yevme'l-âhir",
+   "ar": "اعْبُدُوا اللَّهَ وَارْجُوا الْيَوْمَ الْآخِرَ",
+   "okunus": "u'büdu'llâhe ve'rcü'l-yevme'l-âhir",
+   "anlam": "Allah'a kulluk edin, ahiret gününe umut besleyin",
+   "aciklama": "U'büdû 'kulluk edin', urcû 'umut besleyin' demektir; ikisi de çoğula söylenen emirdir. Urcû ummak anlamındaki recâ kökündendir; Türkçedeki rica da bu kökten gelir. İbadet kelimesi u'büdû ile aynı köktendir. Yevm gün, âhir son demektir; el-yevme'l-âhir 'son gün', yani ahiret günüdür. Bu sözü Medyen halkına kardeşleri Şuayb söyler.",
+   "akilda": "Urcû: umut besleyin; el-yevme'l-âhir: ahiret günü.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ankebut",
+   "tur": "deyim",
+   "ornek": "29:41",
+   "kelimeler": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "ad": "le-beytü'l-ankebût",
+   "ar": "وَإِنَّ أَوْهَنَ الْبُيُوتِ لَبَيْتُ الْعَنْكَبُوتِ",
+   "okunus": "ve inne evhene'l-büyûti le-beytü'l-ankebût",
+   "anlam": "Evlerin en dayanıksızı ise şüphesiz örümceğin yuvasıdır",
+   "aciklama": "Ankebût örümcek demektir; Ankebût suresi adını bu kelimeden alır. Evhen üstünlük kalıbıdır: en dayanıksız. Kökü zayıflık ve gevşeklik bildirir. Beyt ev, büyût evler demektir; Türkçedeki beyit aynı kelimedir. Baştaki inne ve haberin başındaki le- sözü pekiştirir. Ayet, Allah'tan başka dostlar edinenlerin durumunu böyle bir yuva yapan örümceğe benzetir.",
+   "akilda": "Ankebût: örümcek; evhen: en dayanıksız.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-tenha-fahsa",
+   "tur": "deyim",
+   "ornek": "29:45",
+   "kelimeler": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ad": "inne's-salâte tenhâ",
+   "ar": "إِنَّ الصَّلَاةَ تَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنْكَرِ",
+   "okunus": "inne's-salâte tenhâ ani'l-fahşâi ve'l-münker",
+   "anlam": "muhakkak ki namaz hayasızlıktan ve fenalıktan alıkor",
+   "aciklama": "Salât namazdır; dişil bir kelime olduğu için fiil te ile başlar: tenhâ. Tenhâ 'alıkoyar, engeller' demektir; nehiy kelimesi bu köktendir. Neden alıkoyduğunu an edatı bildirir. Fahşâ' hayasızlıktır; fuhuş ve fahiş aynı köktendir. Münker 'fena, hoş görülmeyen iş' demektir; inkâr ile aynı köktendir. Baştaki inne sözü pekiştirir: muhakkak ki.",
+   "akilda": "Namaz hayasızlıktan ve fenalıktan alıkor.",
+   "kaynak": "gramer"
   }
  ]
 }

@@ -12048,5 +12048,78 @@
    "tayyare"
   ],
   "not": "Kuş anlamındaki tayr kelimesiyle aynı köktendir."
+ },
+ "N:حَدائِق": {
+  "anlam": "bahçeler",
+  "not": "Bahçe anlamındaki hadîka kelimesinin çoğuludur."
+ },
+ "V:أَكْنَن": {
+  "anlam": "gizlemek, içinde saklamak"
+ },
+ "N:فَوْج": {
+  "anlam": "topluluk, bölük, grup",
+  "not": "Çoğulu efvâcdır."
+ },
+ "V:فَزِعَ": {
+  "anlam": "korkmak, dehşete kapılmak"
+ },
+ "V:اقْتَتَلَ": {
+  "anlam": "birbiriyle dövüşmek, vuruşmak; savaşmak",
+  "akraba": [
+   "katil",
+   "maktul",
+   "mukatele"
+  ],
+  "not": "Öldürmek anlamındaki katl kökünün VIII. kalıbıdır."
+ },
+ "N:خائِف": {
+  "anlam": "korkan, korku içinde olan",
+  "akraba": [
+   "havf"
+  ]
+ },
+ "V:صَدَّقَ": {
+  "anlam": "doğrulamak, tasdik etmek; doğru çıkarmak, gerçekleştirmek",
+  "akraba": [
+   "tasdik",
+   "sadakat",
+   "sadık"
+  ]
+ },
+ "N:مُرْسِل": {
+  "anlam": "gönderen",
+  "akraba": [
+   "resul",
+   "irsal",
+   "risale"
+  ],
+  "not": "Aynı kökten mürsel, gönderilmiş demektir."
+ },
+ "N:مُحْضَر": {
+  "anlam": "(azap için) getirilen, huzura çıkarılan; hazır bulundurulan",
+  "akraba": [
+   "hazır",
+   "huzur",
+   "ihzar"
+  ]
+ },
+ "V:يُبْدِئُ": {
+  "anlam": "başlatmak, ilkin yapmak; ilk kez yaratmak",
+  "akraba": [
+   "iptida",
+   "bidayet"
+  ]
+ },
+ "N:نَشْأَة": {
+  "anlam": "yaratma, yaratılış; meydana gelme",
+  "akraba": [
+   "inşa",
+   "neşet",
+   "menşe"
+  ]
+ },
+ "N:ذَرْع": {
+  "anlam": "güç, takat; kol boyu, ölçü",
+  "not": "Dâka zer'an, içi daraldı demektir."
  }
 }
