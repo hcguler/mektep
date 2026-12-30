@@ -12534,5 +12534,112 @@
    "ısrar",
    "musır"
   ]
+ },
+ "N:كُرْه": {
+  "anlam": "zorluk, güçlük; isteksizlik, hoşlanmama",
+  "akraba": [
+   "kerih",
+   "mekruh",
+   "ikrah"
+  ]
+ },
+ "N:قُرْبان": {
+  "anlam": "yakınlık, yaklaşma aracı; kurban",
+  "akraba": [
+   "kurban",
+   "akraba",
+   "takriben"
+  ]
+ },
+ "V:عَزَمَ": {
+  "anlam": "kesinleşmek; kesin karar vermek",
+  "akraba": [
+   "azim",
+   "azimet"
+  ]
+ },
+ "V:تَأَخَّرَ": {
+  "anlam": "sonraya kalmak, geri kalmak; gecikmek",
+  "akraba": [
+   "tehir",
+   "teehhür",
+   "ahiret"
+  ]
+ },
+ "N:مَغانِم": {
+  "anlam": "ganimetler",
+  "akraba": [
+   "ganimet"
+  ],
+  "not": "Mağnem kelimesinin çoğuludur."
+ },
+ "V:أَثابَ": {
+  "anlam": "bahşetmek, karşılık olarak vermek",
+  "akraba": [
+   "sevap"
+  ]
+ },
+ "N:فُسُوق": {
+  "anlam": "yoldan çıkma, günaha dalma",
+  "akraba": [
+   "fısk",
+   "fasık"
+  ]
+ },
+ "V:فاءُ": {
+  "anlam": "dönmek, geri dönmek"
+ },
+ "V:تُقْسِطُ": {
+  "anlam": "adil davranmak",
+  "akraba": [
+   "taksit"
+  ]
+ },
+ "N:مَجِيد": {
+  "anlam": "şanlı, yüce",
+  "akraba": [
+   "Mecit",
+   "Macit",
+   "temcit"
+  ]
+ },
+ "N:رَجْع": {
+  "anlam": "dönüş, geri dönme",
+  "akraba": [
+   "rücu",
+   "irtica",
+   "müracaat"
+  ]
+ },
+ "N:مُعْتَد": {
+  "anlam": "haddi aşan, saldırgan",
+  "akraba": [
+   "adavet"
+  ]
+ },
+ "N:جارِيَة": {
+  "anlam": "akıp giden; gemi",
+  "akraba": [
+   "cari",
+   "cereyan",
+   "mecra"
+  ],
+  "not": "Çoğulu câriyât kelimesidir."
+ },
+ "N:مَحْرُوم": {
+  "anlam": "yoksul; yoksun bırakılmış",
+  "akraba": [
+   "mahrum",
+   "mahrumiyet",
+   "haram"
+  ]
+ },
+ "N:سَحَر": {
+  "anlam": "seher vakti, tan ağarmadan önceki vakit",
+  "akraba": [
+   "seher",
+   "sahur"
+  ],
+  "not": "Ayette çoğul biçimi olan eshâr geçer."
  }
 }
