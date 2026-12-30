@@ -7807,5 +7807,648 @@
    "hüküm",
    "mahkeme"
   ]
+ },
+ "N:كارِه": {
+  "anlam": "hoşlanmayan, istemeyen",
+  "akraba": [
+   "kerih",
+   "mekruh",
+   "ikrah"
+  ]
+ },
+ "N:بَأْساء": {
+  "anlam": "darlık, yoksulluk; sıkıntı",
+  "akraba": [
+   "beis"
+  ]
+ },
+ "N:رَجْفَة": {
+  "anlam": "şiddetli sarsıntı, deprem"
+ },
+ "V:يَتَضَرَّعُ": {
+  "anlam": "yalvarıp yakarmak, boyun bükerek dua etmek",
+  "akraba": [
+   "tazarru"
+  ]
+ },
+ "N:مَكْر": {
+  "anlam": "gizli düzen, tuzak, hile",
+  "not": "Râgıb el-İsfahânî'ye göre birini amacından ince bir yolla çevirmektir; iyi amaçla olanı da kötü amaçla olanı da vardır."
+ },
+ "N:ضُحًى": {
+  "anlam": "kuşluk vakti, güneşin yükseldiği vakit",
+  "akraba": [
+   "duha"
+  ]
+ },
+ "N:بَرَكَة": {
+  "anlam": "bolluk, bereket",
+  "akraba": [
+   "bereket",
+   "mübarek",
+   "tebrik"
+  ]
+ },
+ "N:ساحِر": {
+  "anlam": "büyücü, sihirbaz",
+  "akraba": [
+   "sihir",
+   "sihirbaz"
+  ]
+ },
+ "N:عَصا": {
+  "anlam": "değnek, asa",
+  "akraba": [
+   "asa"
+  ]
+ },
+ "N:هُنالِك": {
+  "anlam": "orada; o anda"
+ },
+ "N:أَبْيَض": {
+  "anlam": "beyaz, ak",
+  "akraba": [
+   "beyaz"
+  ],
+  "not": "Ayette dişil biçimi geçer, çünkü el kelimesi Arapçada dişildir."
+ },
+ "N:ناظِر": {
+  "anlam": "bakan, gören",
+  "akraba": [
+   "nazır",
+   "nazar",
+   "manzara"
+  ]
+ },
+ "V:تُرْجِي": {
+  "anlam": "ertelemek, bekletmek; geri bırakmak"
+ },
+ "N:مَدائِن": {
+  "anlam": "şehirler",
+  "akraba": [
+   "medeni",
+   "medeniyet",
+   "Medine"
+  ],
+  "not": "Şehir anlamındaki medine kelimesinin çoğuludur."
+ },
+ "N:حاشِر": {
+  "anlam": "toplayan, bir araya getiren",
+  "akraba": [
+   "haşir",
+   "mahşer"
+  ]
+ },
+ "N:مَدِينَة": {
+  "anlam": "şehir",
+  "akraba": [
+   "medeni",
+   "medeniyet",
+   "Medine"
+  ]
+ },
+ "N:سِنِين": {
+  "anlam": "yıllar; kuraklık yılları",
+  "akraba": [
+   "sene"
+  ]
+ },
+ "V:يَسْتَحْىِۦ": {
+  "anlam": "sağ bırakmak; çekinmek, utanmak",
+  "akraba": [
+   "hayat",
+   "hayâ",
+   "ihya"
+  ]
+ },
+ "V:اسْتَعِينُ": {
+  "anlam": "yardım istemek",
+  "akraba": [
+   "muavin",
+   "iane"
+  ]
+ },
+ "V:أَفْرِغْ": {
+  "anlam": "boşaltmak, dökmek; bol bol vermek",
+  "akraba": [
+   "feragat",
+   "ifrağ"
+  ]
+ },
+ "N:مُنقَلِب": {
+  "anlam": "dönen, geri dönen",
+  "akraba": [
+   "inkılap",
+   "kalp"
+  ]
+ },
+ "N:مَشْرِق": {
+  "anlam": "doğu, güneşin doğduğu yer",
+  "akraba": [
+   "şark",
+   "maşrık",
+   "işrak"
+  ]
+ },
+ "N:مَغْرِب": {
+  "anlam": "batı, güneşin battığı yer",
+  "akraba": [
+   "garp",
+   "mağrip",
+   "gurup"
+  ]
+ },
+ "N:رِجْز": {
+  "anlam": "azap, şiddetli ceza; pislik"
+ },
+ "N:يَمّ": {
+  "anlam": "deniz, derin su",
+  "simge": "deniz"
+ },
+ "V:بارَكَ": {
+  "anlam": "bereketlendirmek, mübarek kılmak",
+  "akraba": [
+   "mübarek",
+   "bereket",
+   "tebrik"
+  ]
+ },
+ "V:دَمَّرَ": {
+  "anlam": "yerle bir etmek, yıkıp yok etmek"
+ },
+ "V:نَكَثَ": {
+  "anlam": "sözünden caymak, andını bozmak",
+  "not": "Asıl anlamı bükülmüş ipi çözmektir; sözü bozmak bundan alınmıştır."
+ },
+ "N:طائِر": {
+  "anlam": "kuş; uğur ya da uğursuzluk",
+  "akraba": [
+   "tayyare"
+  ],
+  "not": "Eski Araplar kuşun uçuşundan uğur çıkarırdı; ayette kelime uğursuzluk anlamındadır."
+ },
+ "V:خَرَّ": {
+  "anlam": "yere düşmek, kapanmak; yıkılmak"
+ },
+ "N:لَيْلَة": {
+  "anlam": "gece, bir gece",
+  "akraba": [
+   "leyli"
+  ],
+  "simge": "gece"
+ },
+ "N:مِيقات": {
+  "anlam": "belirlenmiş vakit, buluşma vakti",
+  "akraba": [
+   "vakit",
+   "mikat",
+   "muvakkit"
+  ]
+ },
+ "N:ثَلاث": {
+  "anlam": "üç; otuz",
+  "akraba": [
+   "sülüs",
+   "teslis",
+   "müselles"
+  ],
+  "not": "Ayette otuz anlamındaki onluk biçimi geçer."
+ },
+ "N:بَلاء": {
+  "anlam": "sınama, imtihan",
+  "akraba": [
+   "bela",
+   "iptila",
+   "müptela"
+  ],
+  "not": "Hem nimetle hem sıkıntıyla deneme için kullanılır."
+ },
+ "V:خَلَفَ": {
+  "anlam": "yerine geçmek, ardından gelmek",
+  "akraba": [
+   "halef",
+   "halife",
+   "hilafet"
+  ]
+ },
+ "V:يَسُومُ": {
+  "anlam": "tattırmak, çektirmek"
+ },
+ "V:واعَدْ": {
+  "anlam": "sözleşmek, vade belirlemek",
+  "akraba": [
+   "vaat",
+   "vade",
+   "miat"
+  ]
+ },
+ "N:قُوَّة": {
+  "anlam": "kuvvet, güç",
+  "akraba": [
+   "kuvvet",
+   "kavi",
+   "takviye"
+  ]
+ },
+ "N:لَوْح": {
+  "anlam": "levha, üzerine yazı yazılan tahta",
+  "akraba": [
+   "levha"
+  ]
+ },
+ "N:كَلام": {
+  "anlam": "söz, konuşma",
+  "akraba": [
+   "kelam",
+   "kelime",
+   "mükâleme"
+  ]
+ },
+ "N:غَيّ": {
+  "anlam": "azgınlık, sapıklık",
+  "akraba": [
+   "iğva"
+  ]
+ },
+ "N:جَسَد": {
+  "anlam": "beden, gövde; heykel",
+  "akraba": [
+   "ceset"
+  ]
+ },
+ "N:ذِلَّة": {
+  "anlam": "alçaklık, horluk; aşağılanma",
+  "akraba": [
+   "zillet",
+   "zelil"
+  ]
+ },
+ "N:راحِم": {
+  "anlam": "acıyan, merhamet eden",
+  "akraba": [
+   "merhamet",
+   "rahmet",
+   "rahim"
+  ]
+ },
+ "V:عَجِلَ": {
+  "anlam": "acele etmek, ivmek",
+  "akraba": [
+   "acele",
+   "acil"
+  ]
+ },
+ "N:أَرْحَم": {
+  "anlam": "en merhametli",
+  "akraba": [
+   "merhamet",
+   "rahmet",
+   "rahim"
+  ]
+ },
+ "V:اخْتارَ": {
+  "anlam": "seçmek, seçip ayırmak",
+  "akraba": [
+   "muhtar",
+   "ihtiyari",
+   "hayır"
+  ]
+ },
+ "V:يَرْهَبُ": {
+  "anlam": "korkmak, çekinmek",
+  "akraba": [
+   "rahip",
+   "ruhban"
+  ]
+ },
+ "N:أُمِّيّ": {
+  "anlam": "ümmi, okuma yazması olmayan",
+  "akraba": [
+   "ümmi"
+  ]
+ },
+ "N:خَبِيثَة": {
+  "anlam": "çirkin, pis, murdar şey",
+  "akraba": [
+   "habis"
+  ]
+ },
+ "N:إِصْر": {
+  "anlam": "ağır yük, ağır sorumluluk"
+ },
+ "V:عَزَّرُ": {
+  "anlam": "saygı gösterip desteklemek"
+ },
+ "N:مَنّ": {
+  "anlam": "kudret helvası; iyiliği başa kakma",
+  "akraba": [
+   "minnet"
+  ]
+ },
+ "N:حُوت": {
+  "anlam": "balık, büyük balık",
+  "simge": "balik"
+ },
+ "N:غَمام": {
+  "anlam": "bulut",
+  "simge": "bulut"
+ },
+ "N:سَلْوَى": {
+  "anlam": "bıldırcın"
+ },
+ "N:عَشْرَة": {
+  "anlam": "on",
+  "akraba": [
+   "öşür",
+   "aşar",
+   "aşure"
+  ]
+ },
+ "N:مَشْرَب": {
+  "anlam": "su içilen yer; içecek",
+  "akraba": [
+   "meşrubat",
+   "şerbet",
+   "şurup"
+  ]
+ },
+ "N:مُصْلِح": {
+  "anlam": "düzelten, iyiliğe çalışan",
+  "akraba": [
+   "ıslah",
+   "sulh",
+   "salih"
+  ]
+ },
+ "N:مُعَذِّب": {
+  "anlam": "azap eden",
+  "akraba": [
+   "azap"
+  ]
+ },
+ "N:خاسِئ": {
+  "anlam": "aşağılık, kovulmuş"
+ },
+ "N:مَعْذِرَة": {
+  "anlam": "özür, mazeret",
+  "akraba": [
+   "mazeret",
+   "özür",
+   "mazur"
+  ]
+ },
+ "V:أَتْبَعَ": {
+  "anlam": "peşine düşmek, peşine takmak",
+  "akraba": [
+   "tabi",
+   "tebaa"
+  ]
+ },
+ "N:ظُلَّة": {
+  "anlam": "gölgelik; gölge yapan bulut"
+ },
+ "N:واقِع": {
+  "anlam": "düşen; gerçekleşen, meydana gelen",
+  "akraba": [
+   "vaka",
+   "vakıa",
+   "mevki"
+  ]
+ },
+ "N:غاوي": {
+  "anlam": "azgın, yoldan sapmış",
+  "akraba": [
+   "iğva"
+  ]
+ },
+ "N:مُبْطِل": {
+  "anlam": "batıla uyan, boş iş yapan",
+  "akraba": [
+   "batıl",
+   "iptal",
+   "butlan"
+  ]
+ },
+ "N:كَلْب": {
+  "anlam": "köpek",
+  "akraba": [
+   "kelp"
+  ]
+ },
+ "N:جِنَّة": {
+  "anlam": "delilik; cinler",
+  "akraba": [
+   "cinnet",
+   "cin",
+   "mecnun"
+  ]
+ },
+ "N:أَيّان": {
+  "anlam": "ne zaman"
+ },
+ "V:اقْتَرَبَ": {
+  "anlam": "yaklaşmak",
+  "akraba": [
+   "akraba",
+   "takriben",
+   "kurban"
+  ]
+ },
+ "V:يُلْحِدُ": {
+  "anlam": "doğru yoldan sapmak, eğriliğe kaymak",
+  "akraba": [
+   "ilhat",
+   "mülhit",
+   "lahit"
+  ]
+ },
+ "N:مَتِين": {
+  "anlam": "sağlam, çetin, güçlü",
+  "akraba": [
+   "metin",
+   "metanet"
+  ]
+ },
+ "N:هادِي": {
+  "anlam": "yol gösteren, doğru yola ileten",
+  "akraba": [
+   "hidayet",
+   "mühtedi"
+  ]
+ },
+ "N:مُرْسَى": {
+  "anlam": "gelip çatma, yerleşip durma; demir atma"
+ },
+ "N:وَقْت": {
+  "anlam": "vakit, belirli zaman",
+  "akraba": [
+   "vakit",
+   "muvakkat",
+   "mikat"
+  ]
+ },
+ "V:مَرَّ": {
+  "anlam": "geçmek, uğramak; sürüp gitmek",
+  "akraba": [
+   "mürur",
+   "müruruzaman"
+  ]
+ },
+ "V:كِيدُ": {
+  "anlam": "tuzak kurmak, düzen kurmak"
+ },
+ "N:حَمْل": {
+  "anlam": "yük; gebelik, karındaki çocuk",
+  "akraba": [
+   "hamile",
+   "hamal",
+   "tahammül"
+  ]
+ },
+ "V:بَطَشْ": {
+  "anlam": "kuvvetle yakalamak, tutmak"
+ },
+ "V:قَرَأَ": {
+  "anlam": "okumak",
+  "akraba": [
+   "Kur'an",
+   "kıraat",
+   "kari"
+  ]
+ },
+ "V:مَدَّ": {
+  "anlam": "uzatmak, sürüklemek; yaymak",
+  "akraba": [
+   "med",
+   "müddet",
+   "imdat"
+  ]
+ },
+ "N:أَصِيل": {
+  "anlam": "akşamüstü, gün batımına yakın vakit"
+ },
+ "N:خِيفَة": {
+  "anlam": "korku, ürperti",
+  "akraba": [
+   "havf"
+  ]
+ },
+ "N:غُدُوّ": {
+  "anlam": "sabah vakti, sabahın erken saati"
+ },
+ "N:طائِف": {
+  "anlam": "dolaşan; gelip dokunan vesvese",
+  "akraba": [
+   "tavaf",
+   "taife"
+  ]
+ },
+ "V:نَزَغَ": {
+  "anlam": "dürtmek, kışkırtmak; arayı bozmak"
+ },
+ "V:اسْتَعِذْ": {
+  "anlam": "sığınmak",
+  "akraba": [
+   "istiaze"
+  ]
+ },
+ "V:يُبْطِلَ": {
+  "anlam": "boşa çıkarmak, geçersiz kılmak",
+  "akraba": [
+   "iptal",
+   "batıl",
+   "butlan"
+  ]
+ },
+ "V:يُحِقَّ": {
+  "anlam": "gerçekleştirmek, hak olduğunu ortaya koymak",
+  "akraba": [
+   "hak",
+   "hakikat",
+   "tahkik"
+  ]
+ },
+ "V:وَجِلَتْ": {
+  "anlam": "ürpermek, kalbi titremek"
+ },
+ "N:عُنُق": {
+  "anlam": "boyun"
+ },
+ "N:رُعْب": {
+  "anlam": "korku, dehşet"
+ },
+ "V:اسْتَغاثَ": {
+  "anlam": "yardım dilemek, imdat istemek"
+ },
+ "V:غَشَّى": {
+  "anlam": "bürümek, örtmek, kaplamak"
+ },
+ "V:رَبَطْ": {
+  "anlam": "bağlamak; pekiştirmek",
+  "akraba": [
+   "rabıta",
+   "irtibat",
+   "raptiye"
+  ]
+ },
+ "V:أَسْمَعَ": {
+  "anlam": "işittirmek, duyurmak",
+  "akraba": [
+   "müstemi"
+  ]
+ },
+ "N:مَرْء": {
+  "anlam": "kişi, insan",
+  "akraba": [
+   "mürüvvet"
+  ]
+ },
+ "V:اسْتَفْتَحُ": {
+  "anlam": "zafer istemek, fetih istemek",
+  "akraba": [
+   "fetih",
+   "fatih",
+   "miftah"
+  ]
+ },
+ "V:حالَ": {
+  "anlam": "araya girmek, engel olmak",
+  "akraba": [
+   "hail"
+  ]
+ },
+ "N:حِجارَة": {
+  "anlam": "taş, taşlar",
+  "akraba": [
+   "Hacerülesvet"
+  ],
+  "simge": "tas"
+ },
+ "V:آوَى": {
+  "anlam": "barındırmak, sığındırmak"
+ },
+ "N:فُرْقان": {
+  "anlam": "hakkı batıldan ayıran; ayırt etme gücü",
+  "akraba": [
+   "fark",
+   "tefrik",
+   "fırka"
+  ]
+ },
+ "V:خانُ": {
+  "anlam": "hainlik etmek, emanete hıyanet etmek",
+  "akraba": [
+   "hain",
+   "hıyanet"
+  ]
+ },
+ "V:يَتَخَطَّفَ": {
+  "anlam": "kapıp götürmek"
+ },
+ "V:مَضَى": {
+  "anlam": "geçmek, geçip gitmek",
+  "akraba": [
+   "mazi"
+  ]
  }
 }

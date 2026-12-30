@@ -30,7 +30,7 @@ const EL = path.join(here, 'arapca');
 const ON = path.join(EL, '.onbellek');
 const CIKTI = path.join(KOK, 'docs', 'arapca', 'veri');
 const TASLAK = process.argv.includes('--taslak');
-const YAYINDA = [1, 2, 3, 4, 5, 6, 7, 8];               // ders paketi üretilen cüzler
+const YAYINDA = [1, 2, 3, 4, 5, 6, 7, 8, 9];               // ders paketi üretilen cüzler
 const DERS_KELIME = 8;             // sayfa başına en çok yeni kelime (lemma)
 const DERS_YAPI = 3;               // sayfa başına en çok yeni ek/edat/kalıp (otomatik bulunanlar)
 const EN_AZ = 3;                   // Kur'an'da bundan az geçen kelime öğretilmez (yalnızca dokun-gör)
@@ -158,7 +158,7 @@ function tanim(g) {
                 : var_(g, 'ADJ') ? 'sıfat' : var_(g, 'T') ? 'zaman zarfı' : var_(g, 'LOC') ? 'yer zarfı' : 'isim');
     } else p.push('harf (edat)');
     const vf = t.find((x) => x.startsWith('VF:'));
-    if (vf && +vf.slice(3) > 1) p.push(BAB[+vf.slice(3)]);
+    if (vf && +vf.slice(3) > 1) p.push(g.kok && [...g.kok].length === 4 ? 'dört harfli (rubâî) kök' : BAB[+vf.slice(3)]);
     const k = t.find((x) => KISI[x]); if (k) p.push(KISI[k]);
     else { const s = t.find((x) => SAYI[x]); if (s && g.tur !== 'P') p.push(SAYI[s]); }
     const h = t.find((x) => HAL[x]); if (h) p.push(HAL[h]);
@@ -250,6 +250,9 @@ function tanzilKelimeler(ay) {
         const yalin = out[i].replace(/^[ۖ-ۭ]+ /, '');
         if (/^(?:وَ|فَ)?(?:يَا|هَا)$/.test(yalin)) out = [...out.slice(0, i), out[i] + ' ' + out[i + 1], ...out.slice(i + 2)];
     }
+    // Tanzil'de iki, Corpus'ta tek kelime sayılan öteki yerler (yâ'bne ümm, il yâsîn, ve en levi): sonraki kelimeyle birleşir
+    const bir = { '20:94': 1, '37:130': 2, '72:16': 0 }[ay.k];
+    if (bir !== undefined) out = [...out.slice(0, bir), out[bir] + ' ' + out[bir + 1], ...out.slice(bir + 2)];
     if (out.length !== ay.w.length) dur(`${ay.k}: Tanzil (${out.length}) ile Corpus (${ay.w.length}) kelime sayısı tutmuyor`);
     return { metin: t, kelimeler: out };
 }
