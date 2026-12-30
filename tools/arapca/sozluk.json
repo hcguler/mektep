@@ -10299,5 +10299,329 @@
   "anlam": "gömlekler, giysiler",
   "simge": "elbise",
   "not": "Gömlek, giysi anlamındaki sirbâl kelimesinin çoğuludur."
+ },
+ "V:سَلَكَ": {
+  "anlam": "sokmak, içine katmak; bir yola girmek, yürümek",
+  "akraba": [
+   "meslek",
+   "sülûk"
+  ]
+ },
+ "N:مَعْلُوم": {
+  "anlam": "belli, bilinen",
+  "akraba": [
+   "malum",
+   "ilim",
+   "âlim"
+  ]
+ },
+ "N:مَجْنُون": {
+  "anlam": "deli, cinlenmiş",
+  "akraba": [
+   "mecnun",
+   "cin",
+   "cinnet"
+  ]
+ },
+ "V:ظَلَّ": {
+  "anlam": "bir hâlde kalmak, koyulmak; olmak, kesilmek",
+  "not": "Kâne gibi isim cümlesinin başına gelir."
+ },
+ "V:يَعْرُجُ": {
+  "anlam": "yukarı çıkmak, yükselmek",
+  "akraba": [
+   "miraç",
+   "uruç"
+  ]
+ },
+ "V:أَلْهَى": {
+  "anlam": "oyalamak, avundurmak; alıkoymak"
+ },
+ "N:مَسْحُور": {
+  "anlam": "büyülenmiş, kendisine sihir yapılmış",
+  "akraba": [
+   "sihir",
+   "sihirbaz"
+  ]
+ },
+ "V:سَوَّى": {
+  "anlam": "düzenleyip biçim vermek, düzeltmek; eşitlemek",
+  "akraba": [
+   "tesviye",
+   "müsavi",
+   "seviye"
+  ]
+ },
+ "V:أَسْقَيْ": {
+  "anlam": "sulamak, içirmek, su vermek",
+  "akraba": [
+   "saki",
+   "saka"
+  ]
+ },
+ "N:وارِث": {
+  "anlam": "geriye kalan, mirasçı, varis",
+  "akraba": [
+   "varis",
+   "miras",
+   "veraset"
+  ]
+ },
+ "N:جانّ": {
+  "anlam": "cin, cinler; çevik yılan",
+  "akraba": [
+   "cin",
+   "cinnet",
+   "mecnun"
+  ]
+ },
+ "N:رَجِيم": {
+  "anlam": "kovulmuş, taşlanmış",
+  "akraba": [
+   "recim"
+  ],
+  "not": "Kökü taş atmak anlamındadır."
+ },
+ "N:بُرُوج": {
+  "anlam": "burçlar; yüksek kaleler",
+  "akraba": [
+   "burç"
+  ],
+  "not": "Burç kelimesinin çoğuludur."
+ },
+ "N:شِهاب": {
+  "anlam": "parlak ateş, alev; akan yıldız",
+  "akraba": [
+   "şahap"
+  ],
+  "simge": "ates"
+ },
+ "N:صَلْصال": {
+  "anlam": "kuru balçık, kurumuş çamur",
+  "simge": "toprak"
+ },
+ "N:سُرُر": {
+  "anlam": "sedirler, tahtlar",
+  "akraba": [
+   "serir"
+  ],
+  "not": "Serir kelimesinin çoğuludur."
+ },
+ "N:مُخْرَج": {
+  "anlam": "çıkarılan, çıkarılmış; çıkarma, çıkış",
+  "akraba": [
+   "ihraç",
+   "hariç",
+   "mahreç"
+  ]
+ },
+ "N:سَبْعَة": {
+  "anlam": "yedi"
+ },
+ "N:مُتَقابِل": {
+  "anlam": "karşılıklı, karşı karşıya olan",
+  "akraba": [
+   "mukabil",
+   "mukabele",
+   "kıble"
+  ]
+ },
+ "N:جُزْء": {
+  "anlam": "bölüm, parça, kısım",
+  "akraba": [
+   "cüz",
+   "ecza"
+  ]
+ },
+ "N:حَمَإ": {
+  "anlam": "kara balçık, koyu renkli çamur",
+  "simge": "toprak"
+ },
+ "N:مَسْنُون": {
+  "anlam": "işlenebilen, biçim verilmiş; bekleyip değişmiş"
+ },
+ "N:مُصْبِح": {
+  "anlam": "sabaha giren, sabahlayan",
+  "akraba": [
+   "sabah"
+  ]
+ },
+ "V:قَنَطُ": {
+  "anlam": "umudunu kesmek, ümitsizliğe düşmek"
+ },
+ "N:حِجْر": {
+  "anlam": "Hicr (yer adı); yasak, engel; akıl",
+  "akraba": [
+   "hücre",
+   "hacir",
+   "mahcur"
+  ]
+ },
+ "V:يَنْحِتُ": {
+  "anlam": "yontmak, oymak"
+ },
+ "N:أَيْكَة": {
+  "anlam": "sık ağaçlık; Eyke (yer adı)",
+  "simge": "agac"
+ },
+ "V:اخْفِضْ": {
+  "anlam": "indirmek, alçaltmak"
+ },
+ "N:نُطْفَة": {
+  "anlam": "nutfe; az miktarda sıvı, damla",
+  "akraba": [
+   "nutfe"
+  ]
+ },
+ "N:مَنافِع": {
+  "anlam": "faydalar, yararlar",
+  "akraba": [
+   "menfaat"
+  ],
+  "not": "Menfaat kelimesinin çoğuludur."
+ },
+ "N:لَوْن": {
+  "anlam": "renk; çeşit, tür",
+  "akraba": [
+   "elvan"
+  ]
+ },
+ "N:شَجَر": {
+  "anlam": "ağaç, ağaçlar; bitki",
+  "akraba": [
+   "şecere"
+  ],
+  "simge": "agac"
+ },
+ "N:ثَقَل": {
+  "anlam": "yük, ağırlık",
+  "akraba": [
+   "sıklet",
+   "sakil"
+  ],
+  "not": "Ayette çoğul biçimi eskâl (yükler) geçer."
+ },
+ "N:حِمار": {
+  "anlam": "eşek, merkep",
+  "not": "Ayette çoğul biçimi hamîr (merkepler) geçer."
+ },
+ "N:مُسَخَّرَة": {
+  "anlam": "boyun eğdirilmiş, hizmete verilmiş",
+  "akraba": [
+   "musahhar",
+   "teshir"
+  ]
+ },
+ "N:مُسْتَكْبِر": {
+  "anlam": "büyüklük taslayan, kibirli",
+  "akraba": [
+   "kibir",
+   "kebir",
+   "tekebbür"
+  ]
+ },
+ "N:سَقْف": {
+  "anlam": "tavan, çatı"
+ },
+ "N:قَواعِد": {
+  "anlam": "temeller, esaslar; evlilik umudu kalmamış yaşlı kadınlar",
+  "akraba": [
+   "kaide"
+  ],
+  "not": "Temel anlamında kaide kelimesinin çoğuludur."
+ },
+ "V:تَمِيدَ": {
+  "anlam": "sarsılmak, sallanmak"
+ },
+ "N:مُتَكَبِّر": {
+  "anlam": "büyüklenen, kibirlenen; (Allah'ın adı olarak) ulu olan",
+  "akraba": [
+   "kibir",
+   "mütekebbir",
+   "tekebbür"
+  ]
+ },
+ "V:خَسَفَ": {
+  "anlam": "yere batırmak, yerin dibine geçirmek; (ay) tutulmak",
+  "akraba": [
+   "husuf"
+  ]
+ },
+ "N:داخِر": {
+  "anlam": "boyun eğen, alçalan"
+ },
+ "V:يَجْأَرُ": {
+  "anlam": "yalvararak sığınmak, feryat ederek yardım dilemek"
+ },
+ "N:أَعْلَى": {
+  "anlam": "en üstün, en yüce",
+  "akraba": [
+   "âlâ",
+   "âli",
+   "ulvi"
+  ]
+ },
+ "V:اشْتَهَتْ": {
+  "anlam": "canı istemek, arzu etmek; beğenmek",
+  "akraba": [
+   "iştah",
+   "şehvet",
+   "iştiha"
+  ]
+ },
+ "N:شارِب": {
+  "anlam": "içen",
+  "akraba": [
+   "şarap",
+   "şerbet",
+   "meşrubat"
+  ]
+ },
+ "V:يَسْتَعْتِبُ": {
+  "anlam": "özür dileyip hoşnutluk istemek; (edilgen) özrü dinlenmek",
+  "akraba": [
+   "itap"
+  ]
+ },
+ "V:اسْتَخَفَّ": {
+  "anlam": "hafif bulmak, kolayca taşımak; hafife almak",
+  "akraba": [
+   "hafif",
+   "istihfaf",
+   "tahfif"
+  ]
+ },
+ "N:إِيتاء": {
+  "anlam": "verme, vermek"
+ },
+ "V:نَفِدَ": {
+  "anlam": "tükenmek, bitmek"
+ },
+ "N:أَعْجَمِيّ": {
+  "anlam": "yabancı, dili Arapça olmayan",
+  "akraba": [
+   "Acem",
+   "acemi"
+  ]
+ },
+ "N:جُوع": {
+  "anlam": "açlık"
+ },
+ "N:رَغَد": {
+  "anlam": "bol bol, bolluk içinde"
+ },
+ "N:قانِت": {
+  "anlam": "boyun eğen, gönülden itaat eden",
+  "akraba": [
+   "kunut"
+  ]
+ },
+ "V:عاقَبَ": {
+  "anlam": "ceza vermek, yapılana karşılık vermek",
+  "akraba": [
+   "ukubet",
+   "akıbet",
+   "takip"
+  ]
  }
 }
