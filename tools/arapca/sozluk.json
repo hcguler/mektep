@@ -11082,5 +11082,326 @@
    "münker",
    "inkâr"
   ]
+ },
+ "V:يُبْدِلَ": {
+  "anlam": "yerine başkasını vermek, değiştirmek",
+  "akraba": [
+   "bedel",
+   "tebdil",
+   "mübadele"
+  ]
+ },
+ "N:سَبَب": {
+  "anlam": "yol; sebep, vasıta",
+  "akraba": [
+   "sebep",
+   "müsebbip"
+  ]
+ },
+ "N:يُسْر": {
+  "anlam": "kolay olan, kolaylık",
+  "akraba": [
+   "müyesser"
+  ]
+ },
+ "N:سَدّ": {
+  "anlam": "sed, engel; iki yanı kapatan dağ",
+  "akraba": [
+   "set"
+  ]
+ },
+ "N:عَرْض": {
+  "anlam": "gösterme, sunma; genişlik",
+  "akraba": [
+   "arz",
+   "maruz",
+   "itiraz"
+  ]
+ },
+ "N:بُكْرَة": {
+  "anlam": "sabah, günün ilk vakti"
+ },
+ "N:سَوِيّ": {
+  "anlam": "sağlam, kusursuz; düz, dosdoğru",
+  "akraba": [
+   "müsavi",
+   "seviye",
+   "tesviye"
+  ]
+ },
+ "N:مِحْراب": {
+  "anlam": "mabet, ibadet yeri",
+  "akraba": [
+   "mihrap"
+  ]
+ },
+ "N:عاقِر": {
+  "anlam": "kısır"
+ },
+ "N:مَوالِي": {
+  "anlam": "yerine geçecek yakınlar, akrabalar",
+  "akraba": [
+   "mevla",
+   "veli",
+   "vali"
+  ],
+  "not": "Mevlâ kelimesinin çoğuludur."
+ },
+ "N:هَيِّن": {
+  "anlam": "kolay",
+  "akraba": [
+   "ehven"
+  ]
+ },
+ "N:تَقِيّ": {
+  "anlam": "sakınan, Allah'a karşı gelmekten sakınan",
+  "akraba": [
+   "takva",
+   "müttaki"
+  ]
+ },
+ "N:جِذْع": {
+  "anlam": "ağaç gövdesi, kütük",
+  "simge": "agac"
+ },
+ "V:تَقَرَّ": {
+  "anlam": "(göz) aydın olmak, sevinmek; yerinde durmak",
+  "akraba": [
+   "karar",
+   "istikrar"
+  ],
+  "not": "Göz anlamındaki ayn kelimesiyle birlikte sevinmeyi anlatır: gözü aydın olmak."
+ },
+ "V:نَذَرْ": {
+  "anlam": "adamak, adak adamak",
+  "akraba": [
+   "nezir"
+  ]
+ },
+ "N:غَفْلَة": {
+  "anlam": "gaflet, habersizlik",
+  "akraba": [
+   "gafil",
+   "iğfal"
+  ]
+ },
+ "V:تَنَزَّلَتْ": {
+  "anlam": "inmek",
+  "akraba": [
+   "nüzul",
+   "tenezzül",
+   "menzil"
+  ]
+ },
+ "N:شَهَوَة": {
+  "anlam": "şehvet, nefsin aşırı isteği",
+  "akraba": [
+   "şehvet",
+   "iştah"
+  ]
+ },
+ "N:أَيْمَن": {
+  "anlam": "sağ, sağ yandaki",
+  "akraba": [
+   "yemin",
+   "meymenet"
+  ]
+ },
+ "V:اصْطَبِرْ": {
+  "anlam": "sabırla devam etmek, sabırlı olmak",
+  "akraba": [
+   "sabır"
+  ],
+  "not": "Sabır kökünün VIII. kalıbıdır; sad harfinin yanında te harfi tı olmuştur."
+ },
+ "V:يَنۢبَغِي": {
+  "anlam": "yaraşmak, uygun düşmek"
+ },
+ "V:انشَقَّ": {
+  "anlam": "yarılmak",
+  "akraba": [
+   "inşikak",
+   "şık",
+   "meşakkat"
+  ]
+ },
+ "N:فَرْد": {
+  "anlam": "tek, tek başına",
+  "akraba": [
+   "fert",
+   "ferdî",
+   "münferit"
+  ]
+ },
+ "V:يَسَّرَ": {
+  "anlam": "kolaylaştırmak",
+  "akraba": [
+   "müyesser"
+  ]
+ },
+ "N:تَذْكِرَة": {
+  "anlam": "öğüt, hatırlatma",
+  "akraba": [
+   "tezkire",
+   "zikir",
+   "müzakere"
+  ]
+ },
+ "V:آنَسَ": {
+  "anlam": "görmek, sezmek",
+  "akraba": [
+   "ünsiyet",
+   "enis",
+   "munis"
+  ]
+ },
+ "N:كُبْرَى": {
+  "anlam": "(daha, en) büyük",
+  "akraba": [
+   "kübra",
+   "ekber",
+   "kebir"
+  ],
+  "not": "Ekber kelimesinin dişilidir."
+ },
+ "N:عُقْدَة": {
+  "anlam": "düğüm, bağ",
+  "akraba": [
+   "ukde",
+   "akit",
+   "akide"
+  ]
+ },
+ "V:قَذَفَ": {
+  "anlam": "bırakmak, atmak"
+ },
+ "V:يَكْفُلُ": {
+  "anlam": "bakmak, bakımını üstlenmek",
+  "akraba": [
+   "kefil",
+   "kefalet",
+   "tekeffül"
+  ]
+ },
+ "N:طَرِيقَة": {
+  "anlam": "yol, tutum; din",
+  "akraba": [
+   "tarikat",
+   "tarik"
+  ]
+ },
+ "N:شَتَّى": {
+  "anlam": "türlü türlü, çeşit çeşit; ayrı ayrı"
+ },
+ "V:تَزَكَّى": {
+  "anlam": "arınmak, temizlenmek",
+  "akraba": [
+   "zekât",
+   "tezkiye"
+  ]
+ },
+ "N:أَبْقَى": {
+  "anlam": "daha devamlı, daha kalıcı",
+  "akraba": [
+   "baki",
+   "beka",
+   "ibka"
+  ]
+ },
+ "V:تَلْقَفُ": {
+  "anlam": "yutmak, kapıp yutmak"
+ },
+ "V:حُمِّلَ": {
+  "anlam": "(birine) yük taşıtılmak, yükletilmek",
+  "akraba": [
+   "hamal",
+   "tahmil",
+   "hamile"
+  ]
+ },
+ "N:غَفّار": {
+  "anlam": "çok bağışlayan",
+  "akraba": [
+   "mağfiret",
+   "istiğfar"
+  ]
+ },
+ "V:طالَ": {
+  "anlam": "uzamak, uzun sürmek"
+ },
+ "N:عاكِف": {
+  "anlam": "bağlanıp ayrılmayan; ibadet için bir yerde kalan",
+  "akraba": [
+   "itikâf"
+  ]
+ },
+ "V:بَصُرَتْ": {
+  "anlam": "görmek, farkına varmak",
+  "akraba": [
+   "basiret",
+   "basar"
+  ]
+ },
+ "V:حَرِّقُ": {
+  "anlam": "yakmak, iyice yakmak",
+  "akraba": [
+   "mahrukat",
+   "ihrak"
+  ]
+ },
+ "V:نُسِفَتْ": {
+  "anlam": "savurmak, ufalayıp dağıtmak"
+ },
+ "N:داعِي": {
+  "anlam": "davetçi, çağıran",
+  "akraba": [
+   "davet",
+   "dua",
+   "dava"
+  ]
+ },
+ "N:قَيُّوم": {
+  "anlam": "her an yarattıklarını gözetip duran",
+  "akraba": [
+   "kıyam",
+   "kaim",
+   "ikamet"
+  ]
+ },
+ "V:وَسْوَسَ": {
+  "anlam": "vesvese vermek, fısıldamak",
+  "akraba": [
+   "vesvese"
+  ]
+ },
+ "V:طَفِقَ": {
+  "anlam": "(bir işe) koyulmak, başlamak"
+ },
+ "V:غَوَى": {
+  "anlam": "yolunu şaşırmak, azmak",
+  "akraba": [
+   "iğva"
+  ]
+ },
+ "N:مَعِيشَة": {
+  "anlam": "geçim, geçimlik",
+  "akraba": [
+   "maişet",
+   "iaşe"
+  ]
+ },
+ "N:صُحُف": {
+  "anlam": "kitaplar, yazılı sayfalar",
+  "akraba": [
+   "sahife",
+   "mushaf",
+   "sahaf"
+  ],
+  "simge": "kitap",
+  "not": "Sahîfe kelimesinin çoğuludur."
+ },
+ "N:آناء": {
+  "anlam": "saatler, vakitler",
+  "not": "Çoğul bir kelimedir."
  }
 }

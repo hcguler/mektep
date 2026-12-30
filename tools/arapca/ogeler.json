@@ -8558,6 +8558,460 @@
    "aciklama": "Tecidü 'bulursun' demektir; başındaki se- geleceği bildirir, sondaki nî 'beni' anlamındadır: beni bulacaksın. İn şâe'llâh, 'Allah dilerse' demektir ve Türkçeye inşallah olarak geçmiştir. Fiil iki nesne alır: beni ve sabreden. Sâbir, sabr kökünün yapan kalıbıdır. Bu söz Musa'nın söz verişidir.",
    "akilda": "Setecidünî: beni bulacaksın; sâbir: sabreden.",
    "kaynak": "gramer"
+  },
+  {
+   "id": "d-firak",
+   "tur": "deyim",
+   "ornek": "18:78",
+   "kelimeler": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "hâzâ firâku beynî ve beynik",
+   "ar": "هَٰذَا فِرَاقُ بَيْنِي وَبَيْنِكَ",
+   "okunus": "hâzâ firâku beynî ve beynik",
+   "anlam": "İşte bu, seninle benim ayrılmamızı gerektiriyor",
+   "aciklama": "Firâk ayrılık demektir; Türkçedeki fark, fırka ve tefrika aynı köktendir. Beyn iki şeyin arası anlamındadır ve ardından gelen ismi esreli yapar. Burada 'aramızda' sözü iki ayrı zamirle kurulur: beynî 'benim aram', beynike 'senin aran'. Kelime karşılığı 'bu, benimle senin aranın ayrılışıdır' olur. Söz, Musa'nın duvar için söylediklerinden sonra arkadaşından gelir.",
+   "akilda": "Firâk: ayrılık; beyn: ara.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-einuni",
+   "tur": "deyim",
+   "ornek": "18:95",
+   "kelimeler": [
+    7,
+    8
+   ],
+   "ad": "fe-e'înûnî bi-kuvveh",
+   "ar": "فَأَعِينُونِي بِقُوَّةٍ",
+   "okunus": "fe-e'înûnî bi-kuvveh",
+   "anlam": "Bana gücünüzle yardım edin",
+   "aciklama": "E'înû, 'yardım edin' anlamında çoğul bir emirdir ve IV. kalıptandır. Kökü yardım demek olan avn'dır; Türkçedeki iane, muavin ve muavenet bu köktendir. Sondaki -nî 'bana' anlamındadır; araya giren nun, fiili zamire bağlar. Bi- harfi burada 'ile' demektir: kuvvetle. Zülkarneyn vergi önerenlere bu cevabı verir.",
+   "akilda": "Avn: yardım; e'înûnî: bana yardım edin.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-midad",
+   "tur": "deyim",
+   "ornek": "18:109",
+   "kelimeler": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ad": "lev kâne'l-bahru midâdâ",
+   "ar": "لَوْ كَانَ الْبَحْرُ مِدَادًا لِكَلِمَاتِ رَبِّي",
+   "okunus": "lev kâne'l-bahru midâden li-kelimâti rabbî",
+   "anlam": "Rabbimin sözlerini yazmak için denizler mürekkep olsa",
+   "aciklama": "Midâd mürekkep demektir; uzatmak ve arttırmak anlamındaki medd kökünden gelir. Ayetin sonundaki meded de aynı köktendir; Türkçedeki medet, imdat ve müddet gibi. Bahr deniz demektir; bahriye bu köktendir. Kelimât, kelime sözünün çoğuludur; başındaki li- 'için' anlamını verir. Lev, gerçekleşmemiş bir durumu varsayar: deniz mürekkep olsaydı.",
+   "akilda": "Midâd: mürekkep; bahr: deniz.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-amel-salih",
+   "tur": "deyim",
+   "ornek": "18:110",
+   "kelimeler": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "ad": "felya'mel amelen sâlihâ",
+   "ar": "فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا",
+   "okunus": "felya'mel amelen sâlihan ve lâ yüşrik bi-ibâdeti rabbihî ehadâ",
+   "anlam": "yararlı iş işlesin ve Rabbine kullukta hiç ortak koşmasın",
+   "aciklama": "Felya'mel kelimesindeki lâm, üçüncü şahsa emir bildirir: işlesin. Asıl okunuşu li'dir; başına fe gelince esresi düşer. Amelen sâlihan, yararlı bir iş demektir; amel ve salih Türkçede de yaşar. Lâ yüşrik bir yasaklamadır: ortak koşmasın; şirk ve müşrik aynı köktendir. Ehad 'bir kimse' demektir, olumsuz sözde 'hiç kimse' anlamını verir.",
+   "akilda": "Amel-i sâlih: yararlı iş; şirk: ortak koşma.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-istial",
+   "tur": "deyim",
+   "ornek": "19:4",
+   "kelimeler": [
+    7,
+    8,
+    9
+   ],
+   "ad": "ve'şte'ale'r-ra'sü şeybâ",
+   "ar": "وَاشْتَعَلَ الرَّأْسُ شَيْبًا",
+   "okunus": "ve'şte'ale'r-ra'sü şeybâ",
+   "anlam": "saçlarım ağardı",
+   "aciklama": "İşte'ale, alev alıp tutuşmak demektir ve VIII. kalıptandır; Türkçedeki şule ve meşale aynı köktendir. Ra's baş, şeyb saçın ağarması anlamındadır. Kelime karşılığı 'baş, ak saçla tutuştu' olur: saça yayılan aklık, her yanı saran aleve benzetilir. Sondaki -en, tutuşmanın hangi bakımdan olduğunu açıklar. Söz, Zekeriya'nın duasında geçer.",
+   "akilda": "Şeyb: saçın ağarması; işte'ale: tutuştu.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-dusen-nun-yeku",
+   "tur": "dilbilgisi",
+   "ornek": "19:20",
+   "kelimeler": [
+    9,
+    10,
+    11
+   ],
+   "ad": "Kâne fiilinde düşen nun: lem ekü",
+   "ar": "وَلَمْ أَكُ بَغِيًّا",
+   "okunus": "ve lem ekü bağiyyâ",
+   "anlam": "ben kötü kadın da olmadığım halde",
+   "aciklama": "Kâne fiilinin 'olurum' anlamındaki biçimi ekûnü'dür. Başına lem gelince fiil cezm olur, uzun ünlü düşer: lem ekün, olmadım. Bu çok kullanılan fiilde, söyleyişi hafifletmek için sondaki nun da düşebilir: lem ekü. Anlam değişmez. Zekeriya'ya söylenen ve lem tekü şey'en sözünde de nun düşmüştür: sen bir şey değilken.",
+   "akilda": "Lem ekü ile lem ekün aynı anlamdadır: olmadım.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-leyte",
+   "tur": "dilbilgisi",
+   "ornek": "19:23",
+   "kelimeler": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "ad": "Dilek bildiren leyte: keşke",
+   "ar": "يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا",
+   "okunus": "yâ leytenî mittü kable hâzâ",
+   "anlam": "Keşke ben bundan önce ölmüş olsaydım",
+   "aciklama": "Leyte, gerçekleşmesi beklenmeyen bir dileği bildirir: keşke. İnne gibi isim cümlesinin başına gelir ve ismini mansûb yapar. Ona bitişen -nî 'ben' demektir: keşke ben. Başındaki yâ, sözün duygusunu güçlendirir. Mittü 'öldüm' demektir; mevt ve mevta aynı köktendir. Kable önce, hâzâ bu anlamındadır: bundan önce.",
+   "akilda": "Yâ leytenî: keşke ben.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-abdullah",
+   "tur": "deyim",
+   "ornek": "19:30",
+   "kelimeler": [
+    2,
+    3,
+    4
+   ],
+   "ad": "innî abdu'llâh",
+   "ar": "إِنِّي عَبْدُ اللَّهِ",
+   "okunus": "innî abdu'llâh",
+   "anlam": "Ben şüphesiz Allah'ın kuluyum",
+   "aciklama": "İnnî, inne ile 'ben' zamirinin birleşmesidir: şüphesiz ben. Abd kul demektir; ibadet, mabet ve âbid aynı köktendir. Abdu'llâh bir isim tamlamasıdır: Allah'ın kulu. Türkçedeki Abdullah adı bu tamlamadır. Cümlede fiil yoktur; Türkçeye 'kuluyum' diye çevrilir. Meryem'in gösterdiği çocuk sözüne böyle başlar.",
+   "akilda": "Abd: kul; Abdullah: Allah'ın kulu.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-lisan-sidk",
+   "tur": "deyim",
+   "ornek": "19:50",
+   "kelimeler": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "lisâne sıdkın aliyyâ",
+   "ar": "وَجَعَلْنَا لَهُمْ لِسَانَ صِدْقٍ عَلِيًّا",
+   "okunus": "ve ce'alnâ lehüm lisâne sıdkın aliyyâ",
+   "anlam": "Onların her dilde üstün şekilde anılmalarını sağladık",
+   "aciklama": "Lisân dil demektir; Türkçedeki lisan bu kelimedir. Burada dilin kendisi değil, dillerde anılmak anlatılır. Sıdk doğruluk demektir; sadık, sıddık ve sadakat aynı köktendir. Lisâne sıdkın, kelime karşılığıyla 'doğruluk dili' tamlamasıdır: doğru ve güzel biçimde anılma. Aliyyen yüce, üstün demektir ve lisân kelimesinin sıfatıdır.",
+   "akilda": "Lisân: dil; sıdk: doğruluk.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-succeden-bukiyy",
+   "tur": "deyim",
+   "ornek": "19:58",
+   "kelimeler": [
+    27,
+    28,
+    29
+   ],
+   "ad": "harrû sücceden ve bükiyyâ",
+   "ar": "خَرُّوا سُجَّدًا وَبُكِيًّا",
+   "okunus": "harrû sücceden ve bükiyyâ",
+   "anlam": "ağlayarak secdeye kapanırlardı",
+   "aciklama": "Harra yere kapanmak demektir; harrû çoğuludur. Sücced, secde eden anlamındaki sâcid kelimesinin çoğuludur; secde, mescit ve seccade aynı köktendir. Bükiyy ağlayanlar demektir ve ağlamak anlamındaki bükâ ile aynı köktendir. İki kelime de hâl bildirir: secde ederek ve ağlayarak kapanırlardı. Bu yüzden ikisi de mansûbdur.",
+   "akilda": "Sücced: secde edenler; bükiyy: ağlayanlar.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-istabir-ibadet",
+   "tur": "deyim",
+   "ornek": "19:65",
+   "kelimeler": [
+    6,
+    7,
+    8
+   ],
+   "ad": "fa'büdhü va'stabir li-ibâdetih",
+   "ar": "فَاعْبُدْهُ وَاصْطَبِرْ لِعِبَادَتِهِ",
+   "okunus": "fa'büdhü va'stabir li-ibâdetih",
+   "anlam": "Öyleyse Ona ibadette sabırlı ol",
+   "aciklama": "U'büd 'kulluk et' anlamında emirdir; ibadet ve mabut aynı köktendir. Istabir, sabır kökünün VIII. kalıbından emirdir: sabırla devam et. Bu kalıpta köke bir te eklenir; sad harfinin yanında bu te, tı harfine dönüşür ve söyleyiş kolaylaşır. Li-ibâdetihî 'O'na kulluk için, kullukta' demektir. Sondaki -hî zamiri Allah'a döner.",
+   "akilda": "Istabir: sabırla devam et.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-kella",
+   "tur": "dilbilgisi",
+   "ornek": "19:79",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "Sözü geri çeviren kellâ: hayır",
+   "ar": "كَلَّا سَنَكْتُبُ مَا يَقُولُ",
+   "okunus": "kellâ, senektübü mâ yekûl",
+   "anlam": "Hayır, söylediğini yazacağız",
+   "aciklama": "Kellâ, önce söylenen sözü ya da düşünceyi geri çevirir: hayır, öyle değil. Lâ edatı fiili olumsuz yapar; kellâ ise fiile bağlanmaz, tek başına bir cevap gibidir ve ardından yeni bir cümle başlar. Burada, kendisine mal ve çocuk verileceğini söyleyen kimsenin sözü reddedilir. Senektübü 'yazacağız' demektir; kitap ve kâtip aynı köktendir.",
+   "akilda": "Kellâ: hayır, asla öyle değil.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-vudd",
+   "tur": "deyim",
+   "ornek": "19:96",
+   "kelimeler": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "lehümü'r-rahmânü vüddâ",
+   "ar": "سَيَجْعَلُ لَهُمُ الرَّحْمَٰنُ وُدًّا",
+   "okunus": "seyec'alü lehümü'r-rahmânü vüddâ",
+   "anlam": "Rahman sevgili kılacaktır",
+   "aciklama": "Vüdd sevgi demektir; meveddet ve Allah'ın Vedûd ismi aynı köktendir. Seyec'alü, kılmak ve var etmek anlamındaki ceale fiilinin geleceğidir. Kelime karşılığı 'Rahman onlar için bir sevgi var edecek' olur; meal bunu 'sevgili kılacaktır' diye verir. Lehüm 'onlar için' demektir; ardından el- takısı geldiği için lehümü okunur.",
+   "akilda": "Vüdd: sevgi.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-salat-zikr",
+   "tur": "deyim",
+   "ornek": "20:14",
+   "kelimeler": [
+    9,
+    10,
+    11
+   ],
+   "ad": "ve ekımi's-salâte li-zikrî",
+   "ar": "وَأَقِمِ الصَّلَاةَ لِذِكْرِي",
+   "okunus": "ve ekımi's-salâte li-zikrî",
+   "anlam": "Beni anmak için namaz kıl",
+   "aciklama": "Ekım, ayakta tutmak ve hakkıyla yapmak anlamındaki fiilin emridir; namaz için 'kıl' demektir. Kıyam, kamet ve ikamet aynı köktendir. Salât namazdır. Zikr anmak ve hatırlamak anlamındadır; sonundaki -î burada 'Beni' demektir. Li- harfi namazın amacını gösterir: Beni anmak için. Söz, Allah'ın Musa'ya seslenişinde geçer.",
+   "akilda": "Zikr: anma; li-zikrî: Beni anmak için.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ukde",
+   "tur": "deyim",
+   "ornek": "20:27",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "va'hlül ukdeten min lisânî",
+   "ar": "وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي",
+   "okunus": "va'hlül ukdeten min lisânî",
+   "anlam": "dilimin düğümünü çöz",
+   "aciklama": "Uhlül 'çöz' demektir; Türkçedeki hal, halletmek ve tahlil aynı köktendir. Ukde düğüm anlamındadır; akit ve akide de bu kökten gelir, bağlamak anlamı taşır. Min lisânî 'dilimden' demektir; sondaki -î 'benim' anlamını verir. Ukdeten belirsiz geldiği için kelime karşılığı 'dilimden bir düğüm' olur. Musa, sözünü iyi anlasınlar diye böyle dua eder.",
+   "akilda": "Ukde: düğüm; lisân: dil.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-ikil-emir",
+   "tur": "dilbilgisi",
+   "ornek": "20:44",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "İki kişiye emir: izhebâ, kûlâ",
+   "ar": "فَقُولَا لَهُ قَوْلًا لَيِّنًا",
+   "okunus": "fe-kûlâ lehû kavlen leyyinâ",
+   "anlam": "Ona yumuşak söz söyleyin",
+   "aciklama": "Arapçada iki kişiye verilen emrin ayrı bir biçimi vardır. Tek kişiye kul 'söyle', iki kişiye kûlâ 'ikiniz söyleyin', daha çok kişiye kûlû 'söyleyin' denir. Sondaki uzun -â, emrin iki kişiye olduğunu gösterir: burada Musa ile kardeşi. Bir önceki ayetteki izhebâ da 'ikiniz gidin' demektir. Kavl söz, leyyin yumuşak anlamındadır.",
+   "akilda": "Emrin sonunda uzun -â: ikiniz yapın.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-la-tehafa",
+   "tur": "deyim",
+   "ornek": "20:46",
+   "kelimeler": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ad": "innenî me'akümâ esme'u ve erâ",
+   "ar": "لَا تَخَافَا إِنَّنِي مَعَكُمَا أَسْمَعُ وَأَرَىٰ",
+   "okunus": "lâ tehâfâ innenî me'akümâ esme'u ve erâ",
+   "anlam": "Korkmayın … Ben sizinle beraberim; görür ve işitirim",
+   "aciklama": "Lâ tehâfâ, iki kişiye yasaklamadır: ikiniz korkmayın; havf korku demektir. İnnenî 'şüphesiz Ben' anlamındadır. Me'a beraberlik bildirir; Türkçedeki maiyet bu kelimeden gelir. Ona bitişen -kümâ, iki kişi için 'siz' zamiridir. Esme'u 'işitirim', erâ 'görürüm' demektir. Söz, Musa ile kardeşine söylenir.",
+   "akilda": "Me'akümâ: ikinizle beraber.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-minha-halaknakum",
+   "tur": "deyim",
+   "ornek": "20:55",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "minhâ halaknâküm",
+   "ar": "مِنْهَا خَلَقْنَاكُمْ وَفِيهَا نُعِيدُكُمْ",
+   "okunus": "minhâ halaknâküm ve fîhâ nu'îdüküm",
+   "anlam": "Sizi yerden yarattık, oraya döndüreceğiz",
+   "aciklama": "Minhâ 'ondan', fîhâ 'onun içine' demektir. Sondaki -hâ zamiri, önceki ayetlerde anılan yere döner; yer anlamındaki ard Arapçada dişil sayıldığı için zamir de dişildir. Halaknâküm 'sizi yarattık' demektir; halk, hâlik ve mahluk aynı köktendir. Nu'îdü, geri döndürmek anlamındadır; iade ve avdet bu köktendir.",
+   "akilda": "Halaka: yarattı; iade: geri döndürme.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-hayrun-ebka",
+   "tur": "deyim",
+   "ornek": "20:73",
+   "kelimeler": [
+    12,
+    13,
+    14
+   ],
+   "ad": "va'llâhu hayrun ve ebkâ",
+   "ar": "وَاللَّهُ خَيْرٌ وَأَبْقَىٰ",
+   "okunus": "va'llâhu hayrun ve ebkâ",
+   "anlam": "Allah'ın vereceği mükafat daha iyi ve daha devamlıdır",
+   "aciklama": "Hayr burada 'daha iyi' demektir. Ebkâ, kalıcı olmak anlamındaki beka kökünden üstünlük kalıbıdır: daha kalıcı; Türkçedeki baki aynı köktendir. Kelime karşılığı 'Allah daha hayırlı ve daha kalıcıdır' olur; meal bunu Allah'ın vereceği mükâfat diye açıklar. Firavun kendi azabı için ebkâ demişti; iman eden sihirbazlar aynı kelimeyle cevap verir.",
+   "akilda": "Ebkâ: daha kalıcı, daha devamlı.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-gaffar",
+   "tur": "deyim",
+   "ornek": "20:82",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "ve innî le-ğaffârun li-men tâb",
+   "ar": "وَإِنِّي لَغَفَّارٌ لِمَنْ تَابَ",
+   "okunus": "ve innî le-ğaffârun li-men tâb",
+   "anlam": "Doğrusu Ben, tevbe edeni … bağışlarım",
+   "aciklama": "Ğaffâr, bağışlamak kökünden mübalağa kalıbıdır: çok bağışlayan. Mağfiret ve istiğfar aynı köktendir. Başındaki le- pekiştirme lamıdır ve inne ile birlikte gelir. Li-men 'o kimse için ki' demektir. Tâbe, dönmek ve tövbe etmek anlamındadır. Ayetin devamı tövbeye, inanmayı, yararlı iş işlemeyi ve doğru yola girmeyi ekler.",
+   "akilda": "Ğaffâr: çok bağışlayan; tâbe: tövbe etti.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-sevvelet",
+   "tur": "deyim",
+   "ornek": "20:96",
+   "kelimeler": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "ad": "ve kezâlike sevvelet lî nefsî",
+   "ar": "وَكَذَٰلِكَ سَوَّلَتْ لِي نَفْسِي",
+   "okunus": "ve kezâlike sevvelet lî nefsî",
+   "anlam": "Nefsim böyle yaptırdı",
+   "aciklama": "Sevvele, bir işi güzel ve kolay göstermek demektir ve II. kalıptandır. Sonundaki -t, öznenin dişil olduğunu bildirir; nefs Arapçada dişil sayılır. Lî 'bana', nefsî 'nefsim' anlamındadır. Kezâlike 'işte böyle' demektir. Söz Samiri'nindir; Musa'nın sorusuna verdiği cevap bununla biter. Meal fiili 'yaptırdı' diye karşılar.",
+   "akilda": "Sevvelet: hoş gösterdi; nefsî: nefsim.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-hems",
+   "tur": "deyim",
+   "ornek": "20:108",
+   "kelimeler": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "ad": "felâ tesme'u illâ hemsâ",
+   "ar": "وَخَشَعَتِ الْأَصْوَاتُ لِلرَّحْمَٰنِ فَلَا تَسْمَعُ إِلَّا هَمْسًا",
+   "okunus": "ve haşe'ati'l-asvâtü li'r-rahmâni felâ tesme'u illâ hemsâ",
+   "anlam": "Sesler Rahman'ın heybetinden kısılmıştır; ancak bir fısıltı işitirsin",
+   "aciklama": "Haşe'a, boyun eğip alçalmak demektir; Türkçedeki huşu aynı köktendir. Asvât, ses anlamındaki savt kelimesinin çoğuludur; insan dışındaki çoğullar dişil sayıldığı için fiil de dişil gelir. Hems fısıltı, çok hafif ses demektir. Lâ ile illâ birlikte sınırlama yapar: fısıltıdan başka bir şey işitmezsin.",
+   "akilda": "Savt: ses; hems: fısıltı.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-zidni-ilm",
+   "tur": "deyim",
+   "ornek": "20:114",
+   "kelimeler": [
+    14,
+    15,
+    16,
+    17
+   ],
+   "ad": "rabbi zidnî ılmâ",
+   "ar": "وَقُلْ رَبِّ زِدْنِي عِلْمًا",
+   "okunus": "ve kul rabbi zidnî ılmâ",
+   "anlam": "\"Rabbim! ilmimi artır\" de",
+   "aciklama": "Zid 'artır' demektir; Türkçedeki ziyade aynı köktendir. Sondaki -nî 'beni' anlamındadır; kelime karşılığı 'beni ilimce artır' olur. Rabbi kelimesinde hem seslenme edatı hem de 'benim' anlamındaki uzun -î düşmüştür; geriye kalan esre onu gösterir. Ilmen, neyin artırılacağını açıklar. Kul 'de ki' demektir: bu duayı söylemesi istenir.",
+   "akilda": "Rabbi zidnî ılmâ: Rabbim, ilmimi artır.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-maise-danka",
+   "tur": "deyim",
+   "ornek": "20:124",
+   "kelimeler": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "ma'îşeten dankâ",
+   "ar": "فَإِنَّ لَهُ مَعِيشَةً ضَنْكًا",
+   "okunus": "fe-inne lehû ma'îşeten dankâ",
+   "anlam": "onun dar bir geçimi olur",
+   "aciklama": "Ma'îşet geçim demektir; yaşamak anlamındaki kökten gelir. Türkçedeki maişet ve iaşe de bu köktendir. Dank dar ve sıkıntılı anlamındadır, geçimin nasıl olduğunu bildirir. Lehû 'onun için vardır' demektir. İnne'nin ismi sona kalmıştır; ma'îşeten bu yüzden mansûbdur. Söz, Allah'ın Kitap'ından yüz çeviren kimse hakkındadır.",
+   "akilda": "Ma'îşet: geçim; dank: dar.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-vemur-ehlek",
+   "tur": "deyim",
+   "ornek": "20:132",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "ve'mür ehleke bi's-salâh",
+   "ar": "وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا",
+   "okunus": "ve'mür ehleke bi's-salâti va'stabir aleyhâ",
+   "anlam": "Ehline namaz kılmalarını emret, kendin de onda devamlı ol",
+   "aciklama": "Emretmek fiilinin emri tek başına mür diye söylenir; başına vav gelince kökteki hemze yeniden okunur: ve'mür. Ehl aile ve yakınlar demektir; ahali aynı köktendir. Bi's-salâti 'namazı' anlamındadır: bu fiil, emredilen şeyi bi- harfiyle alır. Istabir 'sabırla devam et' demektir. Aleyhâ kelimesindeki -hâ namaza döner, çünkü salât dişil bir kelimedir.",
+   "akilda": "Ehl: aile, yakınlar; ıstabir: devam et.",
+   "kaynak": "gramer"
   }
  ]
 }
