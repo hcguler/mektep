@@ -12859,5 +12859,91 @@
   "akraba": [
    "nebi"
   ]
+ },
+ "N:طَبَق": {
+  "anlam": "kat kat, birbiri üzerine; tabaka",
+  "akraba": [
+   "tabaka",
+   "mutabık",
+   "tatbik"
+  ]
+ },
+ "V:غَدَ": {
+  "anlam": "sabah erkenden gitmek, erken çıkmak"
+ },
+ "N:حاقَّة": {
+  "anlam": "gerçekleşecek olan, kıyamet",
+  "akraba": [
+   "hak",
+   "hakikat",
+   "tahakkuk"
+  ],
+  "not": "Kıyamet için söylenen bu kelime surenin de adıdır."
+ },
+ "N:راضِيَة": {
+  "anlam": "hoşnut olan; hoşnut olunan, hoş",
+  "akraba": [
+   "rıza",
+   "razı"
+  ]
+ },
+ "N:دانِيَة": {
+  "anlam": "yakın; aşağı sarkmış",
+  "akraba": [
+   "dünya"
+  ]
+ },
+ "N:صاحِبَة": {
+  "anlam": "eş, kadın eş; arkadaş",
+  "akraba": [
+   "sahip",
+   "sohbet",
+   "sahabe"
+  ],
+  "not": "Bu ayette kişinin eşi anlamındadır."
+ },
+ "V:أَدْبَرَ": {
+  "anlam": "sırt çevirmek, arkasını dönmek; dönüp gitmek",
+  "akraba": [
+   "tedbir",
+   "müdebbir"
+  ]
+ },
+ "N:مُصَلّي": {
+  "anlam": "namaz kılan",
+  "akraba": [
+   "salat",
+   "salavat",
+   "musalla"
+  ]
+ },
+ "N:نُصُب": {
+  "anlam": "dikili taş, put",
+  "akraba": [
+   "nasip",
+   "mansıp"
+  ]
+ },
+ "N:قُرْءان": {
+  "anlam": "okuma, okunuş; Kur'an",
+  "akraba": [
+   "kıraat",
+   "kurra"
+  ],
+  "not": "Allah'ın kitabının adı bu kelimedir; bu ayette okuma anlamında kullanılır."
+ },
+ "N:مِزاج": {
+  "anlam": "katkı, karışım; içeceğe katılan şey",
+  "akraba": [
+   "mizaç",
+   "imtizaç"
+  ]
+ },
+ "N:لَهَب": {
+  "anlam": "alev",
+  "akraba": [
+   "iltihap"
+  ],
+  "simge": "ates"
  }
 }

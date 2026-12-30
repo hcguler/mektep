@@ -1,6 +1,8 @@
 {
  "_aciklama": "Quranic Arabic Corpus v0.4 çözümlemesinde ayetin anlamıyla açıkça çelişen etiketlerin düzeltmesi. Anahtar sure:ayet:kelime:parça, değer Corpus biçiminde etiket dizisi (lemma ve kök değişmez). Değerin başındaki \"N>\" kelime türünü de değiştirir.",
  "duzeltme": {
+  "2:222:3:2": "ROOT:حيض|LEM:مَحِيض|M|GEN",
+  "2:222:10:2": "ROOT:حيض|LEM:مَحِيض|M|GEN",
   "4:105:10:1": "PERF|VF:4|ROOT:رأي|LEM:رَأَى|3MS",
   "4:105:13:1": "IMPF|VF:1|ROOT:كون|LEM:كانَ|FAM:كَان|2MS|MOOD:JUS",
   "4:159:11:2": "ROOT:قوم|LEM:قِيامَة|F|GEN",
@@ -896,7 +898,10 @@
   "65:6:8:1": "IMPF|VF:3|ROOT:ضرر|LEM:يُضارَّ|2MP|MOOD:JUS",
   "65:6:18:1": "IMPF|VF:1|ROOT:وضع|LEM:وَضَعَ|3FP|MOOD:SUBJ",
   "65:7:20:1": "PERF|VF:4|ROOT:أتي|LEM:آتَى|3MS",
+  "69:18:4:1": "IMPF|VF:1|ROOT:خفي|LEM:يَخْفَى|3FS|MOOD:IND",
   "69:25:9:1": "IMPF|VF:4|PASS|ROOT:أتي|LEM:آتَى|1S|MOOD:JUS",
+  "71:23:3:1": "IMPF|VF:1|ROOT:وذر|LEM:يَذَرَ|2MP|MOOD:JUS",
+  "71:23:6:1": "IMPF|VF:1|ROOT:وذر|LEM:يَذَرَ|2MP|MOOD:JUS",
   "74:52:7:1": "IMPF|VF:4|PASS|ROOT:أتي|LEM:آتَى|3MS|MOOD:SUBJ",
   "80:18:2:1": "INTG|ROOT:أيي|LEM:أَيّ|GEN"
  }
