@@ -12641,5 +12641,154 @@
    "sahur"
   ],
   "not": "Ayette çoğul biçimi olan eshâr geçer."
+ },
+ "V:تَواصَ": {
+  "anlam": "birbirine vasiyet etmek, birbirine öğütlemek",
+  "akraba": [
+   "vasiyet",
+   "tavsiye",
+   "vasi"
+  ]
+ },
+ "N:هَنِيئ": {
+  "anlam": "afiyetle; afiyet veren, hoş"
+ },
+ "N:سَمُوم": {
+  "anlam": "içe işleyen kavurucu sıcak; çok sıcak rüzgar",
+  "akraba": [
+   "sam yeli"
+  ]
+ },
+ "N:قِسْمَة": {
+  "anlam": "paylaşma, paylaştırma; pay",
+  "akraba": [
+   "kısmet",
+   "taksim",
+   "kısım"
+  ]
+ },
+ "N:مُنتَهَى": {
+  "anlam": "son sınır, son varış yeri",
+  "akraba": [
+   "nihayet",
+   "intiha",
+   "nihai"
+  ]
+ },
+ "N:داع": {
+  "anlam": "çağıran, davet eden",
+  "akraba": [
+   "davet",
+   "dua",
+   "davetiye"
+  ],
+  "not": "Aslı dâî kelimesidir; bu ayette sondaki ye düşmüştür."
+ },
+ "V:بَقِيَ": {
+  "anlam": "kalmak, baki olmak; geri bırakmak",
+  "akraba": [
+   "baki",
+   "bakiye",
+   "beka"
+  ],
+  "not": "Geri bırakmak anlamı IV. kalıptadır."
+ },
+ "V:يُمْنَى": {
+  "anlam": "akıtılmak, atılmak",
+  "akraba": [
+   "meni"
+  ]
+ },
+ "N:مُدَّكِر": {
+  "anlam": "öğüt alan, düşünüp ibret alan",
+  "akraba": [
+   "zikir",
+   "tezkere",
+   "müzakere"
+  ]
+ },
+ "N:بَيان": {
+  "anlam": "konuşma, anlatma; açıklama",
+  "akraba": [
+   "beyan",
+   "beyanname",
+   "beyyine"
+  ]
+ },
+ "N:عَصْف": {
+  "anlam": "ekin yaprağı, kabuk, saman"
+ },
+ "V:تَنفُذُ": {
+  "anlam": "aşıp geçmek, bir yandan öbür yana geçmek",
+  "akraba": [
+   "nüfuz",
+   "infaz"
+  ]
+ },
+ "N:فِراش": {
+  "anlam": "yatak, döşek",
+  "akraba": [
+   "mefruşat",
+   "tefriş"
+  ],
+  "not": "Ayetteki furuş bu kelimenin çoğuludur."
+ },
+ "N:رُمّان": {
+  "anlam": "nar, nar ağacı",
+  "simge": "meyve"
+ },
+ "N:مَيْمَنَة": {
+  "anlam": "sağ taraf; uğur, bereket",
+  "akraba": [
+   "meymenet",
+   "yemin"
+  ]
+ },
+ "N:مَشْأَمَة": {
+  "anlam": "sol taraf; uğursuzluk",
+  "akraba": [
+   "şom",
+   "meşum"
+  ]
+ },
+ "N:ثُلَّة": {
+  "anlam": "topluluk, bir bölük insan"
+ },
+ "N:بِكْر": {
+  "anlam": "bakire, el değmemiş",
+  "akraba": [
+   "bakire",
+   "bekâret",
+   "bakir"
+  ],
+  "not": "Ayetteki ebkâr bu kelimenin çoğuludur."
+ },
+ "N:مَرْفُوعَة": {
+  "anlam": "yükseltilmiş, yüksek",
+  "akraba": [
+   "terfi",
+   "irtifa"
+  ]
+ },
+ "V:قَسَتْ": {
+  "anlam": "katılaşmak, sertleşmek",
+  "akraba": [
+   "kasvet",
+   "kasavet"
+  ]
+ },
+ "N:فِدْيَة": {
+  "anlam": "fidye, kurtulmalık",
+  "akraba": [
+   "fidye",
+   "feda",
+   "fedai"
+  ]
+ },
+ "V:فاتَ": {
+  "anlam": "elden çıkmak, kaçırılmak",
+  "akraba": [
+   "fevt"
+  ]
  }
 }
