@@ -11671,5 +11671,218 @@
    "rükû",
    "rekât"
   ]
+ },
+ "V:كَسَوْ": {
+  "anlam": "giydirmek",
+  "akraba": [
+   "kisve",
+   "kisvet"
+  ],
+  "not": "Kisve, giysi demektir; Kâbe'nin örtüsüne de kisve denir."
+ },
+ "N:فَواكِه": {
+  "anlam": "meyveler",
+  "akraba": [
+   "meyve"
+  ],
+  "not": "Meyve anlamındaki fakihe kelimesinin çoğuludur."
+ },
+ "N:آكِل": {
+  "anlam": "yiyen"
+ },
+ "N:مَعِين": {
+  "anlam": "gözle görülüp akan su, pınar; kaynak suyu"
+ },
+ "N:غَمْرَة": {
+  "anlam": "gaflet, sapıklık içine dalmışlık; sıkıntı, şiddet",
+  "not": "Asıl anlamı, insanı kaplayıp örten derin sudur."
+ },
+ "V:يَتَدَبَّرُ": {
+  "anlam": "derinlemesine düşünmek, sonunu düşünmek",
+  "akraba": [
+   "tedbir",
+   "tedebbür",
+   "müdebbir"
+  ]
+ },
+ "N:مُبْلِس": {
+  "anlam": "ümitsiz kalan, ümidini kesen"
+ },
+ "V:سَحَرُ": {
+  "anlam": "aldatmak, büyülemek",
+  "akraba": [
+   "sihir",
+   "sihirbaz"
+  ]
+ },
+ "N:بَرْزَخ": {
+  "anlam": "engel, iki şey arasındaki perde",
+  "akraba": [
+   "berzah"
+  ]
+ },
+ "N:نَسَب": {
+  "anlam": "soy, soy yakınlığı",
+  "akraba": [
+   "nesep",
+   "nispet",
+   "münasebet"
+  ],
+  "not": "Ayette çoğul biçimi olan ensâb geçer."
+ },
+ "V:فَرَضَ": {
+  "anlam": "farz kılmak, kesin olarak belirlemek",
+  "akraba": [
+   "farz",
+   "farziyet"
+  ]
+ },
+ "N:مُشْرِكَة": {
+  "anlam": "Allah'a ortak koşan (kadın)",
+  "akraba": [
+   "müşrik",
+   "şirk",
+   "şerik"
+  ]
+ },
+ "N:زانِيَة": {
+  "anlam": "zina eden (kadın)",
+  "akraba": [
+   "zina",
+   "zani"
+  ]
+ },
+ "N:زان": {
+  "anlam": "zina eden (erkek)",
+  "akraba": [
+   "zina",
+   "zani"
+  ]
+ },
+ "N:إِفْك": {
+  "anlam": "yalan, iftira, uydurma",
+  "not": "Asıl anlamı bir şeyi yönünden çevirmektir; gerçeği çarpıttığı için yalana da ifk denir."
+ },
+ "N:امْرِئ": {
+  "anlam": "kişi, insan"
+ },
+ "V:يَغُضُّ": {
+  "anlam": "bakışını çevirmek, sakınmak; (gözü, sesi) kısmak, indirmek"
+ },
+ "N:عَوْرَة": {
+  "anlam": "mahrem yer, açığa vurulması istenmeyen şey",
+  "akraba": [
+   "avret"
+  ]
+ },
+ "N:تابِع": {
+  "anlam": "hizmetinde bulunan; tabi olan, izleyen",
+  "akraba": [
+   "tabi",
+   "tabiiyet",
+   "ittiba"
+  ]
+ },
+ "N:جَيْب": {
+  "anlam": "yaka, yaka açıklığı",
+  "akraba": [
+   "cep"
+  ],
+  "not": "Ayette çoğul biçimi olan cüyûb geçer."
+ },
+ "N:مُبَيِّنَة": {
+  "anlam": "açıklayıcı, apaçık",
+  "akraba": [
+   "beyan",
+   "beyanname"
+  ]
+ },
+ "N:نِكاح": {
+  "anlam": "evlenme, nikâh",
+  "akraba": [
+   "nikâh"
+  ]
+ },
+ "N:مِصْباح": {
+  "anlam": "ışık, lamba, kandil",
+  "akraba": [
+   "sabah"
+  ],
+  "simge": "isik",
+  "not": "Sabah kelimesiyle aynı köktendir; çoğulu mesâbîhtir."
+ },
+ "N:مُبارَكَة": {
+  "anlam": "bereketli, mübarek",
+  "akraba": [
+   "bereket",
+   "mübarek",
+   "tebrik"
+  ]
+ },
+ "V:أَضاءَ": {
+  "anlam": "aydınlatmak, ışık vermek; aydınlanmak",
+  "akraba": [
+   "ziya"
+  ]
+ },
+ "V:تُنكِحُ": {
+  "anlam": "evlendirmek, nikâhlamak",
+  "akraba": [
+   "nikâh"
+  ]
+ },
+ "V:يَسْتَعْفِفْ": {
+  "anlam": "iffetli davranmak, sakınmak",
+  "akraba": [
+   "iffet",
+   "afif",
+   "afife"
+  ]
+ },
+ "N:صافَّة": {
+  "anlam": "sıra sıra dizilen, kanat açıp sıra tutan",
+  "akraba": [
+   "saf"
+  ]
+ },
+ "N:طاعَة": {
+  "anlam": "itaat, boyun eğme",
+  "akraba": [
+   "itaat",
+   "muti"
+  ]
+ },
+ "N:عَمَّة": {
+  "anlam": "hala",
+  "not": "Amca anlamındaki amm kelimesinin dişilidir."
+ },
+ "N:خالَة": {
+  "anlam": "teyze",
+  "not": "Dayı anlamındaki hâl kelimesinin dişilidir."
+ },
+ "N:تَقْدِير": {
+  "anlam": "ölçüye göre düzenleme, takdir",
+  "akraba": [
+   "takdir",
+   "kader",
+   "miktar"
+  ]
+ },
+ "N:نُشُور": {
+  "anlam": "yeniden diriltme, canlandırma",
+  "akraba": [
+   "neşir",
+   "neşriyat",
+   "intişar"
+  ]
+ },
+ "N:سُوق": {
+  "anlam": "çarşı, pazar",
+  "akraba": [
+   "sevk"
+  ]
+ },
+ "N:ثُبُور": {
+  "anlam": "yok oluş, helak"
  }
 }
