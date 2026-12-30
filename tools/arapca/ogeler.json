@@ -13027,6 +13027,494 @@
    "aciklama": "Cümlede iki şart yan yana gelir ve ikisinin de cevabı fe ile başlar. Li bir şeyin kişinin yararına, alâ ise zararına olduğunu anlatır. Türkçedeki leh ve aleyh kelimeleri bu iki harfin zamir almış biçimidir. Nefs burada kişinin kendisidir. Sâlih yararlı, iyi demektir; ıslah aynı köktendir. Esâe 'kötülük yaptı' anlamındadır ve IV. kalıptandır.",
    "akilda": "Li lehine, alâ aleyhine olanı bildirir.",
    "kaynak": "gramer"
+  },
+  {
+   "id": "d-afak-enfus",
+   "tur": "deyim",
+   "ornek": "41:53",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ad": "fi'l-âfâkı ve fî enfüsihim",
+   "ar": "سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنْفُسِهِمْ",
+   "okunus": "senürîhim âyâtinâ fi'l-âfâkı ve fî enfüsihim",
+   "anlam": "varlığımızın belgelerini onlara hem dış dünyada ve hem de kendi içlerinde göstereceğiz",
+   "aciklama": "Âfâk, ufuk kelimesinin çoğuludur; ufuklar, yani dış dünya demektir. Enfüs, nefs kelimesinin çoğuludur; enfüsihim 'kendi içleri' anlamındadır. Senürîhim fiilindeki se gelecek zaman bildirir, sondaki him 'onlara' demektir: onlara göstereceğiz. Âyât, belgeler ve işaretler demektir. Fî edatı iki kez söylenir ve iki yeri ayrı ayrı gösterir.",
+   "akilda": "Âfâk: ufuklar, dış dünya; enfüs: kendi içleri.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-hukmuhu-ilallah",
+   "tur": "deyim",
+   "ornek": "42:10",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "fe-hukmühû ila'llâh",
+   "ar": "وَمَا اخْتَلَفْتُمْ فِيهِ مِنْ شَيْءٍ فَحُكْمُهُ إِلَى اللَّهِ",
+   "okunus": "ve me'hteleftüm fîhi min şey'in fe-hukmühû ila'llâh",
+   "anlam": "Ayrılığa düştüğünüz herhangi bir şeyde hüküm vermek, Allah'a aittir",
+   "aciklama": "İhteleftüm, 'ayrılığa düştünüz' demektir; ihtilaf ve muhalefet kelimeleri aynı köktendir. Cümlenin başındaki mâ, şart anlamı taşır: hangi şeyde olursa. Min şey'in bu anlamı tamamlar ve 'herhangi bir şey' demek olur. Hükmühû, 'onun hükmü' anlamındadır. İla'llâh, 'Allah'a' demektir; cümleye 'Allah'a aittir' anlamını verir.",
+   "akilda": "İhtilaf edilen her şeyde hüküm Allah'a aittir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-ke-mislihi",
+   "tur": "dilbilgisi",
+   "ornek": "42:11",
+   "kelimeler": [
+    14,
+    15,
+    16
+   ],
+   "ad": "Pekiştiren kâf: ke-mislihî",
+   "ar": "لَيْسَ كَمِثْلِهِ شَيْءٌ",
+   "okunus": "leyse ke-mislihî şey'",
+   "anlam": "O'nun benzeri hiçbir şey yoktur",
+   "aciklama": "Ke 'gibi', misl 'benzer' demektir. Yaygın açıklamaya göre buradaki ke, yeni bir anlam eklemez, olumsuzluğu pekiştirir: O'nun benzeri hiçbir şey yoktur. Ke bir edat olduğu için ardından gelen mislihî esrelidir. Leyse 'değildir, yoktur' demektir; ismi sondaki şey'ün olduğundan bu kelime ötrelidir. Belirsiz isim olumsuz cümlede 'hiçbir' anlamı kazanır. Misil ve misal kelimeleri misl ile aynı köktendir.",
+   "akilda": "Leyse ke-mislihî şey': O'nun benzeri hiçbir şey yoktur.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ekimud-din",
+   "tur": "deyim",
+   "ornek": "42:13",
+   "kelimeler": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "ad": "en ekîmu'd-dîn",
+   "ar": "أَنْ أَقِيمُوا الدِّينَ وَلَا تَتَفَرَّقُوا فِيهِ",
+   "okunus": "en ekîmu'd-dîne ve lâ teteferrakû fîh",
+   "anlam": "Dine bağlı kalın, onda ayrılığa düşmeyin",
+   "aciklama": "Ekîmû, 'ayakta tutun, doğru yapın' demektir; kıyam ve ikamet kelimeleri aynı köktendir. Namaz için söylenen 'kılın' emri de bu fiildir. Teteferrakû 'ayrılığa düşersiniz' demektir; başına lâ gelince yasak olur ve sondaki nun düşer. Fırka ve tefrika kelimeleri bu köktendir. Baştaki en, buyurulan şeyi açıklar ve 'diye' anlamı verir.",
+   "akilda": "Dini ayakta tutun, onda ayrılığa düşmeyin.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-latif-ibadih",
+   "tur": "deyim",
+   "ornek": "42:19",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "Allâhü latîfün bi-ibâdih",
+   "ar": "اللَّهُ لَطِيفٌ بِعِبَادِهِ",
+   "okunus": "Allâhü latîfün bi-ibâdih",
+   "anlam": "Allah, kullarına lütufta bulunandır",
+   "aciklama": "Latîf, 'lütufta bulunan' demektir; lütuf kelimesiyle aynı köktendir ve Türkçede latif olarak yaşar. Fa'îl kalıbındadır; bu kalıp sürekli bir niteliği anlatır. İbâd, kul anlamındaki abd kelimesinin çoğuludur; ibâdihî 'O'nun kulları' demektir. Bi- edatı burada '-e' anlamı verir: kullarına. Cümlede fiil yoktur; Allah özne, latîf ise haberdir.",
+   "akilda": "Latîf: lütufta bulunan; ibâd: kullar.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-yakbelut-tevbe",
+   "tur": "deyim",
+   "ornek": "42:25",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "yakbelü't-tevbete an ibâdih",
+   "ar": "وَهُوَ الَّذِي يَقْبَلُ التَّوْبَةَ عَنْ عِبَادِهِ وَيَعْفُو عَنِ السَّيِّئَاتِ",
+   "okunus": "ve hüve'llezî yakbelü't-tevbete an ibâdihî ve ya'fû ani's-seyyiât",
+   "anlam": "Kullarının tevbesini kabul eden, kötülükleri affeden … O'dur",
+   "aciklama": "Yakbelü, 'kabul eder' demektir; kabul ve makbul kelimeleri bu köktendir. Tevbe, dönmek anlamındaki kökten gelir ve Türkçede tövbe olarak kullanılır. Ya'fû 'affeder' demektir; af ve afiyet aynı köktendir. Seyyiât, kötülük anlamındaki seyyie kelimesinin çoğuludur. An edatı iki fiille de kullanılır: kullarından kabul eder, kötülüklerden geçer.",
+   "akilda": "Yakbelü: kabul eder; ya'fû: affeder.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-cevar",
+   "tur": "dilbilgisi",
+   "ornek": "42:32",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ad": "Sonundaki yâ düşen isim: el-cevâr",
+   "ar": "وَمِنْ آيَاتِهِ الْجَوَارِ فِي الْبَحْرِ كَالْأَعْلَامِ",
+   "okunus": "ve min âyâtihi'l-cevâri fi'l-bahri ke'l-a'lâm",
+   "anlam": "Denizde yüce dağlar gibi gemilerin yürümesi O'nun varlığının delillerindendir",
+   "aciklama": "El-cevâr, 'akıp gidenler' demektir ve burada gemileri anlatır. Aslı el-cevârî'dir; sondaki yâ harfi yazılmamış, geriye esre kalmıştır. Bu kelime cümlenin öznesidir, ama sonunda ötre görünmez; çünkü î ile biten isimlerde ötre söylenmez. Haber olan ve min âyâtihî öne alınmıştır. Cereyan kelimesi aynı köktendir. A'lâm, alem kelimesinin çoğuludur ve burada dağlar demektir.",
+   "akilda": "El-cevâr, el-cevârî demektir: akıp giden gemiler.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-emruhum-sura",
+   "tur": "deyim",
+   "ornek": "42:38",
+   "kelimeler": [
+    6,
+    7,
+    8
+   ],
+   "ad": "ve emruhüm şûrâ beynehüm",
+   "ar": "وَأَمْرُهُمْ شُورَىٰ بَيْنَهُمْ",
+   "okunus": "ve emruhüm şûrâ beynehüm",
+   "anlam": "Onların işleri aralarında danışma iledir",
+   "aciklama": "Şûrâ, danışma demektir; istişare, müşavere ve müsteşar kelimeleri aynı köktendir. Şûrâ suresi adını bu ayetten alır. Emr hem buyruk hem iş anlamına gelir; burada iş demektir: emruhüm, onların işi. Beynehüm 'aralarında' anlamındadır. Cümlede fiil yoktur: özne emruhüm, haber ise şûrâ kelimesidir. Bu söz, müminlerin nitelikleri sayılırken geçer.",
+   "akilda": "Şûrâ: danışma; emr: iş.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-ma-kane-en",
+   "tur": "dilbilgisi",
+   "ornek": "42:51",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "Olmaz bildiren mâ kâne ve en",
+   "ar": "وَمَا كَانَ لِبَشَرٍ أَنْ يُكَلِّمَهُ اللَّهُ إِلَّا وَحْيًا",
+   "okunus": "ve mâ kâne li-beşerin en yükellimehu'llâhu illâ vahyâ",
+   "anlam": "Allah bir insanla ancak vahiy suretiyle … konuşur",
+   "aciklama": "Mâ kâne sözünden sonra li- ve en gelirse 'olmaz, olacak şey değildir' anlamı çıkar. Li- kimin için olduğunu bildirir: li-beşerin, bir insan için. En ile başlayan fiil, olmayacak şeyi söyler ve sonu üstün okunur: en yükellime, konuşması. Ardından gelen illâ buna istisna getirir: ancak vahiyle. Yükellimü, kelam ve kelime sözleriyle aynı köktendir. Beşer, insan demektir.",
+   "akilda": "Mâ kâne li-beşerin en: bir insan için olmaz.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-tasirul-umur",
+   "tur": "deyim",
+   "ornek": "42:53",
+   "kelimeler": [
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "ad": "elâ ila'llâhi tasîru'l-umûr",
+   "ar": "أَلَا إِلَى اللَّهِ تَصِيرُ الْأُمُورُ",
+   "okunus": "elâ ila'llâhi tasîru'l-umûr",
+   "anlam": "İyi bilin ki işler sonunda Allah'a döner",
+   "aciklama": "Elâ, söze dikkat çeker: iyi bilin ki. Tasîru, 'varır, sonunda döner' demektir; varılacak yer anlamındaki masîr bu köktendir. Umûr, iş anlamındaki emr kelimesinin çoğuludur; Türkçedeki umur sözü buradan gelir. Kırık çoğul olduğu için fiili dişil gelmiştir. İla'llâh öne alınarak vurgulanmıştır: işler yalnız Allah'a döner.",
+   "akilda": "Umûr: işler; tasîru: sonunda varır.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-sehhara-lena",
+   "tur": "deyim",
+   "ornek": "43:13",
+   "kelimeler": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "ad": "sübhâne'llezî sehhara lenâ hâzâ",
+   "ar": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ",
+   "okunus": "sübhâne'llezî sehhara lenâ hâzâ ve mâ künnâ lehû mukrinîn",
+   "anlam": "Bunları buyruğumuza veren ne yücedir; zaten bizim takatimiz bunlara yetmezdi",
+   "aciklama": "Bu söz, gemilere ve hayvanlara binince söylenmesi istenen sözün başıdır. Sehhara, 'buyruk altına verdi' demektir ve II. kalıptandır; teshir kelimesi bu fiilin masdarıdır. Lenâ 'bize', hâzâ 'bu' anlamındadır. Mukrinîn, 'gücü yetenler' demektir. Mâ künnâ ile birlikte 'gücü yetenler değildik' anlamı çıkar; kâne'nin haberi olduğu için sonu -în ile gelir.",
+   "akilda": "Sehhara lenâ: bizim buyruğumuza verdi.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-nahnu-kasemna",
+   "tur": "deyim",
+   "ornek": "43:32",
+   "kelimeler": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ad": "nahnü kasemnâ beynehüm maîşetehüm",
+   "ar": "نَحْنُ قَسَمْنَا بَيْنَهُمْ مَعِيشَتَهُمْ فِي الْحَيَاةِ الدُّنْيَا",
+   "okunus": "nahnü kasemnâ beynehüm maîşetehüm fi'l-hayâti'd-dünyâ",
+   "anlam": "Dünya hayatında onların geçimliklerini aralarında Biz taksim ettik",
+   "aciklama": "Kasemnâ, 'taksim ettik, paylaştırdık' demektir; taksim, kısım ve kısmet kelimeleri aynı köktendir. Nahnü 'biz' demektir; fiilin sonundaki nâ da aynı anlamı taşır. Zamirin başta ayrıca söylenmesi vurgu yapar: bunu yapan Biziz. Maîşet geçimlik demektir; yaşamak anlamındaki kökten gelir ve Türkçede maişet olarak kullanılır. Beynehüm 'aralarında' demektir.",
+   "akilda": "Kasemnâ: taksim ettik; maîşet: geçimlik.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-fe-imma",
+   "tur": "dilbilgisi",
+   "ornek": "43:41",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "Eğer anlamındaki immâ: in ve mâ",
+   "ar": "فَإِمَّا نَذْهَبَنَّ بِكَ",
+   "okunus": "fe-immâ nezhebenne bike",
+   "anlam": "Seni onlardan uzaklaştırsak bile",
+   "aciklama": "Buradaki immâ, seçenek bildiren immâ değildir. Şart bildiren in ile pekiştiren mâ birleşmiştir: in ve mâ, immâ olur ve 'eğer' anlamı verir. Ardından gelen fiil çoğu zaman pekiştirme nunu alır: nezhebenne. Nezhebü 'gideriz' demektir; bi- edatıyla 'götürürüz' anlamı kazanır, bike ise 'seni' olur. Şartın cevabı, fe-innâ ile başlayan sözdür: onlardan öç alırız.",
+   "akilda": "İn ve mâ birleşir, immâ olur: eğer.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-festemsik",
+   "tur": "deyim",
+   "ornek": "43:43",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "fe'stemsik billezî ûhıye ileyk",
+   "ar": "فَاسْتَمْسِكْ بِالَّذِي أُوحِيَ إِلَيْكَ",
+   "okunus": "fe'stemsik billezî ûhıye ileyk",
+   "anlam": "Sana vahyolunana sarıl",
+   "aciklama": "İstemsik, 'sımsıkı sarıl' demektir ve X. kalıptan emirdir; imsak ve temessük kelimeleri aynı köktendir. Bu fiil, tutulan şeyi bi- edatıyla alır: billezî, 'o şeye ki'. Ûhıye edilgendir: vahyolundu. Vahiy kelimesi aynı köktendir. İleyke 'sana' demektir. Söz Peygamber'e söylenir ve ardından onun doğru yol üzerinde olduğu bildirilir.",
+   "akilda": "İstemsik: sımsıkı sarıl; ûhıye: vahyolundu.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-istehaffe",
+   "tur": "deyim",
+   "ornek": "43:54",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "fe'stehaffe kavmehû fe-etâ'ûh",
+   "ar": "فَاسْتَخَفَّ قَوْمَهُ فَأَطَاعُوهُ",
+   "okunus": "fe'stehaffe kavmehû fe-etâ'ûh",
+   "anlam": "Firavun, milletini küçümsedi ama, onlar kendisine yine de itaat ettiler",
+   "aciklama": "İstehaffe, 'hafife aldı, küçümsedi' demektir. Kökü hafif kelimesinin köküdür; X. kalıpta 'bir şeyi hafif saymak' anlamı verir. İstihfaf bu fiilin masdarıdır. Kavmehû nesnedir: kavmini. Etâû 'itaat ettiler' demektir; itaat ve taat aynı köktendir. Sondaki hû 'ona' anlamındadır ve Firavun'u gösterir.",
+   "akilda": "İstehaffe: hafife aldı; etâû: itaat ettiler.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ehilla",
+   "tur": "deyim",
+   "ornek": "43:67",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ad": "ba'duhüm li-ba'dın adüvv",
+   "ar": "الْأَخِلَّاءُ يَوْمَئِذٍ بَعْضُهُمْ لِبَعْضٍ عَدُوٌّ إِلَّا الْمُتَّقِينَ",
+   "okunus": "el-ehıllâü yevme izin ba'duhüm li-ba'dın adüvvün ille'l-müttakîn",
+   "anlam": "O gün Allah'a karşı gelmekten sakınanlar dışında, dost olanlar birbirine düşman olurlar",
+   "aciklama": "Ehıllâ, dost anlamındaki halîl kelimesinin çoğuludur; Halil adı da bu kelimedir. Adüvv düşman demektir; adavet aynı köktendir. Ba'duhüm li-ba'dın 'bir kısmı bir kısmına', yani 'birbirine' anlamı verir. Yevme izin 'o gün' demektir. İllâ istisna bildirir; ardından gelen el-müttakîn, sakınanlar demektir ve istisna edildiği için -în ile gelmiştir.",
+   "akilda": "Ehıllâ: dostlar; adüvv: düşman.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-sema-ilah",
+   "tur": "deyim",
+   "ornek": "43:84",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "ad": "fi's-semâi ilâhün ve fi'l-ardı ilâh",
+   "ar": "وَهُوَ الَّذِي فِي السَّمَاءِ إِلَٰهٌ وَفِي الْأَرْضِ إِلَٰهٌ",
+   "okunus": "ve hüve'llezî fi's-semâi ilâhün ve fi'l-ardı ilâh",
+   "anlam": "Gökte de Tanrı, yerde de Tanrı O'dur",
+   "aciklama": "Hüve 'O' demektir ve cümlenin iki yarısı için de ortaktır: gökte de yerde de ilâh olan yalnız O'dur. İlâh, tanrı demektir; ulûhiyet kelimesi aynı köktendir. Semâ gök, ard yer demektir; Türkçede sema ve arz olarak yaşarlar. Fî edatı 'içinde, -de' anlamı verir ve ardından gelen isimler bu yüzden esrelidir.",
+   "akilda": "Gökte de yerde de tek ilâh O'dur.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-leyle-mubareke",
+   "tur": "deyim",
+   "ornek": "44:3",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "fî leyletin mübârakeh",
+   "ar": "إِنَّا أَنْزَلْنَاهُ فِي لَيْلَةٍ مُبَارَكَةٍ",
+   "okunus": "innâ enzelnâhü fî leyletin mübârakeh",
+   "anlam": "Biz onu, kutlu bir gecede indirdik",
+   "aciklama": "Leyle, 'bir gece' demektir; gece anlamındaki leyl kelimesinden gelir. Mübârake 'kutlu, bereketli' anlamındadır; bereket ve tebrik aynı köktendir. Leyle dişil olduğu için sıfatı da dişil gelmiştir. Enzelnâ, 'indirdik' demektir ve IV. kalıptandır; masdarı inzaldir. Sondaki hü 'onu' anlamındadır ve önceki ayetteki apaçık Kitap'ı gösterir.",
+   "akilda": "Leyletin mübârake: kutlu bir gece.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-beket-sema",
+   "tur": "deyim",
+   "ornek": "44:29",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "femâ beket aleyhimü's-semâü ve'l-ard",
+   "ar": "فَمَا بَكَتْ عَلَيْهِمُ السَّمَاءُ وَالْأَرْضُ",
+   "okunus": "femâ beket aleyhimü's-semâü ve'l-ard",
+   "anlam": "Gök ve yer, onlar için gözyaşı dökmedi",
+   "aciklama": "Beket, 'ağladı' demektir; başındaki mâ onu olumsuz yapar: ağlamadı. Fiilin sonundaki te dişil özneyi gösterir, çünkü semâ ve ard kelimeleri burada dişil kullanılmıştır. Ağlamak anlamındaki bükâ bu fiilin masdarıdır. Alâ edatı bu fiille 'için, ardından' anlamı verir: aleyhim, onlar için. Söz, suda boğulan Firavun ve milleti hakkındadır.",
+   "akilda": "Mâ beket: ağlamadı.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-makam-emin",
+   "tur": "deyim",
+   "ornek": "44:51",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "inne'l-müttakîne fî makâmin emîn",
+   "ar": "إِنَّ الْمُتَّقِينَ فِي مَقَامٍ أَمِينٍ",
+   "okunus": "inne'l-müttakîne fî makâmin emîn",
+   "anlam": "Allah'a karşı gelmekten sakınmış olanlar ise, güvenli bir yerde",
+   "aciklama": "Makâm, durulan yer demektir; kıyam ile aynı köktendir ve Türkçede de kullanılır. Emîn 'güvenli' anlamındadır; emniyet, emanet ve iman kelimeleri aynı köktendir. Müttakîn 'sakınanlar' demektir ve takva ile aynı köktendir. İnne'nin ismi olduğu için -în ile gelmiştir. Ayetin devamında bu yerin bahçeler ve pınar başları olduğu bildirilir.",
+   "akilda": "Makâmin emîn: güvenli bir yer.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-tasrif-riyah",
+   "tur": "deyim",
+   "ornek": "45:5",
+   "kelimeler": [
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "ad": "ve tasrîfi'r-riyâh",
+   "ar": "وَتَصْرِيفِ الرِّيَاحِ آيَاتٌ لِقَوْمٍ يَعْقِلُونَ",
+   "okunus": "ve tasrîfi'r-riyâhi âyâtün li-kavmin ya'kılûn",
+   "anlam": "rüzgarları yönetmesinde, akleden kimseler için dersler vardır",
+   "aciklama": "Tasrîf, bir şeyi çevirip yönlendirmek demektir ve II. kalıbın masdarıdır; tasarruf ve sarf kelimeleri aynı köktendir. Riyâh, rüzgâr anlamındaki rîh kelimesinin çoğuludur. Âyât burada ibret alınacak dersler ve işaretlerdir. Ya'kılûn 'akıllarını kullanırlar' demektir; akıl kelimesiyle aynı köktendir ve kavmin kelimesini niteler: akleden bir topluluk için.",
+   "akilda": "Tasrîf: yönlendirme; riyâh: rüzgârlar.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-seria",
+   "tur": "deyim",
+   "ornek": "45:18",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ad": "cealnâke alâ şerîah",
+   "ar": "ثُمَّ جَعَلْنَاكَ عَلَىٰ شَرِيعَةٍ مِنَ الْأَمْرِ فَاتَّبِعْهَا",
+   "okunus": "sümme cealnâke alâ şerîatin mine'l-emri fe'ttebi'hâ",
+   "anlam": "Sonra seni de din konusunda bir şeriat sahibi kıldık, ona uy",
+   "aciklama": "Şerîa, izlenecek açık yol demektir; Türkçede şeriat olarak kullanılır, meşru kelimesi de aynı köktendir. Cealnâke 'seni kıldık' anlamındadır; alâ ile birlikte 'bir yol üzerinde kıldık' olur. İttebi', 'uy' demektir ve VIII. kalıptan emirdir; tâbi ve tebaa bu köktendir. Sondaki hâ dişildir ve şerîa kelimesini gösterir: ona uy.",
+   "akilda": "Şerîa: izlenecek yol; ittebi': uy.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-dehr",
+   "tur": "deyim",
+   "ornek": "45:24",
+   "kelimeler": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "ad": "ve mâ yühlikünâ ille'd-dehr",
+   "ar": "وَمَا يُهْلِكُنَا إِلَّا الدَّهْرُ",
+   "okunus": "ve mâ yühlikünâ ille'd-dehr",
+   "anlam": "bizi ancak zamanın geçişi yokluğa sürükler",
+   "aciklama": "Bu, inkârcıların sözüdür; ayet bu hususta bir bilgileri olmadığını, yalnızca sandıklarını bildirir. Dehr, uzayıp giden zaman demektir. Yühlikü 'yok eder' anlamındadır; helak kelimesi aynı köktendir, sondaki nâ ise 'bizi' demektir. Baştaki mâ olumsuzluk bildirir, illâ ile birlikte sınırlama yapar: bizi ancak zaman yok eder. Dehr özne olduğu için ötrelidir.",
+   "akilda": "Dehr: zaman; yühlikü: yok eder.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-casiye",
+   "tur": "deyim",
+   "ornek": "45:28",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "ve terâ külle ümmetin câsiyeh",
+   "ar": "وَتَرَىٰ كُلَّ أُمَّةٍ جَاثِيَةً",
+   "okunus": "ve terâ külle ümmetin câsiyeh",
+   "anlam": "Her ümmeti diz üstü çökmüş olarak görürsün",
+   "aciklama": "Câsiye, 'diz üstü çökmüş' demektir; bu sure adını bu kelimeden alır. Ümmet dişil bir isim olduğu için câsiye de dişil gelmiştir. Kelime, ümmetin o andaki durumunu bildirir. Terâ 'görürsün' demektir; rüya kelimesi de görmek anlamındaki bu köktendir. Külle 'her' anlamındadır ve fiilin nesnesi olduğu için üstünlüdür; ümmetin ise tamlayan olarak esrelidir.",
+   "akilda": "Câsiye: diz üstü çökmüş.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-kibriya",
+   "tur": "deyim",
+   "ornek": "45:37",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "ve lehü'l-kibriyâ",
+   "ar": "وَلَهُ الْكِبْرِيَاءُ فِي السَّمَاوَاتِ وَالْأَرْضِ",
+   "okunus": "ve lehü'l-kibriyâü fi's-semâvâti ve'l-ard",
+   "anlam": "Göklerde ve yerde azamet O'nundur",
+   "aciklama": "Kibriyâ, azamet ve ululuk demektir; kebîr, ekber ve tekbir kelimeleriyle aynı köktendir. Lehû 'O'nundur' anlamındadır ve öne alındığı için vurguludur: ululuk yalnız O'nundur. Kibriyâ cümlenin öznesidir, bu yüzden ötrelidir. Semâvât, gök anlamındaki semâ kelimesinin çoğuludur. Sure, Allah'ın güçlü ve Hakim olduğunu bildirerek biter.",
+   "akilda": "Kibriyâ: azamet, ululuk; yalnız Allah'ındır.",
+   "kaynak": "gramer"
   }
  ]
 }

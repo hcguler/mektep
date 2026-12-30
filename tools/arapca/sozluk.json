@@ -12485,5 +12485,54 @@
  },
  "V:يَسْأَمُ": {
   "anlam": "usanmak, bıkmak"
+ },
+ "N:أُفُق": {
+  "anlam": "ufuk, uzak taraf; dış dünya",
+  "akraba": [
+   "ufuk",
+   "afaki"
+  ],
+  "not": "Ayetteki âfâk, bu kelimenin çoğuludur."
+ },
+ "V:تَمارَ": {
+  "anlam": "tartışmak, çekişmek; şüphe etmek"
+ },
+ "N:جَوار": {
+  "anlam": "akıp giden gemiler; akıp gidenler",
+  "akraba": [
+   "cereyan",
+   "cari",
+   "mecra"
+  ],
+  "not": "Çoğul bir kelimedir; akmak, yürümek anlamındaki kökten gelir."
+ },
+ "N:بَطْش": {
+  "anlam": "güç, kuvvet; şiddetle yakalama, çarpma"
+ },
+ "N:أَكْواب": {
+  "anlam": "kadehler",
+  "not": "Kadeh anlamındaki kûb kelimesinin çoğuludur."
+ },
+ "V:يُلاقُ": {
+  "anlam": "kavuşmak, karşılaşmak",
+  "akraba": [
+   "mülakat",
+   "mülaki",
+   "telakki"
+  ]
+ },
+ "N:حُور": {
+  "anlam": "huriler",
+  "akraba": [
+   "huri"
+  ],
+  "not": "Çoğul bir kelimedir."
+ },
+ "V:أَصَرُّ": {
+  "anlam": "direnmek, ısrar etmek",
+  "akraba": [
+   "ısrar",
+   "musır"
+  ]
  }
 }

@@ -34,7 +34,18 @@
   "35:7": "eksik: ikinci yarısı yok",
   "39:16": "eksik: 'altlarında da kat kat' kısmı yok",
   "41:44": "yazım hatası anlamı bozuyor: 'Arab'a' yerine 'Araba'",
-  "42:29": "eksik: ikinci yarısı yok"
+  "42:29": "eksik: ikinci yarısı yok",
+  "43:18": "eksik: cümlenin yüklemi yok",
+  "46:4": "eksik: 'bundan önce' kısmı yok",
+  "48:16": "yazım hatası anlamı bozuyor: 'çağrılacaksınız' yerine 'çağrılacaksanız'",
+  "53:10": "yazım hatası anlamı bozuyor: 'vahyetti' yerine 'etti'",
+  "54:51": "yazım hatası anlamı bozuyor: 'yok ettik' yerine 'yok etti'",
+  "56:22": "kayma: 56:25'in meali bu ayete eklenmiş",
+  "56:23": "kayma: 56:25'in meali bu ayete eklenmiş",
+  "56:24": "kayma: 56:25'in meali bu ayete eklenmiş",
+  "56:25": "kayma: 56:26'nın meali yazılmış",
+  "56:26": "kayma: 56:27'nin meali yazılmış",
+  "56:27": "kayma: 56:28–34'ün meali yazılmış"
  },
  "duzelt": {
   "12:83": [
