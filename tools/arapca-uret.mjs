@@ -6,6 +6,8 @@
 // Kaynaklar (indirilir, tools/arapca/.onbellek/ içinde saklanır; depoya alınmaz):
 //   Arapça metin  Tanzil Quran Text (Simple), değiştirilmeden         fawazahmed0/quran-api: ara-quransimple
 //   Meal          Diyanet İşleri Başkanlığı (Tanzil, tr.diyanet)       fawazahmed0/quran-api: tur-diyanetisleri
+//   Yedek meal    Elmalılı M. Hamdi Yazır (Tanzil, tr.yazir)            fawazahmed0/quran-api: tur-elmalilihamdiya
+//                 yalnızca tools/arapca/meal-yedek.json'daki ayetlerde (Diyanet metni eksik ya da kaymış)
 //   Kelime        quran.com API v4 (QUL): sayfa, satır, transliterasyon, Türkçe kelime meali (QUL kaynak 99)
 //   Zamanlama     quran.com API v4 tilavet 10 (QUL kaynak 107): Suûd eş-Şüreym, kelime zamanlaması
 //   Çözümleme     Quranic Arabic Corpus v0.4 morfolojisi (GNU GPL), furqan.co düzeltmeleriyle
@@ -179,14 +181,22 @@ const eslesir = (seg, e) => (!e.tur || seg.tur === e.tur) && (!e.lem || seg.lem 
     && (!e.yok || !e.yok.some((x) => seg.t.includes(x))) && (!e.bicim || new RegExp(e.bicim).test(seg.ham)) && (e.bitisik === undefined || (seg.i > 0) === e.bitisik);
 
 // ---------- Ana akış ----------
-const [arS, trD, morf] = await Promise.all([
+const [arS, trD, trE, morf] = await Promise.all([
     al('https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/ara-quransimple.json', 'ara-quransimple.json'),
     al('https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/tur-diyanetisleri.json', 'tur-diyanetisleri.json'),
+    al('https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/tur-elmalilihamdiya.json', 'tur-elmalilihamdiya.json'),
     al('https://raw.githubusercontent.com/mustafa0x/quran-morphology/master/quran-morphology.txt', 'quran-morphology.txt', false)
 ]);
 const AR = {}, MEAL = {};
 for (const x of arS.quran) AR[`${x.chapter}:${x.verse}`] = x.text.trim();
 for (const x of trD.quran) MEAL[`${x.chapter}:${x.verse}`] = x.text.trim();
+const YEDEK = oku(path.join(EL, 'meal-yedek.json'));
+for (const x of trE.quran) {
+    const k = `${x.chapter}:${x.verse}`; if (!YEDEK.ayetler[k]) continue;
+    const [yanlis, dogru] = YEDEK.duzelt[k] || ['', ''];
+    if (!x.text.includes(yanlis)) dur(`${k}: yedek meal düzeltmesi bulunamadı`);
+    MEAL[k] = x.text.trim().replace(yanlis, dogru);
+}
 const BESMELE = AR['1:1'];
 const M = morfoloji(morf);
 // Corpus çözümlemesindeki doğrulanmış hatalar: "sure:ayet:kelime:parça" → doğru etiket dizisi
@@ -355,7 +365,7 @@ for (let p = 1; p <= sonSayfa; p++) {
         let seg = null;
         if (ses && ses.seg.length === ay.w.length && ses.seg.every((x, i) => x[1] === i + 1 && x[3] > x[2]) && ses.seg.every((x, i) => i === 0 || x[2] >= ses.seg[i - 1][2])) seg = ses.seg.map((x) => [x[2], x[3]]);
         pk.ayetler[ay.k] = {
-            s: ay.s, a: ay.a, ar: tz.metin, ok: ayetOkunus(okler), meal: MEAL[ay.k], ...(mg ? { mg } : {}),
+            s: ay.s, a: ay.a, ar: tz.metin, ok: ayetOkunus(okler), meal: MEAL[ay.k], ...(YEDEK.ayetler[ay.k] ? { mk: 'elmalili' } : {}), ...(mg ? { mg } : {}),
             ses: ses ? ses.url : `Shuraym/mp3/${String(ay.s).padStart(3, '0')}${String(ay.a).padStart(3, '0')}.mp3`, ...(seg ? { seg } : {}),
             satir: [ay.w[0].line_number, ay.w[ay.w.length - 1].line_number], k: kel
         };

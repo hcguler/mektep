@@ -27,6 +27,8 @@ Kullanıcının verdiği kararlar ve kararı verilmeyen sorularda uygulanan vars
   defterinde açılmamış konular kilitli (adı görünür); simgeler yalnızca elle çizilmiş SVG; 1. cüzün
   paketi (`veri/c01.json`, ~0,75 MB) çevrimdışı önbellekte; birleşik çalma (anlatım içinde kıraat
   kesiti) yapılmadı.
+- Meal (2026-12-30): Diyanet metninin (Tanzil) eksik ya da kaymış olduğu ayetlerde Elmalılı M. Hamdi Yazır meali
+  (Tanzil, tr.yazir) kullanılır ve belirtilir; liste `tools/arapca/meal-yedek.json`.
 - Anlatımda ayetin Arapçası ve okunuşu okunmaz. Ögelerin adları ve dil bilgisi terimleri (inne, mâzî,
   izafet gibi) Türkçe harflerle yazılmış terim olarak okunur; Arapça harf içeren parça seslendirilmez.
 

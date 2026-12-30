@@ -321,7 +321,7 @@
     function mealHtml(k) {
         const a = AY[k];
         if (a.mg) return `<p class="ayet-meal is-grup">Bu ayetin meali, ${esc(ayRef(a.mg))} ayetiyle birlikte verilmiştir.</p>`;
-        return `<p class="ayet-meal">${esc(a.meal)}</p>`;
+        return `<p class="ayet-meal">${esc(a.meal)}</p>${a.mk ? '<p class="ayet-meal is-grup">Bu ayetin meali: Elmalılı M. Hamdi Yazır</p>' : ''}`;
     }
     function ayetKart(k, sayfa, anlatim) {
         const a = AY[k];
@@ -482,7 +482,7 @@
         if (!a) return '';
         const vurgu = new Set(parca[2] ? [+parca[2]] : o.kelimeler || []);
         return `<figure class="ornek"><p class="ayet-ar" lang="ar" dir="rtl">${a.k.map((w, i) => `<button type="button" class="w${vurgu.has(i + 1) ? ' is-vurgu' : ''}" data-w="${k}:${i + 1}">${esc(w.ar)}</button>`).join(' ')} ${ayetSonu(a.a)}</p>
-                <figcaption>${a.mg ? '' : esc(a.meal) + ' '}<b>${esc(ayRef(k))}</b></figcaption></figure>`;
+                <figcaption>${a.mg ? '' : esc(a.meal) + (a.mk ? ' (Elmalılı)' : '') + ' '}<b>${esc(ayRef(k))}</b></figcaption></figure>`;
     }
     function lemmaOrnekYer(id) { const l = SOZ[id]; return l && l.ornek ? l.ornek : (LEM_YER[id] || [])[0]; }
     function lemmaKart(id, sayfa) {
@@ -903,7 +903,7 @@
             <p>Uygulamadaki her bilginin nereden geldiği aşağıda yazılıdır. Makineden gelen veri ile bu uygulama için yazılan açıklamalar ayrı tutulur.</p>
             <ul>
                 <li><b>Kur'an metni:</b> Tanzil Quran Text (Simple), tanzil.net — değiştirilmeden.</li>
-                <li><b>Meal:</b> Diyanet İşleri Başkanlığı Kur'an-ı Kerim Meali (Tanzil, tr.diyanet).</li>
+                <li><b>Meal:</b> Diyanet İşleri Başkanlığı Kur'an-ı Kerim Meali (Tanzil, tr.diyanet). Bu metnin eksik ya da başka ayete kaymış olduğu birkaç ayette Elmalılı M. Hamdi Yazır meali (Tanzil, tr.yazir) kullanılır; o ayetin altında yazar.</li>
                 <li><b>Kıraat:</b> ${esc(KARI.ad)}, ayet ayet kayıtlar ve kelime zamanlaması: quran.com (Quranic Universal Library). Ses dosyaları quran.com sunucusundan çalınır.</li>
                 <li><b>Kelime çözümlemesi:</b> kök, sözlük biçimi, tür, ekler ve i'râb etiketleri Quranic Arabic Corpus v0.4 (corpus.quran.com, GNU GPL), furqan.co düzeltmeleriyle.</li>
                 <li><b>Kelime meali ve sayfa düzeni:</b> Türkçe kelime meali, transliterasyon, sayfa ve satır bilgisi quran.com / Quranic Universal Library (qul.tarteel.ai). Kelime meali yer yer bu uygulamada düzeltilmiştir; düzeltilen kelimeler kelime panelinde belirtilir.</li>

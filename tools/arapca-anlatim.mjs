@@ -94,7 +94,7 @@ for (const c of IDX.cuzler.filter((x) => x.yayinda)) {
             if (a.a === 1) p.push([`${sureAd(a.s)} Suresi.`, 0.6]);
             p.push([`${buyuk(sira(a.a))} ayet.`, 0.4]);
             if (a.mg) p.push(['Bu ayetin meali, önceki ayetle birlikte verilmiştir.', 0.6]);
-            else { const m = cumleler(a.meal); m[m.length - 1] = [m[m.length - 1], 0.9]; p.push(...m); }
+            else { if (a.mk) p.push(['Bu ayetin meali Elmalılı Hamdi Yazır\'dandır.', 0.4]); const m = cumleler(a.meal); m[m.length - 1] = [m[m.length - 1], 0.9]; p.push(...m); }
             let ilkMi = true;
             for (const id of ayetinde[k] || []) {
                 if (id[0] === 'l') { p.push(...kelimeAnlatim(pk.sozluk[id], ilkMi)); ilkMi = false; }

@@ -24,6 +24,7 @@ Depo kökündeki `tools/` klasöründe:
 | `tools/arapca/sozluk.json` | Elle: öğretilen kelimelerin Türkçe anlamı, Türkçedeki akrabaları, simgesi. |
 | `tools/arapca/duzeltmeler.json` | Elle: QUL kelime mealinin düzeltmeleri (İngilizce kalanlar, komşu kelimeye kaymış anlamlar). |
 | `tools/arapca/morfoloji-duzeltme.json` | Elle: Quranic Arabic Corpus çözümlemesinde ayetin anlamıyla açıkça çelişen etiketlerin düzeltmesi. |
+| `tools/arapca/meal-yedek.json` | Elle: Diyanet metninin kusurlu olduğu, mealin Elmalılı'dan alındığı ayetler ve nedenleri. |
 | `tools/arapca/sayfalar.json` | Elle: sayfa özeti ve "Akılda kalsın" (Diyanet mealine dayanır). |
 | `tools/arapca-anlatim.mjs` → `tools/arapca-anlatim.json` | Sesli anlatım metni (sayfa başına bir kayıt, ayetler bölüm). |
 
@@ -33,6 +34,9 @@ Veri değişince: `node tools/arapca-uret.mjs`, ardından `node tools/arapca-anl
 
 - Kur'an metni: Tanzil Quran Text (Simple), değiştirilmeden.
 - Meal: Diyanet İşleri Başkanlığı (Tanzil, tr.diyanet). Birleşik meal grupları (2:26–27 gibi) bir kez gösterilir.
+  Bu metnin eksik, başka ayete kaymış ya da hatalı olduğu ayetlerde (`tools/arapca/meal-yedek.json`, her birinin nedeni yazılı)
+  kullanıcı kararıyla Elmalılı M. Hamdi Yazır meali (Tanzil, tr.yazir; sadeleştirilmiş metin) kullanılır; ayetin altında ve
+  anlatımda belirtilir. Yeni bir kusur bulunursa ayet bu listeye eklenir.
 - Kelime çözümlemesi (kök, lemma, tür, ekler, i'râb): Quranic Arabic Corpus v0.4 (GNU GPL), furqan.co
   düzeltmeleriyle (github.com/mustafa0x/quran-morphology).
 - Sayfa, satır, transliterasyon ve Türkçe kelime meali: quran.com API / Quranic Universal Library

@@ -1,0 +1,21 @@
+{
+ "_aciklama": "Tanzil'deki Diyanet mealinin (tr.diyanet) eksik, başka ayete kaymış ya da anlamı bozacak biçimde hatalı olduğu ayetler. Bu ayetlerde meal, kullanıcı kararıyla (30.12.2026) Elmalılı M. Hamdi Yazır'dan (Tanzil, tr.yazir; sadeleştirilmiş metin) alınır ve ekranda, anlatımda belirtilir. Değer: neden. duzelt: yalnızca açık yazım hataları.",
+ "ayetler": {
+  "7:99": "kayma: 7:100'ün ilk yarısı bu ayetin mealine eklenmiş",
+  "7:100": "eksik: ilk yarısı 7:99'un mealinde",
+  "8:72": "ters anlam: 'anlaşma olmayan topluluktan başkasına karşı'",
+  "9:38": "eksik: 'dünya hayatına razı mı oldunuz' cümlesi yok",
+  "9:114": "eksik: yalnızca ilk cümle var",
+  "10:55": "eksik: baş kısmı yok",
+  "10:93": "eksik: son kısmı yok",
+  "12:15": "yazım hatası anlamı bozuyor: 'götürüp' yerine 'oturup'",
+  "12:81": "kayma: 12:83'ün meali yazılmış",
+  "12:82": "kayma: 12:84'ün meali yazılmış",
+  "12:83": "kayma: 12:84'ün meali yazılmış",
+  "20:115": "kayma: 20:116'nın meali yazılmış",
+  "20:116": "kayma: 20:117–119'un meali yazılmış",
+  "35:7": "eksik: ikinci yarısı yok",
+  "42:29": "eksik: ikinci yarısı yok"
+ },
+ "duzelt": { "12:83": ["altadıp", "aldatıp"] }
+}
