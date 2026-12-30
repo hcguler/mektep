@@ -11403,5 +11403,273 @@
  "N:آناء": {
   "anlam": "saatler, vakitler",
   "not": "Çoğul bir kelimedir."
+ },
+ "N:شاعِر": {
+  "anlam": "şair",
+  "akraba": [
+   "şiir",
+   "şuur"
+  ]
+ },
+ "V:هاتُ": {
+  "anlam": "getirin, verin",
+  "not": "Yaygın kullanımı emir biçimidir: hâtû, getirin demektir."
+ },
+ "V:فَسَدَتِ": {
+  "anlam": "bozulmak, düzeni bozulmak",
+  "akraba": [
+   "fesat",
+   "ifsat",
+   "fasit"
+  ]
+ },
+ "V:يَرْكُضُ": {
+  "anlam": "koşup kaçmak; ayağını yere vurmak"
+ },
+ "N:لاعِب": {
+  "anlam": "oynayan, eğlenen"
+ },
+ "V:أَنشَرَ": {
+  "anlam": "(ölüleri) diriltmek",
+  "akraba": [
+   "neşir",
+   "neşriyat",
+   "intişar"
+  ]
+ },
+ "N:مُكْرَم": {
+  "anlam": "şerefli kılınmış, kendisine değer verilen",
+  "akraba": [
+   "ikram",
+   "kerem",
+   "keramet"
+  ]
+ },
+ "N:ذائِقَة": {
+  "anlam": "tadan, tadacak olan",
+  "akraba": [
+   "zevk"
+  ]
+ },
+ "V:ارْتَضَى": {
+  "anlam": "hoşnut olmak, razı olmak",
+  "akraba": [
+   "rıza",
+   "razı"
+  ]
+ },
+ "N:فَجّ": {
+  "anlam": "geniş yol, geçit",
+  "simge": "yol",
+  "not": "Örnek ayetteki ficâc bu kelimenin çoğuludur."
+ },
+ "V:يَنطِقُ": {
+  "anlam": "konuşmak, söz söylemek",
+  "akraba": [
+   "nutuk",
+   "mantık"
+  ]
+ },
+ "N:كِفْل": {
+  "anlam": "(Zülkifl adında) kifl; pay, nasip",
+  "akraba": [
+   "kefil",
+   "kefalet"
+  ],
+  "not": "Zülkifl adının başındaki zü, sahip demektir."
+ },
+ "N:فَرْج": {
+  "anlam": "ırz, mahrem yer; yarık, açıklık"
+ },
+ "N:كاتِب": {
+  "anlam": "yazan, yazıcı",
+  "akraba": [
+   "kâtip",
+   "kitap",
+   "mektup"
+  ]
+ },
+ "N:راجِع": {
+  "anlam": "dönen, geri gelen",
+  "akraba": [
+   "rücu",
+   "müracaat",
+   "irtica"
+  ]
+ },
+ "V:تَلَقَّى": {
+  "anlam": "karşılamak; almak",
+  "akraba": [
+   "telakki",
+   "mülakat"
+  ]
+ },
+ "N:عَلَقَة": {
+  "anlam": "pıhtılaşmış kan; tutunup asılan şey",
+  "akraba": [
+   "alaka",
+   "muallak",
+   "taalluk"
+  ]
+ },
+ "V:أَقْرَرْ": {
+  "anlam": "yerinde tutmak, yerleştirmek; kabul etmek",
+  "akraba": [
+   "karar",
+   "ikrar",
+   "istikrar"
+  ]
+ },
+ "N:بَعْث": {
+  "anlam": "(öldükten sonra) dirilme; gönderme",
+  "akraba": [
+   "mebus"
+  ]
+ },
+ "N:طِفْل": {
+  "anlam": "çocuk, bebek",
+  "akraba": [
+   "tıfıl"
+  ]
+ },
+ "V:اهْتَزَّتْ": {
+  "anlam": "harekete geçmek, titreşmek"
+ },
+ "V:رَبَتْ": {
+  "anlam": "kabarmak, artmak",
+  "akraba": [
+   "riba",
+   "terbiye"
+  ]
+ },
+ "N:سُكارَى": {
+  "anlam": "sarhoşlar",
+  "akraba": [
+   "müskirat",
+   "sekerat"
+  ],
+  "not": "Sarhoş anlamındaki sekrân kelimesinin çoğuludur."
+ },
+ "N:مُضْغَة": {
+  "anlam": "bir çiğnem et",
+  "not": "Çiğnemek anlamındaki kökten gelir; bir lokmada çiğnenecek kadar parça demektir."
+ },
+ "N:خُسْران": {
+  "anlam": "kayıp, zarar, ziyan",
+  "akraba": [
+   "hüsran",
+   "hasar"
+  ]
+ },
+ "V:اخْتَصَمُ": {
+  "anlam": "tartışmak, çekişmek, davalaşmak",
+  "akraba": [
+   "hasım",
+   "husumet"
+  ]
+ },
+ "N:لُؤْلُؤ": {
+  "anlam": "inci"
+ },
+ "V:صَبَّ": {
+  "anlam": "dökmek, akıtmak"
+ },
+ "N:خَصْم": {
+  "anlam": "hasım, çekişen taraf",
+  "akraba": [
+   "hasım",
+   "husumet"
+  ]
+ },
+ "N:حَرِير": {
+  "anlam": "ipek"
+ },
+ "N:سُجُود": {
+  "anlam": "secde edenler; secde",
+  "akraba": [
+   "secde",
+   "mescit",
+   "seccade"
+  ],
+  "not": "Secde edenler anlamında, sâcid kelimesinin çoğuludur."
+ },
+ "N:زُور": {
+  "anlam": "yalan, asılsız söz",
+  "akraba": [
+   "tezvir",
+   "müzevir"
+  ]
+ },
+ "N:بَهِيمَة": {
+  "anlam": "dört ayaklı hayvan",
+  "akraba": [
+   "müphem"
+  ]
+ },
+ "N:أَوْثان": {
+  "anlam": "putlar",
+  "not": "Put anlamındaki vesen kelimesinin çoğuludur."
+ },
+ "N:مَنسَك": {
+  "anlam": "kurban ibadeti; ibadet, ibadet yolu",
+  "akraba": [
+   "menasik"
+  ]
+ },
+ "V:خَطِفَ": {
+  "anlam": "kapmak, hızla çekip almak"
+ },
+ "N:مَحِلّ": {
+  "anlam": "varılacak yer",
+  "akraba": [
+   "mahal",
+   "mahalle"
+  ]
+ },
+ "N:نَكِير": {
+  "anlam": "tanımama, inkâr; buna verilen karşılık",
+  "akraba": [
+   "inkâr",
+   "münkir"
+  ]
+ },
+ "N:قَصْر": {
+  "anlam": "saray, köşk",
+  "akraba": [
+   "kasır"
+  ],
+  "simge": "ev"
+ },
+ "N:عَقِيم": {
+  "anlam": "kısır; hayırsız, sonuçsuz",
+  "akraba": [
+   "akim"
+  ]
+ },
+ "N:قاسِيَة": {
+  "anlam": "katı, katılaşmış",
+  "akraba": [
+   "kasvet"
+  ]
+ },
+ "N:مُعاجِز": {
+  "anlam": "aciz bırakmaya çalışan",
+  "akraba": [
+   "aciz",
+   "mucize"
+  ]
+ },
+ "V:تَمَنَّى": {
+  "anlam": "arzulamak, dilemek",
+  "akraba": [
+   "temenni"
+  ]
+ },
+ "V:يَرْكَعُ": {
+  "anlam": "rükû etmek, eğilmek",
+  "akraba": [
+   "rükû",
+   "rekât"
+  ]
  }
 }
