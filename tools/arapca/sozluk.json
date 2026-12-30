@@ -12121,5 +12121,113 @@
  "N:ذَرْع": {
   "anlam": "güç, takat; kol boyu, ölçü",
   "not": "Dâka zer'an, içi daraldı demektir."
+ },
+ "V:أَثارُ": {
+  "anlam": "toprağı sürmek, kazıp altını üstüne getirmek; harekete geçirmek, kaldırmak",
+  "not": "Rüzgârın bulutları kaldırıp yürütmesi için de bu fiil kullanılır."
+ },
+ "V:تَنتَشِرُ": {
+  "anlam": "yayılmak, dağılmak",
+  "akraba": [
+   "neşir",
+   "intişar",
+   "neşriyat"
+  ]
+ },
+ "N:مُصْفَرّ": {
+  "anlam": "sararmış, sarı",
+  "akraba": [
+   "safra"
+  ],
+  "not": "Renk bildiren IX. kalıptandır."
+ },
+ "N:شِرْك": {
+  "anlam": "ortak koşma, eş koşma",
+  "akraba": [
+   "şirk",
+   "müşrik",
+   "şirket"
+  ]
+ },
+ "N:فِصال": {
+  "anlam": "sütten kesme; ayırma",
+  "akraba": [
+   "fasıl",
+   "fasıla",
+   "tafsilat"
+  ]
+ },
+ "N:مُخْتال": {
+  "anlam": "kendini beğenmiş, böbürlenen",
+  "akraba": [
+   "hayal"
+  ]
+ },
+ "N:قَلَم": {
+  "anlam": "kalem",
+  "akraba": [
+   "kalem"
+  ],
+  "simge": "kalem",
+  "not": "Ayette çoğul biçimi olan aklâm geçer."
+ },
+ "V:اسْتَمْسَكَ": {
+  "anlam": "sımsıkı tutunmak, sarılmak",
+  "akraba": [
+   "imsak",
+   "temessük"
+  ]
+ },
+ "N:مَوْلُود": {
+  "anlam": "çocuk, doğan",
+  "akraba": [
+   "velet",
+   "valide",
+   "mevlit"
+  ],
+  "not": "Asıl anlamı doğurulmuş olandır."
+ },
+ "N:غَرُور": {
+  "anlam": "aldatıcı, çok aldatan",
+  "akraba": [
+   "gurur",
+   "mağrur"
+  ],
+  "not": "Meal bu ayette kelimeyi şeytan diye açıklar."
+ },
+ "N:غَيْث": {
+  "anlam": "yağmur",
+  "simge": "yagmur"
+ },
+ "N:مَهِين": {
+  "anlam": "bayağı, değersiz; aşağılık",
+  "not": "Alçaltıcı anlamındaki mühîn kelimesinin kökü ayrıdır."
+ },
+ "N:مَضاجِع": {
+  "anlam": "yataklar, yatılan yerler",
+  "not": "Tekili madca' kelimesidir."
+ },
+ "N:مُنتَقِم": {
+  "anlam": "öç alan, suçluyu cezalandıran",
+  "akraba": [
+   "intikam"
+  ]
+ },
+ "V:زُلْزِلُ": {
+  "anlam": "şiddetle sarsmak",
+  "akraba": [
+   "zelzele",
+   "mütezelzil"
+  ],
+  "not": "Ayette edilgendir: sarsıldılar."
+ },
+ "V:أَحْبَطَ": {
+  "anlam": "boşa çıkarmak, geçersiz kılmak"
+ },
+ "N:أُسْوَة": {
+  "anlam": "örnek, kendisine uyulan kimse"
+ },
+ "V:سَرِّحُ": {
+  "anlam": "salıvermek, serbest bırakmak; boşamak"
  }
 }
