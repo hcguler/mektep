@@ -6546,6 +6546,501 @@
    "aciklama": "Râdd, 'geri çeviren' demektir; redd kökünden yapan kalıbıdır. Türkçedeki ret ve reddetmek bu köktendir. Lâ burada cinsini bütünüyle olumsuz yapar: hiçbir engelleyen yoktur; bu yüzden râdde üstünle ve tenvinsiz gelir. Fadl, karşılık beklemeden verilen fazladan iyiliktir; fazilet ve fazla kelimeleri aynı köktendir. Fe, şartın cevabını başlatır.",
    "akilda": "Lâ râdde: geri çevirecek hiç kimse yoktur.",
    "kaynak": "gramer"
+  },
+  {
+   "id": "d-rizk-dabbe",
+   "tur": "deyim",
+   "ornek": "11:6",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "ve mâ min dâbbetin",
+   "ar": "وَمَا مِنْ دَابَّةٍ فِي الْأَرْضِ إِلَّا عَلَى اللَّهِ رِزْقُهَا",
+   "okunus": "ve mâ min dâbbetin fi'l-ardı illâ ale'llâhi rızkuhâ",
+   "anlam": "Yeryüzünde yaşayan bütün canlıların rızkı ancak Allah'a aittir",
+   "aciklama": "Dâbbe, yeryüzünde hareket eden canlı demektir. Baştaki mâ olumsuzluk bildirir, min onu pekiştirir: hiçbir canlı yoktur ki. İllâ, 'ancak' anlamıyla olumsuz cümleyi sınırlar. Alâ edatı burada, rızkın Allah'a ait olduğunu anlatır. Rızkuhâ sözündeki hâ zamiri dâbbeye döner: onun rızkı.",
+   "akilda": "Dâbbe: canlı; rızkı ancak Allah'a aittir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-asri-suver",
+   "tur": "deyim",
+   "ornek": "11:13",
+   "kelimeler": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "fe'tû bi-aşri süverin",
+   "ar": "فَأْتُوا بِعَشْرِ سُوَرٍ مِثْلِهِ مُفْتَرَيَاتٍ",
+   "okunus": "fe'tû bi-aşri süverin mislihî müfterayâtin",
+   "anlam": "Öyleyse onun surelerine benzer uydurma on sure meydana getirin",
+   "aciklama": "Fe'tû, gelmek anlamındaki fiilin emridir; bi harfiyle birlikte 'getirin' demek olur. Aşr, on demektir; süver ise sure kelimesinin çoğuludur. Üçten ona kadar olan sayılardan sonra sayılan şey çoğul gelir. Mislihî, 'onun benzeri' anlamındadır. Müfterayât, uydurulmuş olanlar demektir; Türkçedeki iftira bu köktendir.",
+   "akilda": "Fe'tû ile bi birlikte: getirin; süver: sureler.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-la-cereme",
+   "tur": "deyim",
+   "ornek": "11:22",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "ad": "lâ cereme",
+   "ar": "لَا جَرَمَ أَنَّهُمْ فِي الْآخِرَةِ هُمُ الْأَخْسَرُونَ",
+   "okunus": "lâ cereme ennehüm fi'l-âhireti hümü'l-ahserûn",
+   "anlam": "Ahirette en çok kayba uğrayacaklar şüphesiz bunlardır",
+   "aciklama": "Lâ cereme, kalıplaşmış bir sözdür ve 'şüphesiz, hiç kuşku yok' anlamında kullanılır. Kuruluşu hakkında dilcilerin farklı görüşleri vardır; cümleye kattığı anlam pekiştirmedir. Ahserûn, hüsran kökünden üstünlük kalıbıdır: en çok kayba uğrayanlar. Ondan önceki hüm zamiri de 'işte onlar' diyerek vurgu katar.",
+   "akilda": "Lâ cereme: şüphesiz, hiç kuşku yok.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-iki-zamir",
+   "tur": "dilbilgisi",
+   "ornek": "11:28",
+   "kelimeler": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "ad": "Bir fiile bitişen iki zamir",
+   "ar": "أَنُلْزِمُكُمُوهَا وَأَنْتُمْ لَهَا كَارِهُونَ",
+   "okunus": "e-nülzimükümûhâ ve entüm lehâ kârihûn",
+   "anlam": "hoşlanmadığınız halde zorla sizi bunlara mecbur mu ederiz?",
+   "aciklama": "Arapçada bir fiil, iki nesne zamirini birden alabilir. Nülzimü, 'mecbur ederiz' demektir; ardından küm (sizi) ve hâ (ona) gelir. İkinci zamir eklenince küm kelimesinin sonu uzun û ile okunur: nülzimükümûhâ. Baştaki e- soru sorar. Böylece tek bir sözcük, Türkçede 'sizi buna mecbur mu ederiz' diye birkaç kelimeyle kurulan cümleye karşılık olur.",
+   "akilda": "Nülzimükümûhâ: fiil, sizi ve ona; hepsi tek sözcükte.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-vasnail-fulk",
+   "tur": "deyim",
+   "ornek": "11:37",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "ad": "vasna'i'l-fülke bi-a'yüninâ",
+   "ar": "وَاصْنَعِ الْفُلْكَ بِأَعْيُنِنَا وَوَحْيِنَا",
+   "okunus": "vasna'i'l-fülke bi-a'yüninâ ve vahyinâ",
+   "anlam": "nezaretimiz altında, sana bildirdiğimiz gibi gemiyi yap",
+   "aciklama": "İsna', 'yap' demektir; Türkçedeki sanat ve sanayi bu köktendir. Fülk, gemi demektir. A'yün, göz anlamındaki ayn kelimesinin çoğuludur; bi-a'yüninâ sözünü meal 'nezaretimiz altında' diye verir. Vahyinâ, 'vahyimiz' demektir ve gemiyi bildirildiği gibi yapmasını anlatır. Emir Nuh'a verilmiştir.",
+   "akilda": "İsna': yap; fülk: gemi.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-kucultme",
+   "tur": "dilbilgisi",
+   "ornek": "11:42",
+   "kelimeler": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "ad": "Küçültme ismi: büneyy",
+   "ar": "وَنَادَىٰ نُوحٌ ابْنَهُ وَكَانَ فِي مَعْزِلٍ يَا بُنَيَّ",
+   "okunus": "ve nâdâ nûhuni'bnehû ve kâne fî ma'zilin yâ büneyye",
+   "anlam": "Nuh, bir kenarda ayrı kalmış olan oğluna \"Ey oğulcuğum! …\" diye seslendi",
+   "aciklama": "Arapçada bir isim, kalıbı değiştirilerek küçültülebilir; buna küçültme ismi denir. İbn, oğul demektir; büneyy ise oğulcuk. Sonuna 'benim' anlamındaki zamir gelince yâ büneyye, 'ey oğulcuğum' olur. Küçültme burada sevgi ve şefkat bildirir. Türkçedeki -cık, -cuk eki de aynı işi görür. Ayette ibn kelimesi de geçer: ibnehû, onun oğlu.",
+   "akilda": "İbn: oğul; yâ büneyye: ey oğulcuğum.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ardu-iblei",
+   "tur": "deyim",
+   "ornek": "11:44",
+   "kelimeler": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "ad": "yâ ardu'ble'î mâeki",
+   "ar": "يَا أَرْضُ ابْلَعِي مَاءَكِ وَيَا سَمَاءُ أَقْلِعِي",
+   "okunus": "yâ ardu'ble'î mâeki ve yâ semâü aklı'î",
+   "anlam": "Yere, \"Suyunu çek!\", göğe, \"Ey gök sen de tut!\" denildi",
+   "aciklama": "Arz yer, semâ gök demektir. İkisi de burada dişil sayılır; bu yüzden emirler -î ile biter: ible'î, 'yut, çek'; aklı'î, 'tut, kes' demektir. Mâ, su anlamındadır; mâeki, 'senin suyun' olur. Sondaki -ki, dişil bir varlığa seslenirken 'senin' anlamını verir. Eril bir varlığa söylenseydi bu -î bulunmazdı.",
+   "akilda": "Emrin sonundaki -î, dişil bir varlığa seslenildiğini gösterir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-midrar",
+   "tur": "deyim",
+   "ornek": "11:52",
+   "kelimeler": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "ad": "yürsili's-semâe aleyküm midrârâ",
+   "ar": "يُرْسِلِ السَّمَاءَ عَلَيْكُمْ مِدْرَارًا وَيَزِدْكُمْ قُوَّةً إِلَىٰ قُوَّتِكُمْ",
+   "okunus": "yürsili's-semâe aleyküm midrâran ve yezidküm kuvveten ilâ kuvvetiküm",
+   "anlam": "size gökten bol bol yağmur göndersin, kuvvetinize kuvvet katsın",
+   "aciklama": "Midrâr, bol bol akan demektir ve çokluk bildiren bir kalıptadır. Semâ gök demektir; meal burada gökten gelen yağmuru anlar. Yürsil, 'göndersin'; yezid, 'artırsın' demektir. İkisi de önceki emrin cevabı olduğu için cezmlidir: mağfiret dileyin ki göndersin, artırsın. Kuvvet ve ziyade kelimeleri Türkçede de yaşar.",
+   "akilda": "Midrâr: bol bol yağan.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-istimar",
+   "tur": "deyim",
+   "ornek": "11:61",
+   "kelimeler": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "ad": "ve'sta'meraküm fîhâ",
+   "ar": "هُوَ أَنْشَأَكُمْ مِنَ الْأَرْضِ وَاسْتَعْمَرَكُمْ فِيهَا",
+   "okunus": "hüve enşeeküm mine'l-ardı ve'sta'meraküm fîhâ",
+   "anlam": "sizi yeryüzünde yaratıp orayı imar etmenizi dileyen O'dur",
+   "aciklama": "Enşee, 'yarattı, meydana getirdi' demektir; Türkçedeki inşa bu fiilin mastarıdır. İsta'mera, imar ve mamur kelimeleriyle aynı köktendir. X. kalıp ona istemek anlamı katar: imar etmenizi istedi. İki fiilin sonundaki küm, 'sizi' zamiridir. Fîhâ, 'orada' demektir ve yeryüzüne döner.",
+   "akilda": "İsta'meraküm: sizden imar etmenizi istedi.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-selam-ibrahim",
+   "tur": "deyim",
+   "ornek": "11:69",
+   "kelimeler": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "kâlû selâmâ, kâle selâm",
+   "ar": "قَالُوا سَلَامًا قَالَ سَلَامٌ",
+   "okunus": "kâlû selâmen kâle selâmün",
+   "anlam": "\"Selam sana\" dediler, \"Size de selam\" dedi",
+   "aciklama": "Kâlû 'dediler', kâle 'dedi' demektir. Elçilerin selamı -en ile biter; söylenmeyen bir fiile bağlanır: selam veririz. İbrahim'in selamı ise -ün ile biter; bir parçası söylenmemiş isim cümlesidir: size de selam olsun. Aynı kelime, cümledeki görevine göre iki ayrı sonla gelmiştir.",
+   "akilda": "Selâmen ve selâmün: aynı kelime, iki ayrı cümle kuruluşu.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-halim-evvah",
+   "tur": "deyim",
+   "ornek": "11:75",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "le-halîmün evvâhün münîb",
+   "ar": "إِنَّ إِبْرَاهِيمَ لَحَلِيمٌ أَوَّاهٌ مُنِيبٌ",
+   "okunus": "inne ibrâhîme le-halîmün evvâhün münîb",
+   "anlam": "Doğrusu İbrahim çok içli, yumuşak huylu ve kendini Allah'a vermiş bir kimse idi",
+   "aciklama": "Halîm, yumuşak huylu demektir; Türkçedeki hilim bu köktendir. Evvâh, çok ah eden, içli kimse anlamında bir mübalağa kalıbıdır. Münîb, gönülden Allah'a yönelen demektir; IV. kalıbın yapan biçimidir. Baştaki inne ile le- harfi, İbrahim'in bu üç özelliğini pekiştirerek bildirir.",
+   "akilda": "Halîm: yumuşak huylu; evvâh: çok içli; münîb: Allah'a yönelen.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-tevfik",
+   "tur": "deyim",
+   "ornek": "11:88",
+   "kelimeler": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "ad": "ve mâ tevfîkî illâ bi'llâh",
+   "ar": "وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ",
+   "okunus": "ve mâ tevfîkî illâ bi'llâhi aleyhi tevekkeltü ve ileyhi ünîb",
+   "anlam": "Başarım ancak Allah'tandır, O'na güvendim; O'na yöneliyorum",
+   "aciklama": "Tevfîk, başarıya ulaştırma demektir; Türkçedeki muvaffak ve muvaffakiyet aynı köktendir. Sonundaki -î, 'benim' anlamını verir: başarım. Mâ ile illâ, başarının yalnız Allah'tan olduğunu bildirir. Aleyhi ve ileyhi fiillerin önüne alınmıştır, anlam 'yalnız O'na' olur. Tevekkeltü 'güvendim', ünîb 'yönelirim' demektir. Bu sözü Şuayb söyler.",
+   "akilda": "Tevfîkî: başarım; o ancak Allah'tandır.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-vedud",
+   "tur": "deyim",
+   "ornek": "11:90",
+   "kelimeler": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "inne rabbî rahîmün vedûd",
+   "ar": "إِنَّ رَبِّي رَحِيمٌ وَدُودٌ",
+   "okunus": "inne rabbî rahîmün vedûd",
+   "anlam": "doğrusu Rabbim merhamet eder ve çok sever",
+   "aciklama": "Vedûd, çok seven demektir; sevgi anlamındaki meveddet kelimesi aynı köktendir. Fa'ûl kalıbı, gafûr kelimesinde olduğu gibi çokluk bildirir. Rahîm ise merhamet edendir. Rabbî, 'Rabbim' demektir; sondaki -î, 'benim' zamiridir. Cümle inne ile pekiştirilmiş bir isim cümlesidir ve iki haberi vardır.",
+   "akilda": "Vedûd: çok seven.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-ma-dame",
+   "tur": "dilbilgisi",
+   "ornek": "11:107",
+   "kelimeler": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "ad": "Süre bildiren mâ: mâ dâme",
+   "ar": "مَا دَامَتِ السَّمَاوَاتُ وَالْأَرْضُ",
+   "okunus": "mâ dâmeti's-semâvâtü ve'l-ard",
+   "anlam": "gökler ve yer durdukça",
+   "aciklama": "Mâ burada ne olumsuzluk ne de soru bildirir; fiille birlikte süre anlatır: sürdükçe, durdukça. Dâme, 'sürdü, devam etti' demektir; Türkçedeki devam ve daima bu köktendir. Semâvât cansız çoğul olduğu için fiil dişil gelmiştir: dâmet. Türkçedeki madem sözü de mâ dâme'den gelir.",
+   "akilda": "Mâ dâme: sürdüğü sürece.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-istikamet",
+   "tur": "deyim",
+   "ornek": "11:112",
+   "kelimeler": [
+    1,
+    2,
+    3
+   ],
+   "ad": "fe'stekım kemâ ümirte",
+   "ar": "فَاسْتَقِمْ كَمَا أُمِرْتَ",
+   "okunus": "fe'stekım kemâ ümirte",
+   "anlam": "emrolunduğun gibi dosdoğru ol",
+   "aciklama": "İstekım, 'dosdoğru ol' demektir; Türkçedeki istikamet bu fiilin mastarıdır, müstakîm kelimesi de ondan gelir. Kemâ, '-diği gibi' anlamındadır. Ümirte, emr kökünden edilgen bir fiildir: emrolundun, sana buyruldu. Edilgen fiilde emreden söylenmez, bütün dikkat emrin kendisine verilir.",
+   "akilda": "İstekım: dosdoğru ol; istikamet bu köktendir.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-hasenat",
+   "tur": "deyim",
+   "ornek": "11:114",
+   "kelimeler": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "ad": "inne'l-hasenâti yüzhibne's-seyyiât",
+   "ar": "إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ",
+   "okunus": "inne'l-hasenâti yüzhibne's-seyyiâti",
+   "anlam": "Doğrusu iyilikler kötülükleri giderir",
+   "aciklama": "Hasenât, iyilik anlamındaki hasenenin; seyyiât, kötülük anlamındaki seyyienin çoğuludur. Hasene, hüsün ve ihsan ile aynı köktendir. Yüzhibne, 'giderirler' demektir; gitmek anlamındaki zehebe fiili IV. kalıba girince 'gidermek' olur. Sonundaki -ne, öznenin dişil çoğul olduğunu gösterir.",
+   "akilda": "Hasenât: iyilikler; seyyiât: kötülükler.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-ahsenul-kasas",
+   "tur": "deyim",
+   "ornek": "12:3",
+   "kelimeler": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "ad": "ahsene'l-kasas",
+   "ar": "نَحْنُ نَقُصُّ عَلَيْكَ أَحْسَنَ الْقَصَصِ",
+   "okunus": "nahnü nakussu aleyke ahsene'l-kasas",
+   "anlam": "sana en güzel kıssaları anlatıyoruz",
+   "aciklama": "Nakussu, 'anlatıyoruz' demektir; kökünün asıl anlamı iz sürmek, adım adım izlemektir. Kasas, anlatma ve anlatılan kıssa demektir; Türkçedeki kıssa aynı köktendir. Ahsen, güzel anlamındaki hasen kelimesinin üstünlük kalıbıdır: en güzel. Baştaki nahnü (biz) zamiri, özne fiilde zaten belli olduğu için vurgu katar.",
+   "akilda": "Ahsene'l-kasas: kıssaların en güzeli.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-bes-isim",
+   "tur": "dilbilgisi",
+   "ornek": "12:8",
+   "kelimeler": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "ad": "Beş isim: ebû, ebâ, ebî",
+   "ar": "لَيُوسُفُ وَأَخُوهُ أَحَبُّ إِلَىٰ أَبِينَا مِنَّا وَنَحْنُ عُصْبَةٌ إِنَّ أَبَانَا",
+   "okunus": "le-yûsufü ve ehûhu ehabbü ilâ ebînâ minnâ ve nahnü usbetün inne ebânâ",
+   "anlam": "Yusuf ve özkardeşi babamıza bizden daha sevgilidir. Oysa biz bir cemaatiz. Babamız …",
+   "aciklama": "Eb (baba) ve eh (kardeş) gibi birkaç isim, tamlama içinde hareke yerine uzun ünlüyle çekilir: yalın hâlde û, nesne hâlinde â, edattan sonra î. Ayette üçü de görünür: ehûhu, kardeşi; inne'den sonra ebânâ, babamız; ilâ'dan sonra ebînâ, babamıza. Gramerde bunlara beş isim denir; sahip anlamındaki zû da onlardandır.",
+   "akilda": "Ehûhu, ebânâ, ebînâ: hareke yerine û, â, î.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-sabrun-cemil",
+   "tur": "deyim",
+   "ornek": "12:18",
+   "kelimeler": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "ad": "fe-sabrun cemîl",
+   "ar": "فَصَبْرٌ جَمِيلٌ وَاللَّهُ الْمُسْتَعَانُ",
+   "okunus": "fe-sabrun cemîlün va'llâhü'l-müste'ân",
+   "anlam": "artık bana güzelce sabır gerekir … ancak Allah'tan yardım istenir",
+   "aciklama": "Sabrun cemîl, güzel sabır demektir; cemîl, cemal ile aynı köktendir. Cümlenin bir parçası söylenmemiştir; meal onu 'bana güzelce sabır gerekir' diye tamamlar. Müste'ân, kendisinden yardım istenen demektir. Fâtiha suresindeki neste'în (yardım dileriz) fiiliyle aynı köktendir; ikisi de X. kalıptandır.",
+   "akilda": "Sabrun cemîl: güzel sabır; müste'ân: yardım istenen.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-maazallah",
+   "tur": "deyim",
+   "ornek": "12:23",
+   "kelimeler": [
+    14,
+    15
+   ],
+   "ad": "me'âza'llâh",
+   "ar": "مَعَاذَ اللَّهِ",
+   "okunus": "me'âza'llâh",
+   "anlam": "Allah'a sığınırım",
+   "aciklama": "Me'âz, sığınma demektir; sığınırım anlamındaki e'ûzü fiiliyle aynı köktendir. Söylenmeyen bir fiilin yerini tutar ve tek başına 'Allah'a sığınırım' anlamını verir. Türkçedeki maazallah sözü buradan gelir; kötü bir şeyden sakınırken söylenir. Ayette Yusuf'un, kadının çağrısına verdiği cevap bu sözle başlar.",
+   "akilda": "Me'âza'llâh: Allah'a sığınırım.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-hase-lillah",
+   "tur": "deyim",
+   "ornek": "12:31",
+   "kelimeler": [
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "ad": "hâşe li'llâh",
+   "ar": "حَاشَ لِلَّهِ مَا هَٰذَا بَشَرًا",
+   "okunus": "hâşe li'llâhi mâ hâzâ beşeran",
+   "anlam": "Allah'ı tenzih ederiz ama, bu insan değil",
+   "aciklama": "Hâşe li'llâh, bir şeyi uzak görme ve şaşma bildiren kalıplaşmış bir sözdür; meal 'Allah'ı tenzih ederiz' diye verir. Türkçedeki hâşâ sözü aynı kelimedir. Mâ hâzâ beşeran, 'bu bir insan değil' demektir. Mâ burada leyse gibi davranır, bu yüzden beşer kelimesi -en ile biter. Beşer, insan demektir; beşeriyet de ondan gelir.",
+   "akilda": "Hâşe li'llâh: Allah'ı tenzih ederiz.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-hafif-nun",
+   "tur": "dilbilgisi",
+   "ornek": "12:32",
+   "kelimeler": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "ad": "Hafif pekiştirme nunu",
+   "ar": "لَيُسْجَنَنَّ وَلَيَكُونًا مِنَ الصَّاغِرِينَ",
+   "okunus": "le-yüscenenne ve le-yekûnen mine's-sâğırîn",
+   "anlam": "and olsun ki hapse tıkılacak ve kahre uğrayanlardan olacak",
+   "aciklama": "Fiilin sonuna gelen pekiştirme nunu iki türlüdür: şeddeli olana ağır, şeddesiz olana hafif nun denir. Ayette ikisi yan yana gelir: le-yüscenenne ağır, le-yekûnen hafif nunla biter. Hafif nun burada tenvin gibi, iki üstün ve elifle yazılır; üzerinde durulursa uzun â okunur. İkisi de cümleye 'mutlaka' anlamı katar.",
+   "akilda": "Şeddesiz pekiştirme nunu tenvin gibi yazılır: le-yekûnen.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "g-tamlamada-nun",
+   "tur": "dilbilgisi",
+   "ornek": "12:39",
+   "kelimeler": [
+    1,
+    2
+   ],
+   "ad": "Tamlamada düşen nun",
+   "ar": "يَا صَاحِبَيِ السِّجْنِ",
+   "okunus": "yâ sâhibeyi's-sicn",
+   "anlam": "Ey mahpus arkadaşlarım!",
+   "aciklama": "Sâhib, arkadaş; sâhibeyn, iki arkadaş demektir. İkil isimler ve -ûn ile biten çoğullar bir tamlamanın ilk parçası olunca sonlarındaki nun düşer: sâhibeyn yerine sâhibey denir. Sicn, hapishane demektir; tamlama kelime kelime 'hapishanenin iki arkadaşı' olur. Nuh kıssasındaki mülâkû rabbihim de böyledir; aslı mülâkûn kelimesidir.",
+   "akilda": "Tamlamada ikilin ve -ûn ile biten çoğulun nunu düşer.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-erbab",
+   "tur": "deyim",
+   "ornek": "12:39",
+   "kelimeler": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "ad": "emi'llâhü'l-vâhidü'l-kahhâr",
+   "ar": "أَأَرْبَابٌ مُتَفَرِّقُونَ خَيْرٌ أَمِ اللَّهُ الْوَاحِدُ الْقَهَّارُ",
+   "okunus": "e-erbâbün müteferrikûne hayrun emi'llâhü'l-vâhidü'l-kahhâr",
+   "anlam": "Ayrı ayrı bir sürü uydurma rabler mi daha iyidir, yoksa her şeyden üstün tek Allah mı?",
+   "aciklama": "Erbâb, rab kelimesinin çoğuludur. Müteferrikûn, ayrı ayrı, dağınık olanlar demektir; tefrika ve fark aynı köktendir. Baştaki e- soru sorar, em ise ikinci seçeneği getirir: şunlar mı, yoksa Allah mı? Vâhid, tek; kahhâr, her şeyden üstün olan demektir. Kahhâr, mübalağa kalıbındadır.",
+   "akilda": "E- ve em: şu mu, yoksa bu mu?",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-adgas",
+   "tur": "deyim",
+   "ornek": "12:44",
+   "kelimeler": [
+    2,
+    3
+   ],
+   "ad": "adğâsü ahlâm",
+   "ar": "أَضْغَاثُ أَحْلَامٍ",
+   "okunus": "adğâsü ahlâm",
+   "anlam": "Bir takım karışık rüyalar",
+   "aciklama": "Adğâs, dığs kelimesinin çoğuludur; dığs, kurusu yaşına karışmış ot demeti demektir. Ahlâm ise rüya anlamındaki hulüm kelimesinin çoğuludur. İkisi bir isim tamlaması kurar: rüyaların karışık demetleri. Böylece birbirine karışmış, seçilemeyen rüyalar anlatılır. Cümlenin başındaki 'bunlar' sözü söylenmemiştir.",
+   "akilda": "Adğâsü ahlâm: karmakarışık rüyalar.",
+   "kaynak": "gramer"
+  },
+  {
+   "id": "d-hashasa",
+   "tur": "deyim",
+   "ornek": "12:51",
+   "kelimeler": [
+    20,
+    21,
+    22
+   ],
+   "ad": "el-âne hashasa'l-hakk",
+   "ar": "الْآنَ حَصْحَصَ الْحَقُّ",
+   "okunus": "el-âne hashasa'l-hakku",
+   "anlam": "Şimdi gerçek ortaya çıktı",
+   "aciklama": "El-âne, 'şimdi, şu anda' demektir; an kelimesi Türkçede de yaşar. Hashasa, 'iyice belli oldu, ortaya çıktı' anlamındadır. Hak, gerçek demektir ve cümlenin öznesidir; önce fiil, sonra özne gelmiştir. Bu sözü vezirin karısı söyler ve Yusuf'un doğrulardan olduğunu bildirir.",
+   "akilda": "Hashasa'l-hakk: gerçek ortaya çıktı.",
+   "kaynak": "gramer"
   }
  ]
 }

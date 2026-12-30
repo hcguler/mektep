@@ -12,7 +12,7 @@
 //   · Google Fonts: önbellekte kalıcı.
 //   · Ses kayıtları (Range istekleri) ve diğer siteler: doğrudan ağ, önbelleğe alınmaz.
 // ============================================
-const SURUM = '2026.12.30-eea598ec';
+const SURUM = '2026.12.30-a176c2a5';
 const CEKIRDEK = 'apps-' + SURUM;
 const FONTLAR = 'apps-fontlar';
 
@@ -139,7 +139,8 @@ const ONBELLEK = [
     'arapca/veri/c08.json',
     'arapca/veri/c09.json',
     'arapca/veri/c10.json',
-    'arapca/veri/c11.json'
+    'arapca/veri/c11.json',
+    'arapca/veri/c12.json'
 ];
 
 self.addEventListener('install', (event) => {
