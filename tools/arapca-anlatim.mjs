@@ -29,7 +29,7 @@ const sira = (n) => { const w = sayi(n).split(' '); w[w.length - 1] = SIRA[w[w.l
 const ARAPCA = /[؀-ۿݐ-ݿﭐ-﷿ﹰ-﻿]/;
 // Ekrandaki metni kulak için temizler: parantez virgüle, sayılar yazıya, tırnak ve simgeler dışarı.
 const ROMA = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10 };
-const ac = (t) => String(t).replace(/\b(I{1,3}|IV|VI{0,3}|IX|X)\. kalı(p|b)/g, (m, r, h) => sira(ROMA[r]) + ' kalı' + h).replace(/\s+\/\s+/g, ' ya da ').replace(/\s*\(s\.a\.v\.\)/g, ' sallallahu aleyhi ve sellem').replace(/\bHz\.\s*/g, 'Hazreti ');
+const ac = (t) => String(t).replace(/\b(I{1,3}|IV|VI{0,3}|IX|X)\. kalı(p|b)/g, (m, r, h) => sira(ROMA[r]) + ' kalı' + h).replace(/\s*\/\s*/g, ' ya da ').replace(/\s*\(s\.a\.v\.\)/g, ' sallallahu aleyhi ve sellem').replace(/\bHz\.\s*/g, 'Hazreti ');
 const temiz = (t) => ac(t).replace(/^\(\d+\)\s*/, '').replace(/([^.!?])\s*\(\d+\)\s*/g, '$1. ').replace(/\s*\(([^)]*)\)/g, ', $1,').replace(/\s*\[([^\]]*)\]/g, ', $1,')
     .replace(/,\s*([.,;:!?])/g, '$1').replace(/[«»“”"…‘’]/g, (c) => (c === '‘' || c === '’' ? "'" : '')).replace(/\s*[·•]\s*/g, ', ')
     .replace(/\b(\d{1,4})\b/g, (m) => sayi(+m)).replace(/\s*;\s*/g, ', ').replace(/\s+/g, ' ').replace(/,\s*$/, '').trim();

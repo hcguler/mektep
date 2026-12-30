@@ -12229,5 +12229,216 @@
  },
  "V:سَرِّحُ": {
   "anlam": "salıvermek, serbest bırakmak; boşamak"
+ },
+ "N:مُسْلِمَة": {
+  "anlam": "Müslüman kadın; Allah'a teslim olan",
+  "akraba": [
+   "İslam",
+   "teslim",
+   "selam"
+  ],
+  "not": "Müslim kelimesinin dişil biçimidir."
+ },
+ "N:قانِتَة": {
+  "anlam": "boyun eğen, gönülden itaat eden kadın",
+  "akraba": [
+   "kunut"
+  ],
+  "not": "Kânit kelimesinin dişil biçimidir."
+ },
+ "V:زُوِّجَتْ": {
+  "anlam": "evlendirmek; eş yapmak, eşleştirmek",
+  "akraba": [
+   "zevce",
+   "zevç",
+   "izdivaç"
+  ]
+ },
+ "V:طَلَّقَ": {
+  "anlam": "boşamak",
+  "akraba": [
+   "talak",
+   "mutlak"
+  ]
+ },
+ "V:أَفاءَ": {
+  "anlam": "ganimet olarak vermek; geri döndürmek"
+ },
+ "V:يَتَبَدَّلِ": {
+  "anlam": "değiştirmek, birinin yerine başkasını almak",
+  "akraba": [
+   "bedel",
+   "tebdil",
+   "mübadele"
+  ]
+ },
+ "N:زُلْفَى": {
+  "anlam": "yakınlık, yakın derece",
+  "akraba": [
+   "Müzdelife"
+  ]
+ },
+ "N:مَثْنَى": {
+  "anlam": "ikişer, ikişer ikişer",
+  "akraba": [
+   "mesnevi",
+   "sani"
+  ]
+ },
+ "V:يُعَمَّرُ": {
+  "anlam": "ömür vermek, uzun yaşatmak",
+  "akraba": [
+   "ömür",
+   "muammer"
+  ]
+ },
+ "V:أَنقَذَ": {
+  "anlam": "kurtarmak"
+ },
+ "N:أَجْداث": {
+  "anlam": "kabirler, mezarlar",
+  "not": "Cedes kelimesinin çoğuludur."
+ },
+ "N:فاكِهَة": {
+  "anlam": "meyve",
+  "simge": "meyve",
+  "not": "Çoğulu fevâkih kelimesidir."
+ },
+ "N:فاكِه": {
+  "anlam": "eğlenen, keyif süren; hoşça vakit geçiren"
+ },
+ "V:يَدَّعُ": {
+  "anlam": "istemek, dilemek; ileri sürmek",
+  "akraba": [
+   "dava",
+   "davet",
+   "iddia"
+  ]
+ },
+ "N:مالِك": {
+  "anlam": "sahip, malik",
+  "akraba": [
+   "malik",
+   "mülk",
+   "emlak"
+  ]
+ },
+ "N:فَصْل": {
+  "anlam": "hüküm, ayırma; ayırt edici, kesin",
+  "akraba": [
+   "fasıl",
+   "tafsil",
+   "mufassal"
+  ]
+ },
+ "N:حِفْظ": {
+  "anlam": "koruma, saklama",
+  "akraba": [
+   "muhafaza",
+   "hafız",
+   "mahfuz"
+  ]
+ },
+ "V:وُقِفُ": {
+  "anlam": "durdurmak",
+  "akraba": [
+   "vakıf",
+   "tevkif",
+   "mevkuf"
+  ]
+ },
+ "V:طافَ": {
+  "anlam": "dolaştırmak; dolaşmak, tavaf etmek",
+  "akraba": [
+   "tavaf",
+   "tayfa"
+  ]
+ },
+ "N:طاغي": {
+  "anlam": "azgın, sınırı aşan",
+  "akraba": [
+   "tuğyan",
+   "tağut"
+  ]
+ },
+ "N:كَأْس": {
+  "anlam": "kadeh, dolu kadeh"
+ },
+ "N:عِين": {
+  "anlam": "güzel gözlüler, iri gözlüler",
+  "not": "Göz anlamındaki ayn ile aynı köktendir."
+ },
+ "N:مَكْنُون": {
+  "anlam": "örtülü, saklı, korunmuş"
+ },
+ "N:قاصِرَة": {
+  "anlam": "bakışını yalnız eşine çeviren; kısan",
+  "akraba": [
+   "kusur",
+   "taksir"
+  ]
+ },
+ "N:مَوْتَت": {
+  "anlam": "ölüm, bir kez ölme",
+  "akraba": [
+   "mevt",
+   "mevta",
+   "memat"
+  ]
+ },
+ "N:ضَرْب": {
+  "anlam": "vurma, vuruş",
+  "akraba": [
+   "darp",
+   "darbe"
+  ]
+ },
+ "V:راغَ": {
+  "anlam": "gizlice yönelmek, sezdirmeden sokulmak"
+ },
+ "N:كَذّاب": {
+  "anlam": "pek yalancı, çok yalan söyleyen",
+  "akraba": [
+   "tekzip"
+  ]
+ },
+ "N:وَهّاب": {
+  "anlam": "çok ihsan eden, daima bağışlayan",
+  "akraba": [
+   "hibe"
+  ],
+  "not": "Allah'ın güzel isimlerindendir."
+ },
+ "N:أَوْتاد": {
+  "anlam": "kazıklar",
+  "not": "Veted kelimesinin çoğuludur."
+ },
+ "N:نَعْجَة": {
+  "anlam": "dişi koyun"
+ },
+ "N:خِطاب": {
+  "anlam": "hüküm, söz; konuşma, tartışma",
+  "akraba": [
+   "hitap",
+   "muhatap",
+   "hutbe"
+  ]
+ },
+ "N:فُجّار": {
+  "anlam": "yoldan çıkanlar, günaha dalanlar",
+  "akraba": [
+   "facir",
+   "fücur"
+  ],
+  "not": "Fâcir kelimesinin çoğuludur."
+ },
+ "N:أَتْراب": {
+  "anlam": "yaşıtlar, aynı yaşta olanlar"
+ },
+ "V:كُوِّرَتْ": {
+  "anlam": "dolamak, sarmak; dürmek"
+ },
+ "N:حُطام": {
+  "anlam": "çer çöp, kuruyup ufalanmış ot"
  }
 }

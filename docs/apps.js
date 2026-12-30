@@ -223,12 +223,12 @@ window.HCG_APPS = [
             en: "Learn Arabic while reading the Qur'an"
         },
         description: {
-            tr: "Kur'an'ı mushaf sırasıyla sayfa sayfa oku: Suûd eş-Şüreym kıraati, kelime kelime meal, her sayfada ilk kez geçen kelimeler, ekler, kalıplar ve dil bilgisi; ardından aralıklı tekrar. Yayında: 1–21. cüz (421 sayfa).",
-            en: "Read the Qur'an page by page in mushaf order: Sa'ud ash-Shuraym's recitation, word-by-word meaning, and on every page the words, affixes, patterns and grammar that appear there for the first time, then spaced repetition. Available: juz 1–21 (421 pages)."
+            tr: "Kur'an'ı mushaf sırasıyla sayfa sayfa oku: Suûd eş-Şüreym kıraati, kelime kelime meal, her sayfada ilk kez geçen kelimeler, ekler, kalıplar ve dil bilgisi; ardından aralıklı tekrar. Yayında: 1–23. cüz (461 sayfa).",
+            en: "Read the Qur'an page by page in mushaf order: Sa'ud ash-Shuraym's recitation, word-by-word meaning, and on every page the words, affixes, patterns and grammar that appear there for the first time, then spaced repetition. Available: juz 1–23 (461 pages)."
         },
         features: {
-            tr: ['1–21. cüz: 421 sayfa', 'Şüreym kıraati, kelime vurgulu', 'Kelime kelime meal ve kök', 'Dil bilgisi defteri', 'Aralıklı tekrar', 'Sesli anlatım'],
-            en: ['Juz 1–21: 421 pages', 'Recitation with word highlighting', 'Word-by-word meaning and roots', 'Grammar notebook', 'Spaced repetition', 'Audio narration']
+            tr: ['1–23. cüz: 461 sayfa', 'Şüreym kıraati, kelime vurgulu', 'Kelime kelime meal ve kök', 'Dil bilgisi defteri', 'Aralıklı tekrar', 'Sesli anlatım'],
+            en: ['Juz 1–23: 461 pages', 'Recitation with word highlighting', 'Word-by-word meaning and roots', 'Grammar notebook', 'Spaced repetition', 'Audio narration']
         }
     },
     {
