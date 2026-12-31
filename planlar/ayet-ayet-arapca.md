@@ -23,8 +23,8 @@ Kullanıcının verdiği kararlar ve kararı verilmeyen sorularda uygulanan vars
 - Varsayılanlar (kullanıcı aksini söyleyene kadar): Medine mushafı düzeni (604 sayfa); okunuş kural
   tabanlı (quran.com transliterasyonundan) ve "yaklaşık" diye belirtilir; ders başına 8 kelime + en çok 3
   otomatik öge (ek, edat, kalıp) + o sayfaya bağlanan elle yazılmış konu ve deyimler; dil bilgisi
-  defterinde açılmamış konular kilitli (adı görünür); simgeler yalnızca elle çizilmiş SVG; 1. cüzün
-  paketi (`veri/c01.json`, ~0,75 MB) çevrimdışı önbellekte; birleşik çalma (anlatım içinde kıraat
+  defterinde açılmış cüzlerin konuları görünür, sayfasına gelinmeyenler kilitlidir; simgeler yalnızca elle çizilmiş
+  SVG; cihazda yalnızca açılan cüzler saklanır (2026-12-31); birleşik çalma (anlatım içinde kıraat
   kesiti) yapılmadı.
 - Meal (2026-12-30): Diyanet metninin (Tanzil) eksik ya da kaymış olduğu ayetlerde Elmalılı M. Hamdi Yazır meali
   (Tanzil, tr.yazir) kullanılır ve belirtilir; liste `tools/arapca/meal-yedek.json`.
@@ -271,8 +271,8 @@ JSON dosyası olarak **dışa ve içe aktarma** vardır (telefon değişince kay
 
 - Uygulama dosyaları (`index.html`, `.css`, `.js`, `simgeler.js`, `veri/indeks.json`) `sw.js` `ONBELLEK`
   listesine girer.
-- Cüz paketleri ONBELLEK'e girmez (toplam büyük); açılan cüz paketinin çalışma anında önbelleğe
-  alınması için `sw.js`'e küçük bir kural gerekir. Bu ortak altyapı değişikliğidir, kullanıcıya sorulur.
+- Cüz paketleri ONBELLEK'e girmez (toplam büyük). Açılan cüz `sw.js`'in `apps-arapca-<sürüm>` önbelleğinde
+  saklanır ve yeni sürüme taşınır (kullanıcı kararı, 2026-12-31). Bir ders, o cüze kadar olan paketleri ister.
 - Kıraat ve anlatım sesleri önbelleğe alınmaz (`CLAUDE.md` 7).
 
 ## Sesli anlatım

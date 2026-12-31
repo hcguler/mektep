@@ -29,6 +29,8 @@ for (const e of entries) {
 }
 for (const f of fs.readdirSync(path.join(apps, 'icons'))) files.add(path.join(apps, 'icons', f));
 files.add(path.join(apps, 'manifest.webmanifest'));
+// Arapça cüz paketleri açıldıkça saklanır (listede değildir) ama değişince yeni sürüm gerekir.
+for (const f of fs.readdirSync(path.join(apps, 'arapca/veri'))) files.add(path.join(apps, 'arapca/veri', f));
 
 const hash = crypto.createHash('sha256');
 const missing = [];

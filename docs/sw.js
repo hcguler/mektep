@@ -9,12 +9,16 @@
 //
 // Strateji
 //   · Uygulama dosyaları: önce önbellek, arka planda ağdan tazeleme (çevrimdışı çalışır).
+//   · Ayet Ayet Arapça cüz paketleri: listede değildir (30 cüz, sıkıştırılmış ~5 MB). Yalnızca açılan cüz
+//     saklanır; yeni sürüm kurulurken saklanmış olanlar tazelenip yeni sürüme taşınır.
 //   · Google Fonts: önbellekte kalıcı.
 //   · Ses kayıtları (Range istekleri) ve diğer siteler: doğrudan ağ, önbelleğe alınmaz.
 // ============================================
-const SURUM = '2026.12.31-a946472f';
+const SURUM = '2026.12.31-3dc23c53';
 const CEKIRDEK = 'apps-' + SURUM;
 const FONTLAR = 'apps-fontlar';
+const CUZLER = 'apps-arapca-' + SURUM;
+const CUZ = /\/arapca\/veri\/c\d+\.json$/;
 
 const ONBELLEK = [
     './',
@@ -128,51 +132,36 @@ const ONBELLEK = [
     'arapca/arapca.css',
     'arapca/arapca.js',
     'arapca/simgeler.js',
-    'arapca/veri/indeks.json',
-    'arapca/veri/c01.json',
-    'arapca/veri/c02.json',
-    'arapca/veri/c03.json',
-    'arapca/veri/c04.json',
-    'arapca/veri/c05.json',
-    'arapca/veri/c06.json',
-    'arapca/veri/c07.json',
-    'arapca/veri/c08.json',
-    'arapca/veri/c09.json',
-    'arapca/veri/c10.json',
-    'arapca/veri/c11.json',
-    'arapca/veri/c12.json',
-    'arapca/veri/c13.json',
-    'arapca/veri/c14.json',
-    'arapca/veri/c15.json',
-    'arapca/veri/c16.json',
-    'arapca/veri/c17.json',
-    'arapca/veri/c18.json',
-    'arapca/veri/c19.json',
-    'arapca/veri/c20.json',
-    'arapca/veri/c21.json',
-    'arapca/veri/c22.json',
-    'arapca/veri/c23.json',
-    'arapca/veri/c24.json',
-    'arapca/veri/c25.json',
-    'arapca/veri/c26.json',
-    'arapca/veri/c27.json',
-    'arapca/veri/c28.json',
-    'arapca/veri/c29.json',
-    'arapca/veri/c30.json'
+    'arapca/veri/indeks.json'
 ];
 
 self.addEventListener('install', (event) => {
     // Yeni sürüm hemen devreye girmez; kullanıcı onaylayınca (SKIP_WAITING) girer.
     event.waitUntil(caches.open(CEKIRDEK).then((cache) =>
         cache.addAll(ONBELLEK.map((u) => new Request(u, { cache: 'reload' })))
-    ));
+    ).then(() => cuzleriTasi(true)));
 });
+
+// Açılmış cüzleri önceki sürümün önbelleğinden taşır; agdan: güncel hâli indirilir, inmezse eldeki kalır.
+async function cuzleriTasi(agdan) {
+    const yeni = await caches.open(CUZLER);
+    for (const ad of await caches.keys()) {
+        if (!ad.startsWith('apps-arapca-') || ad === CUZLER) continue;
+        const eski = await caches.open(ad);
+        await Promise.all((await eski.keys()).map(async (req) => {
+            if (await yeni.match(req)) return;
+            const res = agdan ? await fetch(req.url, { cache: 'reload' }).catch(() => null) : null;
+            await yeni.put(req, res && res.ok ? res : await eski.match(req));
+        }));
+    }
+}
 
 self.addEventListener('activate', (event) => {
     event.waitUntil((async () => {
+        await cuzleriTasi(false);   // kurulumdan sonra eski sürümde açılanlar
         const keys = await caches.keys();
         await Promise.all(keys
-            .filter((k) => k.startsWith('apps-') && k !== CEKIRDEK && k !== FONTLAR)
+            .filter((k) => k.startsWith('apps-') && k !== CEKIRDEK && k !== FONTLAR && k !== CUZLER)
             .map((k) => caches.delete(k)));
         await self.clients.claim();
     })());
@@ -200,7 +189,7 @@ self.addEventListener('fetch', (event) => {
 
 async function staleWhileRevalidate(req, event) {
     const nav = req.mode === 'navigate';
-    const cache = await caches.open(CEKIRDEK);
+    const cache = await caches.open(CUZ.test(new URL(req.url).pathname) ? CUZLER : CEKIRDEK);
     const cached = await cache.match(req, { ignoreSearch: nav });
     const network = fetch(req).then((res) => {
         if (res && res.ok && res.type === 'basic') cache.put(req, res.clone());

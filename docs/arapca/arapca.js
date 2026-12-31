@@ -93,12 +93,12 @@
 
     // Bir ders için o cüze kadar olan paketler gerekir: kelimenin anlamı ilk öğretildiği cüzün paketindedir.
     function eksikPaket(h) {
-        const ms = h.match(/^s\/(\d+)/), mc = h.match(/^c\/(\d+)$/), mk = h.match(/^k\/([\w-]+)$/);
+        const ms = h.match(/^s\/(\d+)/), mc = h.match(/^c\/(\d+)$/);
         const cuz = (p) => sayfaCuz(Math.max(0, Math.min(TOPLAM_SAYFA, p)));
         let n = cuz(Math.max(0, ...Object.keys(state.tamam).map(Number)) + 1);
         if (ms) n = Math.max(n, cuz(+ms[1]));
         else if (mc) n = Math.max(n, +mc[1]);
-        else if (mk ? !(OGE[mk[1]] || (SOZ[mk[1]] || {}).anlam) : /^(kok\/|a\/|dilbilgisi)/.test(h)) n = IDX.cuzler.length;
+        else if (/^(k\/|kok\/|dilbilgisi)/.test(h)) n = Math.max(n, cuz(enUzak()));
         return yayinda().filter((c) => c.no <= n && !PK[c.no]);
     }
 
@@ -777,6 +777,7 @@
         document.title = `${baslik} | Ayet Ayet Arapça`;
         return id[0] === 'l' ? 'sozluk' : 'dilbilgisi';
     }
+    const ayetSayfa = (s, a) => IDX.sayfalar.findIndex(([, son]) => { const [s2, a2] = son.split(':').map(Number); return s < s2 || (s === s2 && a <= a2); }) + 1;
     function SAYFA_OF(yer) { const [s, a] = yer.split(':'); return AY_SAYFA[`${s}:${a}`] || 0; }
     function viewKok(kok) {
         const liste = Object.entries(SOZ).filter(([, l]) => l.kok === kok).sort((x, y) => x[1].ilkSayfa - y[1].ilkSayfa);
@@ -785,7 +786,7 @@
                 <div class="crumbs"><button type="button" class="nb" id="geriBtn">${IC.left}Geri</button></div>
                 <section class="sc hero"><div class="kick">${kid() ? '🌳 ' : ''}Kök ağacı</div>
                     <p class="term kok-buyuk" lang="ar" dir="rtl">${esc(kokYaz(kok))}</p>
-                    <p class="lead">Bu kökten türeyen ve yayındaki sayfalarda geçen ${liste.length} kelime. Kökü tanırsan ailesindeki kelimeleri tahmin edebilirsin.</p></section>
+                    <p class="lead">Bu kökten türeyen ve açtığın cüzlerde geçen ${liste.length} kelime. Kökü tanırsan ailesindeki kelimeleri tahmin edebilirsin.</p></section>
                 <div class="items">${liste.map(([id, l]) => `<a class="item${bilinen(id) ? ' is-done' : ''}" href="#/k/${id}">
                     <span class="item__no">${IC.tree}</span>
                     <span class="item__ad">${l.anlam ? esc(ilkAnlam(l.anlam)) : l.ilkSayfa > sinir ? 'İleride öğreneceksin' : esc(turAdi(l))}</span>
@@ -851,7 +852,7 @@
         }).join('');
         app.innerHTML = `<div class="page in">
                 <section class="sc hero"><div class="kick">${kid() ? '📐 ' : ''}Dil bilgisi defteri</div><h1>Konular ve kalıplar</h1>
-                    <p class="lead">Her konu, Kur'an'da ilk açık örneğinin geçtiği sayfada açılır. Örnekler hep okuduğun ayetlerden seçilir.</p></section>
+                    <p class="lead">Her konu, Kur'an'da ilk açık örneğinin geçtiği sayfada açılır. Örnekler hep okuduğun ayetlerden seçilir. Burada açtığın cüzlerin konuları görünür; ilerledikçe yenileri eklenir.</p></section>
                 ${html}
             </div>`;
         hsub.textContent = 'Dil bilgisi';
@@ -974,7 +975,7 @@
         else if (mc) active = viewCuz(+mc[1]);
         else if (mk) active = viewKart(mk[1]);
         else if (mr) active = viewKok(decodeURIComponent(mr[1]));
-        else if (ma) { const k = `${ma[1]}:${ma[2]}`; const p = SAYFA_OF(k); location.replace(p ? `#/s/${p}/2` : '#/'); return; }
+        else if (ma) { const p = ayetSayfa(+ma[1], +ma[2]); location.replace(p ? `#/s/${p}/2` : '#/'); return; }
         else if (h === 'tekrar') active = viewTekrar();
         else if (h === 'sozluk') active = viewSozluk();
         else if (h === 'dilbilgisi') active = viewDilbilgisi();
@@ -1006,6 +1007,6 @@
     yukleniyor();
     fetch('veri/indeks.json').then((r) => { if (!r.ok) throw new Error(); return r.json(); })
         .then((j) => { IDX = j; return yol(); })
-        .then(async () => { paint(); for (const c of yayinda()) await paketYukle(c.no).catch(() => null); })   // kalanlar arka planda
+        .then(paint)
         .catch(yuklenemedi);
 })();
